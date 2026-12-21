@@ -7,17 +7,20 @@ Aynı işleri farklı promptlarla 5 yapay zeka modeline yaptırıp kalite ve mal
 | # | Tür | Konu |
 |---|---|---|
 | 1 | Kod | Bir şifrenin güçlü mü zayıf mı olduğunu kurallara göre değerlendiren Python fonksiyonu |
-| 2 | Resim | Bir kahve dükkanı için logo (SVG formatında) |
+| 2 | Resim | Bir sinir ağı şeması (SVG formatında) |
 | 3 | Ürün | Bir yapay zeka sohbet uygulaması için ilk kullanım rehberi |
-| 4 | Proje | İngilizce-Türkçe Kelime ezberi yapmak için terminalde çalışan bir quiz oyunu |
+| 4 | Proje | Bir metnin olumlu mu olumsuz mu olduğunu bulan makine öğrenmesi projesi planı |
 
-## **Neden bu konular**
+## **Konuları Seçme Nedenlerim**
 
 Birbirinden farklı dört türde iş seçtim. Amacım modellerin hangi türde iyi, hangi türde zayıf olduğunu gösterebilmek.
-İşleri olabildiğince basit tuttum çünkü toplamda 80 çıktıyı okuyup puanlayacağım. Şifre fonksiyonunu sonucu kolay doğrulanacağından seçtim.
-Logoyu modellerin görsel oluşturmada ne kadar farklı çıkacağını test edebilmek için seçtim.
+İşleri olabildiğince basit tuttum çünkü toplamda 80 çıktıyı okuyup puanlayacağım.
+Şifre fonksiyonunu sonucu kolay doğrulanacağından seçtim.
+Sinir ağı şemasını, modellerin katmanları ve bağlantıları görsel olarak ne kadar doğru çizdiğini test etmek için seçtim.
+Kullanım rehberini modellerin hedef kitleye uygun, kısa ve anlaşılır yazıp yazamadığını görmek için seçtim.
+Duygu analizi planını, modellerin bir makine öğrenmesi projesini ne kadar mantıklı planladığını ve algoritma seçimini nasıl gerekçelendirdiğini görmek için seçtim.
 
-## **Modeller**
+## **Kullanacağım 5 Model**
 
 1. Claude
 2. ChatGPT
@@ -30,17 +33,17 @@ Her biri farklı bir şirketin modeli. Hangi sürümü kullandığım `maliyet.m
 ## **Prompt yöntemleri**
 
 - **P0:** Kendi yazdığım kısa prompt
-- **P1:** Yapay zekadan "Verdiğim görev için en iyi promptu yaz" diyerek istediğim prompt
+- **P1:** Yapay zekadan "Verdiğim görev için en iyi promptu yaz." diyerek istediğim prompt
 - **P2:** Yapay zekanın önce bana 5 soru sorup cevaplarıma göre yazdığı prompt
 - **P3:** Rol, bağlam, kısıtlar, çıktı formatı ve kontrol listesi içeren prompt
 
 **4 konu × 4 prompt × 5 model = 80 çıktı**
 
-## **Repo yapısı**
+## Repo yapısı
 
-- `prompts/`: 16 Prompt
-- `outputs/`: 80 Çıktı
-- `puanlama.md`: Kriterler ve Puan Tabloları
-- `maliyet.md`: Fiyat, Limit, Süre
-- `benchmark.md`: Benchmark Araştırması
-- `SONUC.md`: Sonuçları Analiz Ettikten Sonraki Yorumum
+- `prompts/`: 16 prompt
+- `outputs/`: 80 çıktı
+- `puanlama.md`: Kriterler ve puan tabloları
+- `maliyet.md`: Model sürümleri, fiyat, limit, süre
+- `benchmark.md`: Benchmark araştırması
+- `SONUC.md`: Sonuçları analiz ettikten sonraki yorumum
