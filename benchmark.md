@@ -1,46 +1,24 @@
-# **model-karsilastirma**
+# **Benchmark Araştırması**
 
-Aynı işleri farklı promptlarla 5 yapay zeka modeline yaptırıp kalite ve maliyetlerini karşılaştırdım.
+## **1. LMArena**
+- **Ne ölçüyor:** İnsanlar iki modelin cevabını hangi modelin olduğunu görmeden okuyup hangisinin daha iyi olduğuna dair oy veriyor. Bu oylardan modellerin bir sıralaması çıkıyor. Sitede metin, WebDev, görüntü gibi ayrı kategoriler bulunuyor.
+- **Zayıf yanı:** Modeller doğru ya da yanlış diye puanlamıyor. Sıralamada üstte olan modeller genelde en çok beğenilen modeller oluyor. Uzun ya da güzel biçimlendirilmiş cevap, doğru ama kısa cevaba göre oy kazanabilir. Oy veren kişilerin ne sorduğu tam olarak bilinmiyor. Benim hazırlatmak istediğim nispeten basit işlerimi rahatça temsil etmeyebilir.
+- **Konularımla ilgisi:** Özellikle ürün konum için uygundur çünkü yazı kalitesi insan tercihiyle ölçülüyor. Beş modelim de listede bulunuyor.
+- **Kaynak:** https://arena.ai/leaderboard
 
-## **Konular**
+## **2. Artificial Analysis**
+- **Ne ölçüyor:** Modelleri kalite, fiyat ve hız açısından karşılaştırıyor. Kalite için tek bir **zeka endeksi** puanı veriyor.
+- **Zayıf yanı:** Tek bir endeks puanı her türlü işimizi temsil edemez. Hazırladığım dört işimde bir model daha iyi, bir başka modelde daha kötü çıkabilir ama bu endekste görünmez. Ayrıca fiyatlar API fiyatıdır ama ben modelleri sohbet ekranından kullanıyorum.
+- **Konularımla ilgisi:** Özellikle maliyet (`maliyet.md`) kısmı olmak üzere dört konumun hepsini kapsıyor. Beş modelim de listede bulunuyor.
+- **Kaynak:** https://artificialanalysis.ai/leaderboards/models
 
-| # | Tür | Konu |
-|---|---|---|
-| 1 | Kod | Bir şifrenin güçlü mü zayıf mı olduğunu kurallara göre değerlendiren Python fonksiyonu |
-| 2 | Resim | Bir kahve dükkanı için logo (SVG formatında) |
-| 3 | Ürün | Bir yapay zeka sohbet uygulaması için ilk kullanım rehberi |
-| 4 | Proje | İngilizce-Türkçe Kelime ezberi yapmak için terminalde çalışan bir quiz oyunu |
+## **3. Terminal-Bench 2.1**
+- **Ne ölçüyor:** Yapay zeka ajanlarının terminalde kod derleme, sunucu kurulumu ve güvenlik işleri gibi baştan sona yaptığı işleri ölçüyor.
+- **Zayıf yanı:** Puanlar şirketlerin kendi bildirdiği doğrulanmamış puanlardır. Yani bağımsız biri kontrol etmiyor. Ayrıca ölçtüğü işler benim terminal quiz oyunumdan çok daha büyük boyutludur.
+- **Konularımla ilgisi:** Proje konum ve kodla ilgili işlerle uyumludur. Büyük boyutlu işlerde kullanılmasından dolayı uyumu daha gevşek. Ben de bunu karşılaştırmada yorumlayacağım. Beş modelim de listede bulunuyor.
+- **Kaynak:** https://llm-stats.com/benchmarks/terminal-bench-2.1
 
-## **Neden bu konular**
+## **Modellerin Sürümleri**
+Benchmark sayfalarında modellerin sürümleri farklı yazıyor. Sohbet ekranında kullandığım sürüm benchmark'taki sürümle birebir aynı olmayabilir. Hangi sürümü kullandığımı `maliyet.md` dosyasında yazdım.
 
-Birbirinden farklı dört türde iş seçtim. Amacım modellerin hangi türde iyi, hangi türde zayıf olduğunu gösterebilmek.
-İşleri olabildiğince basit tuttum çünkü toplamda 80 çıktıyı okuyup puanlayacağım. Şifre fonksiyonunu sonucu kolay doğrulanacağından seçtim.
-Logoyu modellerin görsel oluşturmada ne kadar farklı çıkacağını test edebilmek için seçtim.
-
-## **Modeller**
-
-1. Claude
-2. ChatGPT
-3. Gemini
-4. Grok
-5. DeepSeek
-
-Her biri farklı bir şirketin modeli. Hangi sürümü kullandığım `maliyet.md` dosyasında bulunuyor.
-
-## **Prompt yöntemleri**
-
-- **P0:** Kendi yazdığım kısa prompt
-- **P1:** Yapay zekadan "Verdiğim görev için en iyi promptu yaz" diyerek istediğim prompt
-- **P2:** Yapay zekanın önce bana 5 soru sorup cevaplarıma göre yazdığı prompt
-- **P3:** Rol, bağlam, kısıtlar, çıktı formatı ve kontrol listesi içeren prompt
-
-**4 konu × 4 prompt × 5 model = 80 çıktı**
-
-## **Repo yapısı**
-
-- `prompts/`: 16 Prompt
-- `outputs/`: 80 Çıktı
-- `puanlama.md`: Kriterler ve Puan Tabloları
-- `maliyet.md`: Fiyat, Limit, Süre
-- `benchmark.md`: Benchmark Araştırması
-- `SONUC.md`: Sonuçları Analiz Ettikten Sonraki Yorumum
+## **Kendi sonucumla karşılaştırma**
