@@ -39,10 +39,24 @@ Her biri farklı bir şirketin modeli. Hangi sürümü kullandığım `maliyet.m
 
 **4 konu × 4 prompt × 5 model = 80 çıktı**
 
+## **Promptlar**
+
+| Konu | P0 | P1 | P2 | P3 |
+|---|---|---|---|---|
+| Kod | [P0](prompts/1-kod-P0.md) | [P1](prompts/1-kod-P1.md) | [P2](prompts/1-kod-P2.md) | [P3](prompts/1-kod-P3.md) |
+| Resim | [P0](prompts/2-resim-P0.md) | [P1](prompts/2-resim-P1.md) | [P2](prompts/2-resim-P2.md) | [P3](prompts/2-resim-P3.md) |
+| Ürün | [P0](prompts/3-urun-P0.md) | [P1](prompts/3-urun-P1.md) | [P2](prompts/3-urun-P2.md) | [P3](prompts/3-urun-P3.md) |
+| Proje | [P0](prompts/4-proje-P0.md) | [P1](prompts/4-proje-P1.md) | [P2](prompts/4-proje-P2.md) | [P3](prompts/4-proje-P3.md) |
+
+## **Görseller**
+
+Modellerin Güneş Sistemi çizimlerini yan yana görmek için: [gorseller.md](gorseller.md)
+
 ## Repo yapısı
 
 - `prompts/`: 16 prompt
 - `outputs/`: 80 çıktı
+- `gorseller.md`: Resim konusunun çizimleri yan yana
 - `notlar/`: Puanlamada kullanacağım test notları
 - `puanlama.md`: Kriterler ve puan tabloları
 - `maliyet.md`: Model sürümleri, fiyat, limit, süre
