@@ -7,7 +7,7 @@ Aynı işleri farklı promptlarla 5 yapay zeka modeline yaptırıp kalite ve mal
 | # | Tür | Konu |
 |---|---|---|
 | 1 | Kod | Bir metinde en çok geçen 5 kelimeyi bulan Python fonksiyonu |
-| 2 | Resim | Bir sinir ağı şeması (SVG formatında) |
+| 2 | Resim | Güneş Sistemi'nin detaylı bir çizimi (SVG formatında) |
 | 3 | Ürün | Bir yapay zeka sohbet uygulaması için ilk kullanım rehberi |
 | 4 | Proje | Bir metnin olumlu mu olumsuz mu olduğunu bulan makine öğrenmesi projesi planı |
 
@@ -16,7 +16,7 @@ Aynı işleri farklı promptlarla 5 yapay zeka modeline yaptırıp kalite ve mal
 Birbirinden farklı dört türde iş seçtim. Amacım modellerin hangi türde iyi, hangi türde zayıf olduğunu gösterebilmek.
 İşleri olabildiğince basit tuttum çünkü toplamda 80 çıktıyı okuyup puanlayacağım.
 Kelime sayma fonksiyonunu, sonucunu kısa bir metinle elle sayarak kolayca doğrulayabileceğim için seçtim.
-Sinir ağı şemasını, modellerin katmanları ve bağlantıları görsel olarak ne kadar doğru çizdiğini test etmek için seçtim.
+Güneş Sistemi çizimini, modellerin hem doğru bilgiyi hem de görsel kaliteyi ne kadar iyi verdiğini test etmek için seçtim.
 Kullanım rehberini modellerin hedef kitleye uygun, kısa ve anlaşılır yazıp yazamadığını görmek için seçtim.
 Duygu analizi planını, modellerin bir makine öğrenmesi projesini ne kadar mantıklı planladığını ve algoritma seçimini nasıl gerekçelendirdiğini görmek için seçtim.
 
