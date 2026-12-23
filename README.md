@@ -6,7 +6,7 @@ Aynı işleri farklı promptlarla 5 yapay zeka modeline yaptırıp kalite ve mal
 
 | # | Tür | Konu |
 |---|---|---|
-| 1 | Kod | Bir şifrenin güçlü mü zayıf mı olduğunu kurallara göre değerlendiren Python fonksiyonu |
+| 1 | Kod | Bir metinde en çok geçen 5 kelimeyi bulan Python fonksiyonu |
 | 2 | Resim | Bir sinir ağı şeması (SVG formatında) |
 | 3 | Ürün | Bir yapay zeka sohbet uygulaması için ilk kullanım rehberi |
 | 4 | Proje | Bir metnin olumlu mu olumsuz mu olduğunu bulan makine öğrenmesi projesi planı |
@@ -15,7 +15,7 @@ Aynı işleri farklı promptlarla 5 yapay zeka modeline yaptırıp kalite ve mal
 
 Birbirinden farklı dört türde iş seçtim. Amacım modellerin hangi türde iyi, hangi türde zayıf olduğunu gösterebilmek.
 İşleri olabildiğince basit tuttum çünkü toplamda 80 çıktıyı okuyup puanlayacağım.
-Şifre fonksiyonunu sonucu kolay doğrulanacağından seçtim.
+Kelime sayma fonksiyonunu, sonucunu kısa bir metinle elle sayarak kolayca doğrulayabileceğim için seçtim.
 Sinir ağı şemasını, modellerin katmanları ve bağlantıları görsel olarak ne kadar doğru çizdiğini test etmek için seçtim.
 Kullanım rehberini modellerin hedef kitleye uygun, kısa ve anlaşılır yazıp yazamadığını görmek için seçtim.
 Duygu analizi planını, modellerin bir makine öğrenmesi projesini ne kadar mantıklı planladığını ve algoritma seçimini nasıl gerekçelendirdiğini görmek için seçtim.
@@ -43,6 +43,7 @@ Her biri farklı bir şirketin modeli. Hangi sürümü kullandığım `maliyet.m
 
 - `prompts/`: 16 prompt
 - `outputs/`: 80 çıktı
+- `notlar/`: Puanlamada kullanacağım test notları
 - `puanlama.md`: Kriterler ve puan tabloları
 - `maliyet.md`: Model sürümleri, fiyat, limit, süre
 - `benchmark.md`: Benchmark araştırması
