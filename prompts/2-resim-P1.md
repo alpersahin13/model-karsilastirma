@@ -2,48 +2,62 @@
 
 ## Yapay zekaya ne dedim
 
-Kullandığım yapay zeka: (eklenecek)
+Kullandığım yapay zeka: Claude Opus 5.6
 
 ```
 Verdiğim görev için en iyi promptu yaz.
-Görev: Bir sinir ağı şeması (SVG kodu olarak)
+Görev: Güneş Sistemi'nin detaylı bir çizimi (SVG kodu olarak)
 ```
 
 ## Aldığım prompt
 
 ```
-Tam bağlantılı (fully connected) bir yapay sinir ağını gösteren bir SVG şeması çiz. Şema, konuya yeni başlayanlara yönelik bir sunumda kullanılacak: izleyici katmanları ve verinin soldan sağa aktığını ilk bakışta anlamalı.
+Güneş Sistemi'nin detaylı bir illüstrasyonunu tek bir SVG dosyası olarak kodla. Çizim, bir bilim dergisinin çift sayfa posteri gibi görünmeli: derin uzay atmosferi, hacimli gezegenler, okunaklı Türkçe etiketler. Meraklı bir yetişkin her gezegeni etikete bakmadan tanıyabilmeli.
 
-## Ağ yapısı
-| Katman | Nöron | x | y değerleri |
-|---|---|---|---|
-| Giriş | 3 | 130 | 160, 240, 320 |
-| Gizli 1 | 4 | 310 | 120, 200, 280, 360 |
-| Gizli 2 | 4 | 490 | 120, 200, 280, 360 |
-| Çıkış | 2 | 670 | 200, 280 |
+KOMPOZİSYON
+- viewBox="0 0 1920 1080", yatay düzen.
+- Güneş solda ve kısmen kadraj dışında: merkez (-120, 540), yarıçap 300.
+- Gezegenler soldan sağa gerçek sırasıyla dizilsin. Yörüngeler, Güneş'in merkezini paylaşan ince ve yarı saydam çember yayları olsun.
+- Her gezegenin merkezi tam olarak kendi yörünge yayının üzerinde olsun: x = -120 + R·cos(θ), y = 540 + R·sin(θ). Tek düz çizgi gibi durmamaları için θ değerlerini hafifçe değiştir.
+- Boyutlar ve uzaklıklar gerçek ölçekte değil, ama büyüklük sıralaması doğru olsun.
 
-Her nöron, bir sonraki katmandaki tüm nöronlara bağlanır: 12 + 16 + 8 = toplam 36 çizgi. Hiçbirini atlama, "..." veya yorum satırıyla kısaltma.
+Yaklaşık x konumu / yarıçap (px):
+Merkür 250/10, Venüs 325/18, Dünya 415/20, Mars 505/14, asteroit kuşağı 570–640, Jüpiter 770/80, Satürn 1090/66 (halkaların dış yarıçapı 150), Uranüs 1400/36, Neptün 1580/34, Kuiper kuşağı 1680–1900, Plüton 1760/6.
 
-## Yerleşim
-- viewBox="0 0 800 500"; sabit width/height verme, şema ölçeklenebilsin.
-- Nöronlar 22 yarıçaplı daireler.
-- Çizim sırası: arka plan, bağlantılar, nöronlar, yazılar. Çizgiler dairelerin üstüne binmemeli.
-- Başlık: "Yapay Sinir Ağı", üstte ortalanmış (y=50).
-- Katman adları her sütunun altında, aynı hizada (y=430): "Giriş Katmanı", "Gizli Katman 1", "Gizli Katman 2", "Çıkış Katmanı".
-- Giriş nöronlarının içinde x₁, x₂, x₃; çıkış nöronlarının içinde y₁, y₂ yazsın. Gizli nöronlar boş kalsın.
-- Hiçbir yazı başka bir öğeyle çakışmamalı.
+GÖK CİSİMLERİNİN AYIRT EDİCİ ÖZELLİKLERİ
+- Güneş: granüllü yüzey, birkaç güneş lekesi, kenarda plazma püskürmeleri, yumuşak korona parıltısı.
+- Merkür: gri-kahverengi, kraterli.
+- Venüs: krem-sarı, girdaplı kalın bulutlar.
+- Dünya: okyanuslar, tanınabilir kıtalar, bulutlar, ince mavi atmosfer; yanında Ay.
+- Mars: pas kırmızısı, koyu bölgeler, beyaz kutup başlığı.
+- Jüpiter: krem ve kahverengi yatay kuşaklar, güney yarımkürede Büyük Kırmızı Leke; yanında 4 Galilei uydusu.
+- Satürn: soluk altın kuşaklar, Cassini Boşluğu görünen eğik halkalar. Halkaların arka yarısı gezegenin arkasından, ön yarısı önünden geçsin; gezegenin gölgesi halkalara düşsün.
+- Uranüs: pürüzsüz, soluk camgöbeği, dike yakın ince halka.
+- Neptün: koyu mavi, koyu bir leke ve ince beyaz bulut çizgileri.
+- Plüton: bej, kalp biçimli açık renkli bölge; "cüce gezegen" olarak etiketli.
+- Ek olarak kuyruğu Güneş'in tersi yönüne uzanan bir kuyruklu yıldız.
 
-## Stil
-- Düz ve sade: gradyan, gölge ve animasyon yok.
-- Arka plan beyaz. Giriş #2563EB, gizli katmanlar #64748B, çıkış #C2410C.
-- Bağlantılar ince (1-1.5 px) ve açık gri (#CBD5E1); nöronların önüne geçmemeli.
-- Nöron içi yazılar beyaz, diğer yazılar #1E293B; sans-serif, en az 14 px.
+IŞIK VE DOKU
+- Tek ışık kaynağı Güneş. Her gezegenin Güneş'e bakan tarafı aydınlık, karşı tarafı gölgede olsun; gölge yönünü gezegenin konumuna göre ayarla.
+- Hacim için radialGradient, yüzey dokusu için feTurbulence ve clipPath, parıltı için feGaussianBlur kullan. Yüzey detayları gezegen dairesinin dışına taşmasın.
+- Arka plan: lacivertten siyaha geçiş, farklı boyut ve parlaklıkta en az 150 yıldız, çok hafif bir nebula. Arka plan gezegenlerin önüne geçmesin.
 
-## Teknik gereksinimler
-- Geçerli ve tek başına çalışan SVG: xmlns tanımlı, dış font, görsel veya script yok.
-- Her katmanı ve bağlantı grubunu anlamlı id'li bir <g> içine al; ortak stilleri <g> üzerinde tanımla.
-- Erişilebilirlik için role="img" ile Türkçe <title> ve <desc> ekle.
+ETİKETLER
+- Üstte "GÜNEŞ SİSTEMİ" başlığı.
+- Her gezegenin altında adı, onun altında küçük puntoyla Güneş'e ortalama uzaklığı (AB): Merkür 0,39 · Venüs 0,72 · Dünya 1 · Mars 1,52 · Jüpiter 5,2 · Satürn 9,5 · Uranüs 19,2 · Neptün 30,1 · Plüton 39,5.
+- Asteroit ve Kuiper kuşakları da etiketli olsun.
+- Sans-serif yazı tipi, en küçük punto 14, koyu zeminde yüksek kontrast. Dar aralıkta kalan etiketleri farklı yüksekliklere al, gerekirse ince kılavuz çizgisi kullan.
+- Alt köşede küçük not: "Boyutlar ve uzaklıklar ölçekli değildir."
 
-## Çıktı
-Yalnızca SVG kodunu tek bir kod bloğunda ver. Göndermeden önce 13 daire ve 36 çizgi olduğunu kontrol et.
+TEKNİK KURALLAR
+- Bağımsız ve geçerli SVG: xmlns tanımlı; harici görsel, font, CSS veya JavaScript yok.
+- Tanımlar <defs> içinde, her gök cismi anlamlı id'li ayrı bir <g> içinde (ör. id="jupiter").
+- Asteroitleri ve yıldızları tek tek yaz; "buraya devamı gelecek" gibi yer tutucu bırakma.
+- Erişilebilirlik için <title> ve <desc> ekle.
+
+TESLİMDEN ÖNCE KONTROL ET
+Etiketler birbiriyle veya gezegenlerle çakışmıyor; her gezegen kendi yörüngesinde; Satürn'ün halkaları doğru katmanlanmış; gölgeler Güneş'in ters yönünde; tüm url(#id) referansları tanımlı; bütün etiketler kapatılmış. Hata bulursan düzelt.
+
+ÇIKTI
+Yalnızca eksiksiz SVG kodunu tek bir kod bloğunda ver. Açıklama ekleme.
 ```

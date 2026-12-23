@@ -5,13 +5,15 @@ Rol, bağlam, kısıtlar, çıktı formatı ve kontrol listesi kalıbıyla, Clau
 ## Prompt
 
 ```
-Rol: Teknik şemalar çizen bir tasarımcısın.
-Bağlam: Sinir ağlarını yeni öğrenen üniversite öğrencilerine gösterilecek bir şema istiyorum.
+Rol: Bilim dergileri için çizim yapan bir illüstratörsün.
+Bağlam: Lise öğrencilerine gösterilecek, detaylı ve etkileyici bir Güneş Sistemi çizimi istiyorum.
 Kısıtlar:
-- Girişte 3, gizli katmanda 4, çıkışta 2 nöron
-- Her nöron bir sonraki katmandaki tüm nöronlara bağlı
-- Her katmanın Türkçe etiketi olsun
-- Yazılar ve çizgiler üst üste binmesin
+- Güneş ve 8 gezegen, Güneş'e uzaklık sırasına göre
+- Her gezegenin Türkçe adı ve yörünge çizgisi olsun
+- Satürn'ün halkası, Jüpiter'in kuşakları ve Büyük Kırmızı Leke, Dünya'nın Ay'ı görünsün
+- Mars ile Jüpiter arasında asteroit kuşağı olsun
+- Gezegenler gradyan ve gölgeyle hacimli görünsün, arka plan yıldızlı olsun
+- Yazılar gezegenlerle ve birbiriyle çakışmasın
 Çıktı formatı: Yalnızca SVG kodu, tek kod bloğunda.
-Kontrol listesi: Nöron sayılarını, 20 bağlantıyı ve etiketleri kontrol et.
+Kontrol listesi: 8 gezegeni, sıralarını, adlarını ve istenen ayrıntıların hepsini kontrol et.
 ```

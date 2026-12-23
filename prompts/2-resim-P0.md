@@ -1,9 +1,9 @@
 # 2-resim-P0
 
-Kendim yazdım. Claude bir yazım hatasını düzeltti ("sınır" yerine "sinir").
+Kendim yazdım.
 
 ## Prompt
 
 ```
-Bana bir sinir ağının görüntüsünü olabilecek en iyi ve en gerçekçi grafiklerle SVG formatında çizer misin?
+Güneş sistemini olabilecek en detaylı ve en gerçekçi grafiklerle SVG formatında çizer misin?
 ```
