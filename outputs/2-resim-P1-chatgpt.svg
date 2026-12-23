@@ -1,0 +1,1232 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1920 1080"
+     width="1920" height="1080"
+     role="img" aria-labelledby="baslik aciklama">
+
+  <title id="baslik">GÜNEŞ SİSTEMİ</title>
+  <desc id="aciklama">
+    Güneş'ten başlayarak Merkür, Venüs, Dünya, Mars, Jüpiter,
+    Satürn, Uranüs, Neptün ve cüce gezegen Plüton'u gösteren
+    Türkçe bilimsel illüstrasyon. Asteroit kuşağı, Kuiper kuşağı,
+    Ay, Galilei uyduları ve bir kuyruklu yıldız da gösterilmiştir.
+    Gezegen boyutları ve uzaklıkları gerçek ölçekte değildir.
+  </desc>
+
+  <defs>
+    <linearGradient id="uzay" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#101c37"/>
+      <stop offset="0.48" stop-color="#080f21"/>
+      <stop offset="1" stop-color="#02040b"/>
+    </linearGradient>
+
+    <radialGradient id="nebula">
+      <stop offset="0" stop-color="#4759a0" stop-opacity=".17"/>
+      <stop offset=".48" stop-color="#373b79" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#14214e" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="gunes-korona">
+      <stop offset="0" stop-color="#fff9d5" stop-opacity=".9"/>
+      <stop offset=".57" stop-color="#ffb42e" stop-opacity=".65"/>
+      <stop offset=".68" stop-color="#ff8a17" stop-opacity=".35"/>
+      <stop offset=".83" stop-color="#ed5e0a" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#ee4800" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="gunes-yuzey" cx="48%" cy="48%" r="53%">
+      <stop offset="0" stop-color="#fff8aa"/>
+      <stop offset=".35" stop-color="#ffda58"/>
+      <stop offset=".75" stop-color="#ff9c22"/>
+      <stop offset=".94" stop-color="#f77510"/>
+      <stop offset="1" stop-color="#ffb84d"/>
+    </radialGradient>
+
+    <radialGradient id="merkur-renk" cx="23%" cy="35%" r="85%">
+      <stop offset="0" stop-color="#d1c4af"/>
+      <stop offset=".35" stop-color="#a69b8a"/>
+      <stop offset=".7" stop-color="#756a5f"/>
+      <stop offset="1" stop-color="#453d37"/>
+    </radialGradient>
+
+    <radialGradient id="venus-renk" cx="23%" cy="35%" r="85%">
+      <stop offset="0" stop-color="#fff4c9"/>
+      <stop offset=".35" stop-color="#efd697"/>
+      <stop offset=".7" stop-color="#c6a05c"/>
+      <stop offset="1" stop-color="#906b38"/>
+    </radialGradient>
+
+    <radialGradient id="dunya-renk" cx="23%" cy="35%" r="85%">
+      <stop offset="0" stop-color="#53c4e8"/>
+      <stop offset=".37" stop-color="#197eb5"/>
+      <stop offset=".75" stop-color="#164b8a"/>
+      <stop offset="1" stop-color="#082b56"/>
+    </radialGradient>
+
+    <radialGradient id="mars-renk" cx="23%" cy="35%" r="85%">
+      <stop offset="0" stop-color="#f1a36e"/>
+      <stop offset=".35" stop-color="#d36738"/>
+      <stop offset=".72" stop-color="#9c3b24"/>
+      <stop offset="1" stop-color="#64271b"/>
+    </radialGradient>
+
+    <radialGradient id="jupiter-renk" cx="25%" cy="34%" r="88%">
+      <stop offset="0" stop-color="#fff0d1"/>
+      <stop offset=".34" stop-color="#ebd3ad"/>
+      <stop offset=".68" stop-color="#c09a72"/>
+      <stop offset="1" stop-color="#8b654b"/>
+    </radialGradient>
+
+    <radialGradient id="saturn-renk" cx="23%" cy="35%" r="86%">
+      <stop offset="0" stop-color="#fff1b8"/>
+      <stop offset=".4" stop-color="#e4cb88"/>
+      <stop offset=".74" stop-color="#c5a56a"/>
+      <stop offset="1" stop-color="#957340"/>
+    </radialGradient>
+
+    <radialGradient id="uranus-renk" cx="23%" cy="35%" r="85%">
+      <stop offset="0" stop-color="#c5f4e9"/>
+      <stop offset=".38" stop-color="#91d9d3"/>
+      <stop offset=".72" stop-color="#65b1b9"/>
+      <stop offset="1" stop-color="#347d90"/>
+    </radialGradient>
+
+    <radialGradient id="neptun-renk" cx="23%" cy="35%" r="85%">
+      <stop offset="0" stop-color="#72b2ff"/>
+      <stop offset=".34" stop-color="#3577df"/>
+      <stop offset=".7" stop-color="#1849b4"/>
+      <stop offset="1" stop-color="#10297c"/>
+    </radialGradient>
+
+    <radialGradient id="pluton-renk" cx="23%" cy="35%" r="85%">
+      <stop offset="0" stop-color="#e9cbb0"/>
+      <stop offset=".38" stop-color="#cba98b"/>
+      <stop offset=".75" stop-color="#9d765f"/>
+      <stop offset="1" stop-color="#684b3e"/>
+    </radialGradient>
+
+    <radialGradient id="ay-renk" cx="20%" cy="30%" r="85%">
+      <stop offset="0" stop-color="#e1ded4"/>
+      <stop offset=".5" stop-color="#a5a39c"/>
+      <stop offset="1" stop-color="#514f4c"/>
+    </radialGradient>
+
+    <linearGradient id="gece-golgesi" x1="0" y1=".36" x2="1" y2=".58">
+      <stop offset="0" stop-color="#01040d" stop-opacity="0"/>
+      <stop offset=".34" stop-color="#01040d" stop-opacity="0"/>
+      <stop offset=".58" stop-color="#01040d" stop-opacity=".10"/>
+      <stop offset=".77" stop-color="#01040d" stop-opacity=".49"/>
+      <stop offset=".93" stop-color="#01040d" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#01040d" stop-opacity=".96"/>
+    </linearGradient>
+
+    <linearGradient id="dunya-atmosfer" x1="0" y1=".2" x2="1" y2=".8">
+      <stop offset="0" stop-color="#b2f0ff" stop-opacity=".95"/>
+      <stop offset=".4" stop-color="#48baff" stop-opacity=".7"/>
+      <stop offset=".78" stop-color="#2059aa" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#173c76" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="kuyruk" x1="0" y1=".8" x2="1" y2=".1">
+      <stop offset="0" stop-color="#e6ffff" stop-opacity=".88"/>
+      <stop offset=".22" stop-color="#a4e6ff" stop-opacity=".58"/>
+      <stop offset=".62" stop-color="#4da5f6" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#4da5f6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="toz-kuyrugu" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff1c8" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#d5bf91" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#d5bf91" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="saturn-golge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#030712" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#030712" stop-opacity=".85"/>
+      <stop offset=".72" stop-color="#030712" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#030712" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="korona-bulanik" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <filter id="ince-parlama" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+
+    <filter id="nebula-bulanik" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+
+    <filter id="yuzey-dokusu" filterUnits="userSpaceOnUse"
+            x="-52" y="-52" width="104" height="104">
+      <feTurbulence type="fractalNoise" baseFrequency=".42"
+                    numOctaves="3" seed="12" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+
+    <filter id="gunes-granul" filterUnits="userSpaceOnUse"
+            x="-52" y="-52" width="104" height="104">
+      <feTurbulence type="fractalNoise" baseFrequency=".85"
+                    numOctaves="3" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix"
+        values="1.5 0 0 0 .15
+                .8 .4 0 0 .12
+                .1 0 .1 0 .01
+                0 0 0 1 0"/>
+    </filter>
+
+    <clipPath id="birim-daire">
+      <circle cx="0" cy="0" r="50"/>
+    </clipPath>
+
+    <clipPath id="saturn-on-yari">
+      <rect x="-160" y="0" width="320" height="58"/>
+    </clipPath>
+
+    <mask id="saturn-halka-maskesi" maskUnits="userSpaceOnUse"
+          x="-160" y="-55" width="320" height="110">
+      <ellipse rx="126" ry="34" fill="none" stroke="white" stroke-width="48"/>
+      <ellipse rx="116" ry="31.3" fill="none" stroke="black" stroke-width="3.6"/>
+    </mask>
+
+    <g id="saturn-halkalari" fill="none">
+      <ellipse rx="148" ry="40" stroke="#85704e" stroke-width="2"/>
+      <ellipse rx="143" ry="38.6" stroke="#c3ad80" stroke-width="4"/>
+      <ellipse rx="137" ry="37" stroke="#bda77c" stroke-width="3"/>
+      <ellipse rx="132" ry="35.7" stroke="#e0c99b" stroke-width="5"/>
+      <ellipse rx="126" ry="34.0" stroke="#c7b18a" stroke-width="5"/>
+      <ellipse rx="121" ry="32.7" stroke="#e5d2a7" stroke-width="3"/>
+      <ellipse rx="116" ry="31.3" stroke="#544b3c" stroke-width="1.3"/>
+      <ellipse rx="110" ry="29.7" stroke="#c2aa78" stroke-width="6"/>
+      <ellipse rx="104" ry="28.1" stroke="#d9c08d" stroke-width="4"/>
+      <ellipse rx="98" ry="26.5" stroke="#9b865f" stroke-width="5"/>
+      <ellipse rx="92" ry="24.9" stroke="#ad976c" stroke-width="2"/>
+      <ellipse rx="139" ry="37.5" stroke="#eee0bd" stroke-width=".65" opacity=".7"/>
+      <ellipse rx="129" ry="34.8" stroke="#766647" stroke-width=".8"/>
+      <ellipse rx="123" ry="33.2" stroke="#7b6849" stroke-width=".7"/>
+      <ellipse rx="107" ry="28.9" stroke="#8a744e" stroke-width=".7"/>
+    </g>
+
+    <g id="krater">
+      <circle r="7" fill="#3d3834" opacity=".55"/>
+      <ellipse cx="-.8" cy="-1" rx="6.5" ry="6.2"
+               fill="#918477" stroke="#c0b2a0" stroke-width="1.1"/>
+      <ellipse cx=".7" cy="1" rx="4.7" ry="4.1" fill="#665c53"/>
+      <path d="M-5 -2 Q-2 -6 2 -5" fill="none"
+            stroke="#e0d1ba" stroke-width="1.2" opacity=".75"/>
+    </g>
+  </defs>
+
+  <!-- DERİN UZAY -->
+  <g id="derin-uzay">
+    <rect width="1920" height="1080" fill="url(#uzay)"/>
+
+    <g id="nebula-katmani" filter="url(#nebula-bulanik)">
+      <ellipse cx="1030" cy="350" rx="680" ry="95"
+               transform="rotate(-17 1030 350)" fill="url(#nebula)"/>
+      <ellipse cx="1480" cy="780" rx="430" ry="85"
+               transform="rotate(-23 1480 780)" fill="url(#nebula)"/>
+      <ellipse cx="470" cy="650" rx="300" ry="65"
+               transform="rotate(-22 470 650)" fill="url(#nebula)"/>
+    </g>
+
+    <g id="soluk-yildizlar" fill="none" stroke="#a3b5d8"
+       stroke-linecap="round" stroke-width="1.25" opacity=".51">
+      <path d="
+        M32 78h.1 M74 190h.1 M116 112h.1 M159 232h.1
+        M194 49h.1 M226 157h.1 M263 94h.1 M302 203h.1
+        M345 42h.1 M379 129h.1 M411 76h.1 M449 192h.1
+        M487 108h.1 M522 237h.1 M561 56h.1 M594 153h.1
+        M632 91h.1 M669 218h.1 M706 41h.1 M742 125h.1
+        M784 191h.1 M818 74h.1 M857 242h.1 M891 119h.1
+        M930 50h.1 M968 182h.1 M1003 96h.1 M1041 223h.1
+        M1082 38h.1 M1118 147h.1 M1156 85h.1 M1193 208h.1
+        M1234 52h.1 M1272 129h.1 M1306 229h.1 M1348 79h.1
+        M1381 173h.1 M1421 39h.1 M1461 113h.1 M1496 214h.1
+        M1539 65h.1 M1577 157h.1 M1614 28h.1 M1652 190h.1
+        M1690 91h.1 M1731 233h.1 M1766 47h.1 M1808 134h.1
+        M1841 78h.1 M1883 201h.1 M1906 42h.1
+
+        M19 279h.1 M64 320h.1 M107 253h.1 M143 364h.1
+        M180 294h.1 M212 389h.1 M249 260h.1 M283 343h.1
+        M324 288h.1 M359 406h.1 M397 249h.1 M435 335h.1
+        M473 282h.1 M508 387h.1 M549 257h.1 M584 344h.1
+        M620 290h.1 M660 401h.1 M699 266h.1 M735 351h.1
+        M770 291h.1 M808 378h.1 M845 253h.1 M887 338h.1
+        M923 278h.1 M960 410h.1 M997 259h.1 M1032 351h.1
+        M1073 295h.1 M1110 387h.1 M1149 250h.1 M1187 334h.1
+        M1226 278h.1 M1260 401h.1 M1298 260h.1 M1337 345h.1
+        M1373 287h.1 M1412 402h.1 M1450 254h.1 M1489 341h.1
+        M1528 287h.1 M1566 393h.1 M1605 252h.1 M1642 345h.1
+        M1682 278h.1 M1718 406h.1 M1755 266h.1 M1794 351h.1
+        M1833 292h.1 M1872 383h.1 M1903 251h.1
+
+        M12 738h.1 M49 817h.1 M88 764h.1 M124 853h.1
+        M163 726h.1 M202 803h.1 M239 878h.1 M277 748h.1
+        M314 837h.1 M351 778h.1 M392 891h.1 M428 736h.1
+        M465 814h.1 M503 859h.1 M541 759h.1 M580 832h.1
+        M619 890h.1 M654 737h.1 M694 813h.1 M731 862h.1
+        M769 755h.1 M809 839h.1 M847 786h.1 M885 900h.1
+        M923 732h.1 M959 822h.1 M999 870h.1 M1036 750h.1
+        M1074 836h.1 M1111 787h.1 M1150 896h.1 M1187 742h.1
+        M1226 819h.1 M1262 865h.1 M1301 756h.1 M1338 839h.1
+        M1377 785h.1 M1414 901h.1 M1451 732h.1 M1491 820h.1
+        M1528 871h.1 M1568 748h.1 M1606 836h.1 M1645 782h.1
+        M1683 895h.1 M1720 737h.1 M1757 817h.1 M1796 869h.1
+        M1835 756h.1 M1873 834h.1 M1906 781h.1
+
+        M23 947h.1 M61 1019h.1 M99 977h.1 M137 1050h.1
+        M175 932h.1 M213 1007h.1 M252 1058h.1 M290 953h.1
+        M329 1025h.1 M366 969h.1 M405 1051h.1 M443 938h.1
+        M481 1012h.1 M519 1061h.1 M557 956h.1 M596 1026h.1
+        M633 976h.1 M672 1050h.1 M711 940h.1 M749 1018h.1
+        M786 1060h.1 M825 954h.1 M863 1024h.1 M902 972h.1
+        M940 1050h.1 M978 938h.1 M1016 1017h.1 M1054 1060h.1
+        M1093 953h.1 M1131 1027h.1 M1170 973h.1 M1208 1052h.1
+        M1246 941h.1 M1284 1018h.1 M1322 1060h.1 M1361 954h.1
+        M1399 1028h.1 M1437 974h.1 M1475 1051h.1 M1514 939h.1
+        M1552 1018h.1 M1590 1059h.1 M1628 954h.1 M1666 1027h.1
+        M1705 974h.1 M1743 1051h.1 M1781 941h.1 M1819 1018h.1
+        M1858 1060h.1 M1895 955h.1"/>
+    </g>
+
+    <g id="orta-yildizlar" fill="none" stroke="#d2e0f4"
+       stroke-linecap="round" stroke-width="2.1" opacity=".72">
+      <path d="
+        M53 106h.1 M181 165h.1 M275 54h.1 M399 178h.1
+        M543 111h.1 M683 142h.1 M805 32h.1 M944 218h.1
+        M1062 76h.1 M1207 151h.1 M1359 111h.1 M1480 52h.1
+        M1628 119h.1 M1749 167h.1 M1870 102h.1
+        M86 285h.1 M227 313h.1 M376 301h.1 M521 306h.1
+        M677 324h.1 M831 313h.1 M977 323h.1 M1127 317h.1
+        M1278 323h.1 M1433 311h.1 M1587 324h.1 M1736 307h.1
+        M1888 326h.1 M49 416h.1 M238 434h.1 M420 441h.1
+        M595 425h.1 M754 439h.1 M914 427h.1 M1088 433h.1
+        M1263 421h.1 M1457 432h.1 M1661 424h.1 M1838 437h.1
+        M72 704h.1 M255 690h.1 M431 685h.1 M600 701h.1
+        M784 689h.1 M957 703h.1 M1137 691h.1 M1322 705h.1
+        M1506 690h.1 M1681 700h.1 M1862 691h.1
+        M105 915h.1 M301 906h.1 M538 917h.1 M758 906h.1
+        M974 918h.1 M1198 908h.1 M1401 917h.1 M1630 906h.1
+        M1821 915h.1"/>
+    </g>
+
+    <g id="parlak-yildizlar" fill="#e5edff">
+      <circle cx="103" cy="148" r="1.8"/>
+      <circle cx="335" cy="243" r="1.7"/>
+      <circle cx="572" cy="183" r="2"/>
+      <circle cx="835" cy="159" r="1.8"/>
+      <circle cx="1096" cy="198" r="2"/>
+      <circle cx="1317" cy="147" r="1.8"/>
+      <circle cx="1517" cy="184" r="2.1"/>
+      <circle cx="1779" cy="98" r="1.8"/>
+      <circle cx="1888" cy="295" r="1.8"/>
+      <circle cx="307" cy="392" r="1.7"/>
+      <circle cx="642" cy="366" r="1.8"/>
+      <circle cx="975" cy="302" r="2"/>
+      <circle cx="1253" cy="374" r="1.8"/>
+      <circle cx="1550" cy="358" r="1.7"/>
+      <circle cx="1710" cy="357" r="2"/>
+      <circle cx="382" cy="766" r="1.8"/>
+      <circle cx="901" cy="785" r="2"/>
+      <circle cx="1358" cy="759" r="1.8"/>
+      <circle cx="1816" cy="800" r="1.8"/>
+      <circle cx="619" cy="938" r="1.7"/>
+      <circle cx="1284" cy="984" r="2"/>
+    </g>
+
+    <g id="yildiz-pariltilari" stroke="#b5d5ff" stroke-linecap="round">
+      <path d="M568 183h8 M572 179v8" stroke-width=".8" opacity=".7"/>
+      <path d="M1090 198h12 M1096 192v12" stroke-width=".85" opacity=".65"/>
+      <path d="M1511 184h12 M1517 178v12" stroke-width=".85" opacity=".65"/>
+      <path d="M1705 357h10 M1710 352v10" stroke-width=".8" opacity=".7"/>
+      <path d="M895 785h12 M901 779v12" stroke-width=".8" opacity=".65"/>
+    </g>
+  </g>
+
+  <!-- YÖRÜNGELER: MERKEZ −120, 540 -->
+  <g id="yorungeler" fill="none" stroke="#8ca6cb" stroke-width="1">
+    <circle cx="-120" cy="540" r="370.540146" opacity=".32"/>
+    <circle cx="-120" cy="540" r="445.449773" opacity=".32"/>
+    <circle cx="-120" cy="540" r="535.584727" opacity=".32"/>
+    <circle cx="-120" cy="540" r="625.179974" opacity=".32"/>
+    <circle cx="-120" cy="540" r="890.687381" opacity=".28"/>
+    <circle cx="-120" cy="540" r="1210" opacity=".28"/>
+    <circle cx="-120" cy="540" r="1520.296024" opacity=".26"/>
+    <circle cx="-120" cy="540" r="1700.117643" opacity=".26"/>
+    <circle cx="-120" cy="540" r="1880.166216" opacity=".26"/>
+  </g>
+
+  <g id="kusak-sinirlari" fill="none" stroke="#8f9eb6" stroke-width=".75" opacity=".13">
+    <circle cx="-120" cy="540" r="690"/>
+    <circle cx="-120" cy="540" r="760"/>
+    <circle cx="-120" cy="540" r="1800"/>
+    <circle cx="-120" cy="540" r="2020"/>
+  </g>
+
+  <!-- GÜNEŞ -->
+  <g id="gunes" transform="translate(-120 540)">
+    <circle r="455" fill="url(#gunes-korona)"/>
+    <circle r="304" fill="none" stroke="#ffae32" stroke-width="22"
+            opacity=".65" filter="url(#korona-bulanik)"/>
+
+    <g id="plazma-puskurmeleri" fill="none" stroke-linecap="round">
+      <path d="M247 -170 C281 -223 309 -221 291 -169
+               C286 -153 279 -144 265 -137"
+            stroke="#f77b16" stroke-width="10" opacity=".48"
+            filter="url(#ince-parlama)"/>
+      <path d="M247 -170 C281 -223 309 -221 291 -169
+               C286 -153 279 -144 265 -137"
+            stroke="#ffbd49" stroke-width="3.8"/>
+      <path d="M290 -63 C341 -89 351 -46 311 -27
+               C302 -23 296 -20 291 -17"
+            stroke="#ff7513" stroke-width="9" opacity=".6"
+            filter="url(#ince-parlama)"/>
+      <path d="M290 -63 C341 -89 351 -46 311 -27
+               C302 -23 296 -20 291 -17"
+            stroke="#ffc452" stroke-width="3"/>
+      <path d="M287 84 C318 102 333 137 307 141
+               C295 139 286 123 278 112"
+            stroke="#ff9224" stroke-width="6" opacity=".8"/>
+      <path d="M199 223 C236 237 257 262 236 267
+               C220 268 209 251 200 240"
+            stroke="#ff9c2c" stroke-width="4"/>
+      <path d="M120 -271 C143 -307 167 -315 174 -292"
+            stroke="#ffba46" stroke-width="5" opacity=".8"/>
+    </g>
+
+    <circle r="300" fill="url(#gunes-yuzey)"/>
+
+    <g transform="scale(6)" clip-path="url(#birim-daire)">
+      <rect x="-50" y="-50" width="100" height="100"
+            filter="url(#gunes-granul)" opacity=".65"/>
+
+      <g id="gunes-hucreleri" fill="none" stroke="#ffe578"
+         stroke-linecap="round" stroke-width=".35" opacity=".65">
+        <path d="M20 -44q3 3 1 5t2 4 M28 -38q-3 3 1 5t1 4
+                 M34 -31q-2 3 2 6 M39 -23q-3 3 1 6
+                 M43 -12q-3 3 1 6 M45 0q-3 2 0 5
+                 M44 13q-3 2-1 6 M40 25q-3-1-3 3
+                 M34 33q-4-1-5 3 M24 40q-4-1-6 3
+                 M12 -32q4 2 2 5 M20 -24q4 3 2 5
+                 M28 -13q3 3 1 7 M33 2q3 4-1 6
+                 M27 14q-2 4 0 6 M19 26q-1 4-5 5
+                 M8 -15q3 2 1 5 M16 1q3 3 0 6
+                 M10 17q2 3-2 6"/>
+      </g>
+
+      <g id="gunes-lekeleri">
+        <g transform="translate(24 -16) rotate(-24)">
+          <ellipse rx="6.5" ry="3.6" fill="#e37216" opacity=".8"/>
+          <ellipse rx="4.6" ry="2.5" fill="#a44612"/>
+          <ellipse cx=".5" rx="2.6" ry="1.7" fill="#783111"/>
+        </g>
+        <g transform="translate(31 -12) rotate(-20)">
+          <ellipse rx="2.7" ry="1.7" fill="#a94a13"/>
+          <ellipse rx="1.3" ry=".9" fill="#6e3011"/>
+        </g>
+        <g transform="translate(14 17) rotate(18)">
+          <ellipse rx="5.4" ry="3" fill="#e26c13"/>
+          <ellipse rx="3.8" ry="1.9" fill="#97400e"/>
+        </g>
+        <g transform="translate(20 19)">
+          <ellipse rx="2" ry="1.3" fill="#a4470c"/>
+        </g>
+        <g transform="translate(35 5) rotate(24)">
+          <ellipse rx="3.4" ry="2" fill="#a94d13"/>
+          <ellipse rx="1.6" ry="1" fill="#70310e"/>
+        </g>
+      </g>
+
+      <circle r="49.6" fill="none" stroke="#ffe386" stroke-width="1.3" opacity=".8"/>
+    </g>
+  </g>
+
+  <!-- MERKÜR -->
+  <g id="merkur" transform="translate(250 520)">
+    <g transform="scale(.2)">
+      <g clip-path="url(#birim-daire)">
+        <circle r="50" fill="url(#merkur-renk)"/>
+        <path d="M-48 -13 Q-31 -27 -16 -12 T13 -7
+                 L22 18 Q-2 28 -23 13 T-48 8Z"
+              fill="#766d61" opacity=".55"/>
+        <use href="#krater" transform="translate(-23 -20) scale(1.25)"/>
+        <use href="#krater" transform="translate(9 -31) scale(.75)"/>
+        <use href="#krater" transform="translate(-4 5) scale(1.05)"/>
+        <use href="#krater" transform="translate(-29 22) scale(.82)"/>
+        <use href="#krater" transform="translate(20 23) scale(.7)"/>
+        <use href="#krater" transform="translate(-39 -2) scale(.48)"/>
+        <use href="#krater" transform="translate(23 -8) scale(.58)"/>
+        <use href="#krater" transform="translate(-6 34) scale(.48)"/>
+        <rect x="-50" y="-50" width="100" height="100"
+              filter="url(#yuzey-dokusu)" opacity=".17"/>
+        <circle r="50" fill="url(#gece-golgesi)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- VENÜS -->
+  <g id="venus" transform="translate(325 560)">
+    <g transform="scale(.36)">
+      <g clip-path="url(#birim-daire)">
+        <circle r="50" fill="url(#venus-renk)"/>
+        <g fill="none" stroke-linecap="round">
+          <path d="M-54 -23 Q-18 -45 13 -30 T57 -29
+                   M-54 -10 Q-27 -30 -4 -19 T52 -14
+                   M-56 6 Q-25 -8 5 -3 T54 8"
+                stroke="#fff0c2" stroke-width="7" opacity=".7"/>
+          <path d="M-51 -17 Q-23 -29 -1 -19 T49 -16
+                   M-53 13 Q-23 -1 -2 8 T49 17
+                   M-47 28 Q-24 15 3 25 T48 30"
+                stroke="#bb8d46" stroke-width="4.2" opacity=".65"/>
+          <path d="M-43 19 C-15 -1 19 4 16 14
+                   C12 26 -11 22 -12 14
+                   C-14 9 0 6 7 12"
+                stroke="#ffe3a1" stroke-width="3.5" opacity=".9"/>
+          <path d="M-37 -30 Q-5 -43 22 -32
+                   M-42 34 Q-17 25 5 33 T39 36"
+                stroke="#fff4d2" stroke-width="3" opacity=".8"/>
+          <path d="M-44 -2 Q-21 -16 2 -10 T46 -4"
+                stroke="#e1bd73" stroke-width="2.8"/>
+        </g>
+        <rect x="-50" y="-50" width="100" height="100"
+              filter="url(#yuzey-dokusu)" opacity=".12"/>
+        <circle r="50" fill="url(#gece-golgesi)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- DÜNYA VE AY -->
+  <g id="dunya" transform="translate(415 515)">
+    <g transform="scale(.4)">
+      <circle r="53" fill="url(#dunya-atmosfer)" opacity=".32"
+              filter="url(#ince-parlama)"/>
+      <circle r="51.8" fill="url(#dunya-atmosfer)"/>
+      <g clip-path="url(#birim-daire)">
+        <circle r="50" fill="url(#dunya-renk)"/>
+
+        <g id="dunya-kitalari" stroke-linejoin="round" stroke-width=".7">
+          <path d="M-43 -24 L-36 -32 -30 -34 -26 -39
+                   -17 -38 -11 -33 -15 -27 -10 -22
+                   -17 -19 -20 -13 -26 -12 -29 -6
+                   -34 -10 -36 -17 -42 -18Z"
+                fill="#719552" stroke="#a5ad6d"/>
+          <path d="M-35 -28 L-28 -33 -20 -31 -16 -27
+                   -21 -22 -28 -20 -34 -22Z"
+                fill="#b0a16b"/>
+          <path d="M-27 -10 L-20 -12 -15 -6 -12 -5
+                   -10 0 -15 2 -20 -3 -25 -4Z"
+                fill="#6a904b"/>
+          <path d="M-15 0 L-8 1 -3 7 1 10 0 17
+                   -5 23 -7 31 -12 37 -16 32
+                   -17 24 -21 17 -23 8 -20 2Z"
+                fill="#57813d" stroke="#8ba363"/>
+          <path d="M-18 8 L-11 5 -5 10 -8 18
+                   -14 19 -19 14Z" fill="#3f793d"/>
+          <path d="M-10 21 L-6 19 -9 28 -13 34 -14 29Z"
+                fill="#ab9364"/>
+
+          <path d="M9 -33 L16 -38 22 -37 26 -41 34 -36
+                   38 -32 47 -26 49 -19 43 -17 37 -22
+                   33 -19 27 -22 23 -18 18 -21 12 -21
+                   9 -25 5 -27Z"
+                fill="#8a9959" stroke="#b0ae73"/>
+          <path d="M14 -24 L21 -26 27 -21 26 -16 21 -13
+                   15 -15 12 -12 8 -17 5 -19Z"
+                fill="#738b48"/>
+          <path d="M9 -13 L17 -15 24 -12 28 -6 26 2
+                   22 6 19 15 15 23 9 21 6 12
+                   3 5 4 -3 1 -8 5 -12Z"
+                fill="#a29a58" stroke="#b1a873"/>
+          <path d="M5 -8 L15 -11 22 -7 20 -2 12 1
+                   6 -1Z" fill="#c3ac72"/>
+          <path d="M8 2 L17 1 21 6 17 13 12 15
+                   8 9Z" fill="#578343"/>
+          <path d="M25 11 L28 10 27 18 24 20 23 17Z"
+                fill="#84904b"/>
+          <path d="M35 18 L43 16 48 20 47 28
+                   40 32 33 29 31 24Z"
+                fill="#b89c62"/>
+          <path d="M-13 -42 L-7 -47 0 -47 4 -42
+                   0 -36 -7 -34 -12 -38Z"
+                fill="#d3e3dc"/>
+        </g>
+
+        <g id="dunya-bulutlari" fill="none" stroke="#effaff"
+           stroke-linecap="round">
+          <path d="M-43 -25 Q-32 -34 -21 -32 T-5 -35"
+                stroke-width="2.4" opacity=".79"/>
+          <path d="M-44 -5 C-31 -12 -19 -9 -10 -14"
+                stroke-width="2.8" opacity=".73"/>
+          <path d="M-39 4 Q-26 -2 -20 1"
+                stroke-width="1.6" opacity=".8"/>
+          <path d="M-31 18 C-20 11 -10 12 1 5
+                   S18 -3 31 0"
+                stroke-width="2.2" opacity=".76"/>
+          <path d="M-20 32 Q-7 24 6 27 T29 24"
+                stroke-width="2.6" opacity=".8"/>
+          <path d="M2 -28 Q18 -37 35 -28"
+                stroke-width="2.2" opacity=".7"/>
+          <path d="M-4 -5 C-11 -1 -8 6 -2 4
+                   C5 2 6 -3 1 -5"
+                stroke-width="1.7" opacity=".76"/>
+          <path d="M-18 42 Q-1 36 16 39"
+                stroke-width="3.1" opacity=".85"/>
+        </g>
+
+        <circle r="50" fill="url(#gece-golgesi)"/>
+        <circle r="49.2" fill="none" stroke="url(#dunya-atmosfer)"
+                stroke-width="2.3"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="ay" transform="translate(445 486)">
+    <g transform="scale(.092)">
+      <g clip-path="url(#birim-daire)">
+        <circle r="50" fill="url(#ay-renk)"/>
+        <path d="M-34 -19 Q-17 -36 4 -21 L15 -3
+                 -6 10 -28 3Z" fill="#777a78" opacity=".7"/>
+        <use href="#krater" transform="translate(-19 -19) scale(1.3)"/>
+        <use href="#krater" transform="translate(11 14) scale(1.2)"/>
+        <use href="#krater" transform="translate(-22 22) scale(.8)"/>
+        <circle r="50" fill="url(#gece-golgesi)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- MARS -->
+  <g id="mars" transform="translate(505 555)">
+    <g transform="scale(.28)">
+      <g clip-path="url(#birim-daire)">
+        <circle r="50" fill="url(#mars-renk)"/>
+        <path d="M-45 -15 L-29 -23 -17 -19 -9 -11
+                 7 -13 15 -4 8 2 -5 0 -13 7
+                 -23 3 -27 -3 -43 0Z"
+              fill="#77402a"/>
+        <path d="M-40 14 L-29 10 -15 16 -8 12
+                 5 16 13 25 2 28 -12 25 -22 32
+                 -34 25Z" fill="#8a3e27"/>
+        <path d="M-36 -31 Q-17 -42 3 -44
+                 L20 -39 7 -33 -12 -31 -23 -27Z"
+              fill="#e7b395"/>
+        <path d="M-31 -38 Q-12 -51 12 -44
+                 L7 -39 -4 -37 -16 -39 -24 -35Z"
+              fill="#f5e7da"/>
+        <path d="M-36 8 Q-20 1 -6 6 T20 8"
+              fill="none" stroke="#622b1c" stroke-width="2.6"/>
+        <path d="M-33 11 Q-19 5 -6 9 T16 11"
+              fill="none" stroke="#e39158" stroke-width="1.8"/>
+        <ellipse cx="-16" cy="-17" rx="4" ry="2.8"
+                 fill="#854121" stroke="#d17a42" stroke-width="1"/>
+        <ellipse cx="5" cy="-23" rx="3.3" ry="2.3"
+                 fill="#7a3522" stroke="#d17a42" stroke-width=".8"/>
+        <rect x="-50" y="-50" width="100" height="100"
+              filter="url(#yuzey-dokusu)" opacity=".16"/>
+        <circle r="50" fill="url(#gece-golgesi)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ASTEROİT KUŞAĞI -->
+  <g id="asteroit-kusagi">
+    <g fill="#9b8e7d" opacity=".8">
+      <circle cx="572" cy="477" r="1.6"/>
+      <circle cx="584" cy="493" r="2.1"/>
+      <circle cx="596" cy="463" r="1.4"/>
+      <circle cx="612" cy="478" r="2.5"/>
+      <circle cx="631" cy="459" r="1.5"/>
+      <circle cx="641" cy="481" r="2"/>
+      <circle cx="603" cy="506" r="1.5"/>
+      <circle cx="620" cy="499" r="1.1"/>
+      <circle cx="579" cy="516" r="1.1"/>
+      <circle cx="591" cy="528" r="2"/>
+      <circle cx="612" cy="526" r="1.8"/>
+      <circle cx="634" cy="515" r="1.1"/>
+      <circle cx="645" cy="536" r="1.6"/>
+      <circle cx="572" cy="551" r="1.9"/>
+      <circle cx="585" cy="565" r="1.3"/>
+      <circle cx="606" cy="558" r="2.1"/>
+      <circle cx="624" cy="549" r="1.4"/>
+      <circle cx="635" cy="572" r="2.1"/>
+      <circle cx="595" cy="585" r="2.3"/>
+      <circle cx="615" cy="592" r="1.4"/>
+      <circle cx="575" cy="589" r="1.1"/>
+      <circle cx="586" cy="608" r="1.4"/>
+      <circle cx="630" cy="616" r="2"/>
+      <circle cx="603" cy="631" r="1.4"/>
+      <circle cx="618" cy="643" r="1.2"/>
+      <circle cx="644" cy="600" r="1.1"/>
+      <circle cx="638" cy="497" r="1"/>
+      <circle cx="600" cy="488" r="1.2"/>
+      <circle cx="620" cy="463" r="1"/>
+      <circle cx="580" cy="457" r="1.1"/>
+      <circle cx="636" cy="450" r="1"/>
+      <circle cx="610" cy="611" r="1.2"/>
+      <circle cx="578" cy="630" r="1"/>
+    </g>
+    <g fill="#b0a18c" stroke="#6c6052" stroke-width=".7">
+      <path d="M591 476l3-3 5 1 2 4-4 3-5-1Z"/>
+      <path d="M618 508l4-3 5 2 2 4-3 3-6-1Z"/>
+      <path d="M582 540l3-4 5 1 2 5-4 3-5-1Z"/>
+      <path d="M630 533l4-3 5 2 1 4-5 3-4-2Z"/>
+      <path d="M601 569l4-3 6 2 1 5-5 3-6-3Z"/>
+      <path d="M616 606l3-3 5 2 1 4-4 3-4-2Z"/>
+      <path d="M588 597l3-3 4 1 2 4-4 2-4-1Z"/>
+    </g>
+  </g>
+
+  <!-- JÜPİTER -->
+  <g id="jupiter" transform="translate(770 505)">
+    <g transform="scale(1.6)">
+      <g clip-path="url(#birim-daire)">
+        <circle r="50" fill="url(#jupiter-renk)"/>
+
+        <g id="jupiter-kusaklari" stroke="none">
+          <path d="M-58 -41 Q-25 -44 2 -40 T58 -40
+                   L58 -34 Q20 -31 -8 -35 T-58 -33Z"
+                fill="#ac8264"/>
+          <path d="M-58 -33 Q-26 -36 3 -32 T58 -34
+                   L58 -26 Q27 -25 2 -27 T-58 -24Z"
+                fill="#f1e1c5"/>
+          <path d="M-58 -25 Q-28 -27 -2 -24
+                   T58 -25 L58 -18 Q27 -17 -3 -20
+                   T-58 -18Z" fill="#b68057"/>
+          <path d="M-58 -17 Q-27 -19 -3 -16
+                   T58 -18 L58 -11 Q26 -10 -5 -12
+                   T-58 -9Z" fill="#f4dfba"/>
+          <path d="M-58 -9 Q-30 -13 -2 -9
+                   T58 -11 L58 -4 Q25 -2 -4 -5
+                   T-58 -2Z" fill="#b77b50"/>
+          <path d="M-58 -1 Q-26 -5 -2 -2
+                   T58 -3 L58 6 Q24 9 -4 4
+                   T-58 7Z" fill="#f4dfb7"/>
+          <path d="M-58 7 Q-28 3 -3 8
+                   T58 6 L58 13 Q23 16 -3 13
+                   T-58 15Z" fill="#ae7149"/>
+          <path d="M-58 15 Q-29 12 -3 17
+                   T58 14 L58 23 Q28 27 -1 22
+                   T-58 23Z" fill="#e8c79b"/>
+          <path d="M-58 24 Q-31 20 -6 25
+                   T58 24 L58 30 Q28 33 -1 29
+                   T-58 30Z" fill="#af7753"/>
+          <path d="M-58 31 Q-30 27 -4 32
+                   T58 31 L58 37 Q26 41 -5 37
+                   T-58 39Z" fill="#ecd4af"/>
+          <path d="M-58 40 Q-27 35 -5 41
+                   T58 40 L58 51 -58 51Z"
+                fill="#b58c70"/>
+        </g>
+
+        <g fill="none" stroke-linecap="round">
+          <path d="M-50 -28 Q-29 -31 -13 -27
+                   T18 -26 T48 -28"
+                stroke="#8f6247" stroke-width="1.3" opacity=".8"/>
+          <path d="M-48 -13 Q-34 -17 -17 -12
+                   T14 -12 T48 -13"
+                stroke="#fff2d2" stroke-width="1.8" opacity=".8"/>
+          <path d="M-48 1 Q-34 -3 -19 1
+                   T9 2 T48 1"
+                stroke="#d7a679" stroke-width="1.5"/>
+          <path d="M-47 18 Q-36 12 -28 17
+                   T-12 18 T2 16"
+                stroke="#fff0d1" stroke-width="1.6"/>
+          <path d="M-46 34 Q-31 30 -18 34
+                   T7 36 T39 35"
+                stroke="#956849" stroke-width="1.2"/>
+        </g>
+
+        <g id="buyuk-kirmizi-leke" transform="translate(12 19) rotate(-6)">
+          <ellipse rx="15.5" ry="8" fill="#f3d2a2"/>
+          <ellipse rx="12.8" ry="6.5" fill="#c8724d"/>
+          <ellipse cx="1" cy=".3" rx="9.5" ry="4.8" fill="#a94d35"/>
+          <path d="M-8 -2 Q-2 -6 5 -3 T8 1
+                   Q2 5 -5 2"
+                fill="none" stroke="#df8d61" stroke-width="1.5"/>
+          <path d="M-20 -4 Q-13 -9 -5 -9
+                   M-17 5 Q-9 10 2 9"
+                fill="none" stroke="#f7e2bd" stroke-width="1.7"/>
+        </g>
+
+        <g fill="#dfb88d" opacity=".85">
+          <ellipse cx="-22" cy="-21" rx="4.8" ry="1.6"/>
+          <ellipse cx="13" cy="-5" rx="5.1" ry="1.8"/>
+          <ellipse cx="-29" cy="22" rx="4.2" ry="1.9"/>
+          <ellipse cx="29" cy="-23" rx="3.8" ry="1.3"/>
+          <ellipse cx="-7" cy="32" rx="4.1" ry="1.5"/>
+        </g>
+
+        <rect x="-50" y="-50" width="100" height="100"
+              filter="url(#yuzey-dokusu)" opacity=".085"/>
+        <circle r="50" fill="url(#gece-golgesi)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- GALİLEİ UYDULARI -->
+  <g id="galilei-uydulari">
+    <g id="io" transform="translate(669 540)">
+      <circle r="4.8" fill="#e4bb62"/>
+      <path d="M-3 -2l3-1 2 2-2 2-3-1Z" fill="#a85d2c"/>
+      <path d="M0 2l3-1 1 2-3 1Z" fill="#b28b36"/>
+      <circle r="4.8" fill="url(#gece-golgesi)"/>
+    </g>
+    <g id="europa" transform="translate(680 551)">
+      <circle r="4" fill="#d9c6a7"/>
+      <path d="M-3 -2Q0 0 3 2 M-3 1Q0 -2 2 -3"
+            fill="none" stroke="#a37958" stroke-width=".7"/>
+      <circle r="4" fill="url(#gece-golgesi)"/>
+    </g>
+    <g id="ganymede" transform="translate(858 464)">
+      <circle r="5.8" fill="#b5a78d"/>
+      <path d="M-4 -2l3-2 3 2-1 3-4 1Z"
+            fill="#807563"/>
+      <path d="M-1 3l3-2 2 2-3 2Z" fill="#d1c2a7"/>
+      <circle r="5.8" fill="url(#gece-golgesi)"/>
+    </g>
+    <g id="callisto" transform="translate(874 449)">
+      <circle r="5" fill="#928678"/>
+      <circle cx="-2" cy="-2" r="1.3" fill="#c3b8a4"/>
+      <circle cx="1" cy="1" r="1.1" fill="#b8ae9d"/>
+      <circle r="5" fill="url(#gece-golgesi)"/>
+    </g>
+  </g>
+
+  <!-- SATÜRN: ARKA HALKALAR -->
+  <g id="saturn" transform="translate(1090 540)">
+    <g id="saturn-arka-halkalar" transform="rotate(-18)">
+      <use href="#saturn-halkalari"/>
+    </g>
+
+    <g id="saturn-govdesi" transform="scale(1.32)">
+      <g clip-path="url(#birim-daire)">
+        <circle r="50" fill="url(#saturn-renk)"/>
+
+        <g id="saturn-kusaklari">
+          <path d="M-55 -35 Q-9 -40 55 -34
+                   L55 -27 Q-3 -31 -55 -26Z"
+                fill="#c5a568" opacity=".7"/>
+          <path d="M-55 -24 Q-8 -28 55 -22
+                   L55 -16 Q-7 -21 -55 -17Z"
+                fill="#f4dfaa" opacity=".85"/>
+          <path d="M-55 -15 Q-8 -19 55 -14
+                   L55 -9 Q-3 -13 -55 -8Z"
+                fill="#bf9a5e" opacity=".62"/>
+          <path d="M-55 -7 Q-8 -11 55 -6
+                   L55 2 Q-3 -2 -55 3Z"
+                fill="#efdaa4" opacity=".85"/>
+          <path d="M-55 4 Q-7 0 55 5
+                   L55 10 Q-7 7 -55 12Z"
+                fill="#b89b64" opacity=".65"/>
+          <path d="M-55 13 Q-5 9 55 14
+                   L55 22 Q-8 17 -55 23Z"
+                fill="#e7ce92" opacity=".9"/>
+          <path d="M-55 25 Q-7 20 55 25
+                   L55 30 Q-7 26 -55 32Z"
+                fill="#b99c68" opacity=".6"/>
+          <path d="M-55 34 Q-7 29 55 35
+                   L55 41 Q-7 36 -55 42Z"
+                fill="#ddc28b"/>
+        </g>
+
+        <g fill="none" stroke-linecap="round" opacity=".55">
+          <path d="M-46 -21 Q-8 -26 37 -21"
+                stroke="#fff0bc" stroke-width="1.1"/>
+          <path d="M-45 -4 Q-9 -8 43 -3"
+                stroke="#b8975e" stroke-width="1"/>
+          <path d="M-45 17 Q-7 13 40 17"
+                stroke="#f7e4ae" stroke-width="1.2"/>
+          <path d="M-37 30 Q-7 26 33 30"
+                stroke="#a78c5c" stroke-width="1"/>
+        </g>
+
+        <rect x="-50" y="-50" width="100" height="100"
+              filter="url(#yuzey-dokusu)" opacity=".06"/>
+        <circle r="50" fill="url(#gece-golgesi)"/>
+      </g>
+    </g>
+
+    <!-- ÖN HALKALAR VE GEZEGEN GÖLGESİ -->
+    <g id="saturn-on-halkalar" transform="rotate(-18)"
+       clip-path="url(#saturn-on-yari)">
+      <use href="#saturn-halkalari"/>
+      <g mask="url(#saturn-halka-maskesi)">
+        <path d="M-5 -4 L70 -4 109 55 21 55Z"
+              fill="url(#saturn-golge)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- URANÜS -->
+  <g id="uranus" transform="translate(1400 510)">
+    <g id="uranus-arka-halka" transform="rotate(-78)">
+      <ellipse rx="54" ry="12" fill="none" stroke="#88b8c5"
+               stroke-width="1.5" opacity=".68"/>
+      <ellipse rx="57" ry="12.8" fill="none" stroke="#618b9a"
+               stroke-width=".65" opacity=".5"/>
+    </g>
+
+    <g transform="scale(.72)">
+      <g clip-path="url(#birim-daire)">
+        <circle r="50" fill="url(#uranus-renk)"/>
+        <g fill="none" stroke-linecap="round">
+          <path d="M-52 -24 Q-8 -29 52 -23"
+                stroke="#b5e4df" stroke-width="5" opacity=".29"/>
+          <path d="M-52 -10 Q-8 -15 52 -9"
+                stroke="#72bdbb" stroke-width="4" opacity=".24"/>
+          <path d="M-52 4 Q-8 0 52 5"
+                stroke="#b2e1dc" stroke-width="6" opacity=".23"/>
+          <path d="M-52 22 Q-8 18 52 23"
+                stroke="#74b6bb" stroke-width="5" opacity=".26"/>
+        </g>
+        <circle r="50" fill="url(#gece-golgesi)"/>
+      </g>
+    </g>
+
+    <g id="uranus-on-halka" transform="rotate(-78)"
+       clip-path="url(#saturn-on-yari)">
+      <ellipse rx="54" ry="12" fill="none" stroke="#a3d0d7"
+               stroke-width="1.2" opacity=".76"/>
+      <ellipse rx="57" ry="12.8" fill="none" stroke="#729eac"
+               stroke-width=".65" opacity=".6"/>
+    </g>
+  </g>
+
+  <!-- NEPTÜN -->
+  <g id="neptun" transform="translate(1580 560)">
+    <g transform="scale(.68)">
+      <g clip-path="url(#birim-daire)">
+        <circle r="50" fill="url(#neptun-renk)"/>
+        <g fill="none" stroke-linecap="round">
+          <path d="M-53 -30 Q-23 -35 4 -29 T53 -28"
+                stroke="#6ba1ed" stroke-width="5" opacity=".5"/>
+          <path d="M-53 -15 Q-22 -19 2 -13 T53 -12"
+                stroke="#2148a3" stroke-width="4" opacity=".65"/>
+          <path d="M-53 9 Q-23 4 0 10 T53 11"
+                stroke="#5389e2" stroke-width="5" opacity=".46"/>
+          <path d="M-52 30 Q-22 24 4 30 T53 31"
+                stroke="#173f9b" stroke-width="4" opacity=".65"/>
+        </g>
+
+        <g id="neptun-koyu-leke" transform="translate(-7 0) rotate(-8)">
+          <ellipse rx="16" ry="8.5" fill="#22449d"/>
+          <ellipse cx="1" cy=".4" rx="12.5" ry="6.2" fill="#18347e"/>
+          <path d="M-15 -4 Q-4 -11 9 -7"
+                fill="none" stroke="#7fa9f0" stroke-width="1.3" opacity=".85"/>
+        </g>
+
+        <g fill="none" stroke="#d8ecff" stroke-linecap="round">
+          <path d="M-43 -24 Q-27 -29 -8 -26"
+                stroke-width="2.3" opacity=".88"/>
+          <path d="M4 -30 Q20 -31 31 -28"
+                stroke-width="1.7" opacity=".72"/>
+          <path d="M-33 12 Q-18 8 -6 11"
+                stroke-width="2.4" opacity=".83"/>
+          <path d="M8 15 Q25 12 43 17"
+                stroke-width="1.8" opacity=".76"/>
+          <path d="M-27 34 Q-12 30 6 32"
+                stroke-width="1.8" opacity=".7"/>
+          <path d="M-42 -8 Q-34 -10 -28 -9"
+                stroke-width="1.6" opacity=".75"/>
+        </g>
+
+        <circle r="50" fill="url(#gece-golgesi)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- KUİPER KUŞAĞI -->
+  <g id="kuiper-kusagi">
+    <g fill="#8c91a3" opacity=".63">
+      <circle cx="1690" cy="432" r="1.4"/>
+      <circle cx="1712" cy="455" r="1.1"/>
+      <circle cx="1734" cy="425" r="1.6"/>
+      <circle cx="1754" cy="448" r="1.2"/>
+      <circle cx="1777" cy="418" r="1.5"/>
+      <circle cx="1791" cy="460" r="1.1"/>
+      <circle cx="1812" cy="434" r="1.6"/>
+      <circle cx="1837" cy="453" r="1.2"/>
+      <circle cx="1857" cy="422" r="1.4"/>
+      <circle cx="1881" cy="449" r="1.2"/>
+      <circle cx="1906" cy="428" r="1.4"/>
+
+      <circle cx="1680" cy="478" r="1.4"/>
+      <circle cx="1706" cy="498" r="1.7"/>
+      <circle cx="1725" cy="473" r="1.3"/>
+      <circle cx="1749" cy="501" r="1.1"/>
+      <circle cx="1771" cy="478" r="1.9"/>
+      <circle cx="1797" cy="503" r="1.2"/>
+      <circle cx="1817" cy="482" r="1.6"/>
+      <circle cx="1840" cy="506" r="1.1"/>
+      <circle cx="1863" cy="477" r="1.6"/>
+      <circle cx="1884" cy="501" r="1.5"/>
+      <circle cx="1909" cy="480" r="1.4"/>
+
+      <circle cx="1688" cy="531" r="1.2"/>
+      <circle cx="1718" cy="554" r="1.6"/>
+      <circle cx="1736" cy="526" r="1.3"/>
+      <circle cx="1751" cy="546" r="1.2"/>
+      <circle cx="1778" cy="526" r="1.5"/>
+      <circle cx="1804" cy="548" r="1.7"/>
+      <circle cx="1829" cy="529" r="1.2"/>
+      <circle cx="1850" cy="555" r="1.6"/>
+      <circle cx="1871" cy="531" r="1.2"/>
+      <circle cx="1898" cy="551" r="1.7"/>
+
+      <circle cx="1681" cy="591" r="1.5"/>
+      <circle cx="1704" cy="576" r="1.2"/>
+      <circle cx="1729" cy="603" r="1.6"/>
+      <circle cx="1753" cy="584" r="1.3"/>
+      <circle cx="1776" cy="609" r="1.8"/>
+      <circle cx="1795" cy="582" r="1.1"/>
+      <circle cx="1818" cy="606" r="1.6"/>
+      <circle cx="1844" cy="580" r="1.3"/>
+      <circle cx="1868" cy="601" r="1.7"/>
+      <circle cx="1893" cy="581" r="1.2"/>
+      <circle cx="1910" cy="609" r="1.4"/>
+
+      <circle cx="1695" cy="630" r="1.2"/>
+      <circle cx="1716" cy="651" r="1.7"/>
+      <circle cx="1738" cy="628" r="1.3"/>
+      <circle cx="1760" cy="652" r="1.6"/>
+      <circle cx="1785" cy="635" r="1.2"/>
+      <circle cx="1807" cy="660" r="1.7"/>
+      <circle cx="1830" cy="634" r="1.4"/>
+      <circle cx="1856" cy="657" r="1.2"/>
+      <circle cx="1879" cy="635" r="1.6"/>
+      <circle cx="1904" cy="659" r="1.3"/>
+
+      <circle cx="1710" cy="682" r="1.3"/>
+      <circle cx="1743" cy="693" r="1.2"/>
+      <circle cx="1776" cy="680" r="1.5"/>
+      <circle cx="1811" cy="697" r="1.2"/>
+      <circle cx="1841" cy="680" r="1.6"/>
+      <circle cx="1873" cy="694" r="1.4"/>
+      <circle cx="1905" cy="678" r="1.3"/>
+    </g>
+
+    <g fill="#aaa3a1" stroke="#696875" stroke-width=".7" opacity=".74">
+      <path d="M1701 451l3-3 5 1 2 4-4 3-5-2Z"/>
+      <path d="M1768 490l3-3 4 1 2 4-3 3-5-1Z"/>
+      <path d="M1837 473l4-3 5 2 1 4-4 3-5-2Z"/>
+      <path d="M1881 521l3-3 4 2 1 4-4 2-4-2Z"/>
+      <path d="M1722 534l4-3 5 2 1 5-5 2-4-2Z"/>
+      <path d="M1812 567l3-3 5 1 2 4-4 3-5-2Z"/>
+      <path d="M1864 625l4-3 5 2 1 4-4 3-5-2Z"/>
+      <path d="M1779 623l3-3 5 1 2 4-4 3-5-2Z"/>
+      <path d="M1734 666l3-3 5 2 1 4-4 3-4-2Z"/>
+    </g>
+  </g>
+
+  <!-- PLÜTON -->
+  <g id="pluton" transform="translate(1760 515)">
+    <g transform="scale(.12)">
+      <g clip-path="url(#birim-daire)">
+        <circle r="50" fill="url(#pluton-renk)"/>
+        <path d="M-42 -18 Q-30 -36 -10 -28
+                 L4 -8 -4 9 -28 15 -44 2Z"
+              fill="#966e54"/>
+        <path d="M-10 -3 C-21 -13 -11 -28 1 -27
+                 C11 -28 18 -21 20 -14
+                 C29 -26 39 -20 40 -9
+                 C43 4 30 16 20 23
+                 L8 33 -2 20Z"
+              fill="#ead6bb"/>
+        <path d="M-7 -6 C-12 -17 -3 -24 4 -22
+                 Q17 -18 19 -7 L16 8Z"
+              fill="#f1e2ca" opacity=".8"/>
+        <path d="M-39 17 Q-26 9 -17 17
+                 L-10 30 -19 39 -32 34Z"
+              fill="#a87d60"/>
+        <path d="M-18 34 Q-1 27 10 39
+                 L2 46 -12 44Z" fill="#c5a28b"/>
+        <rect x="-50" y="-50" width="100" height="100"
+              filter="url(#yuzey-dokusu)" opacity=".17"/>
+        <circle r="50" fill="url(#gece-golgesi)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- KUYRUKLU YILDIZ -->
+  <g id="kuyruklu-yildiz">
+    <path d="M1428 278 C1490 268 1568 229 1640 181
+             C1560 241 1508 281 1431 289Z"
+          fill="url(#kuyruk)" filter="url(#ince-parlama)" opacity=".8"/>
+    <path d="M1428 278 C1496 267 1574 224 1650 178
+             C1568 242 1508 277 1430 288Z"
+          fill="url(#kuyruk)"/>
+    <path d="M1429 283 C1495 284 1570 251 1659 213
+             C1570 257 1491 294 1430 288Z"
+          fill="url(#toz-kuyrugu)"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M1430 283 Q1516 257 1609 207"
+            stroke="#b5edff" stroke-width="1.2" opacity=".47"/>
+      <path d="M1430 284 Q1513 270 1618 232"
+            stroke="#8ac8ff" stroke-width=".8" opacity=".36"/>
+      <path d="M1430 285 Q1504 285 1595 247"
+            stroke="#f0ddb1" stroke-width="1" opacity=".37"/>
+    </g>
+    <circle cx="1428" cy="283" r="10" fill="#84caff"
+            opacity=".4" filter="url(#ince-parlama)"/>
+    <circle cx="1428" cy="283" r="4.5" fill="#bdeaff"/>
+    <path d="M1425 280l4-1 3 4-2 4-5-1-2-3Z"
+          fill="#f1ffff"/>
+  </g>
+
+  <!-- BAŞLIK VE SAYFA DÜZENİ -->
+  <g id="baslik-alani" font-family="Arial, Helvetica, sans-serif">
+    <path d="M70 67H112" stroke="#e9b66f" stroke-width="2"/>
+    <text x="126" y="73" fill="#d9b783" font-size="15"
+          letter-spacing="3.2" font-weight="600">ASTRONOMİ</text>
+
+    <text x="67" y="144" fill="#f5f7fc" font-size="64"
+          font-weight="700" letter-spacing="3">GÜNEŞ SİSTEMİ</text>
+
+    <path d="M70 165H490" stroke="#7488a9" stroke-width="1" opacity=".6"/>
+    <text x="71" y="194" fill="#b7c8df" font-size="17"
+          letter-spacing="1.6">GEZEGENLER VE GÜNEŞ ÇEVRESİNDEKİ YOLCULUK</text>
+  </g>
+
+  <!-- GÖK CİSİMLERİNE AİT KILAVUZ ÇİZGİLERİ -->
+  <g id="kilavuz-cizgileri" fill="none" stroke="#93a9c7"
+     stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+     opacity=".75">
+    <path d="M250 533V653L224 677V704"/>
+    <path d="M325 581V624L307 642V751"/>
+    <path d="M415 538V603L403 615V704"/>
+    <path d="M505 572V639L496 648V751"/>
+    <path d="M610 648V682"/>
+    <path d="M770 590V704"/>
+    <path d="M1090 613V704"/>
+    <path d="M1400 550V704"/>
+    <path d="M1580 598V704"/>
+    <path d="M1760 525V704"/>
+    <path d="M1806 704V775H1740"/>
+    <path d="M-5 763H83L106 731"/>
+  </g>
+
+  <g id="kilavuz-noktalari" fill="#b8cce8" opacity=".88">
+    <circle cx="250" cy="533" r="2"/>
+    <circle cx="325" cy="581" r="2"/>
+    <circle cx="415" cy="538" r="2"/>
+    <circle cx="505" cy="572" r="2"/>
+    <circle cx="610" cy="648" r="2"/>
+    <circle cx="770" cy="590" r="2"/>
+    <circle cx="1090" cy="613" r="2"/>
+    <circle cx="1400" cy="550" r="2"/>
+    <circle cx="1580" cy="598" r="2"/>
+    <circle cx="1760" cy="525" r="2"/>
+  </g>
+
+  <!-- TÜRKÇE ETİKETLER -->
+  <g id="etiketler" font-family="Arial, Helvetica, sans-serif"
+     text-anchor="middle">
+    <g id="gunes-etiketi" text-anchor="start">
+      <text x="70" y="793" font-size="24" font-weight="700"
+            fill="#ffcc75">Güneş</text>
+      <text x="70" y="818" font-size="15" fill="#d9c39e">Gökadamızın yıldızı</text>
+    </g>
+
+    <g id="merkur-etiketi">
+      <text x="224" y="728" font-size="20" font-weight="700"
+            fill="#f0e5d6">Merkür</text>
+      <text x="224" y="750" font-size="15" fill="#b8c7dc">0,39 AB</text>
+    </g>
+
+    <g id="venus-etiketi">
+      <text x="307" y="775" font-size="20" font-weight="700"
+            fill="#f8e7bc">Venüs</text>
+      <text x="307" y="797" font-size="15" fill="#b8c7dc">0,72 AB</text>
+    </g>
+
+    <g id="dunya-etiketi">
+      <text x="403" y="728" font-size="20" font-weight="700"
+            fill="#c4e9ff">Dünya</text>
+      <text x="403" y="750" font-size="15" fill="#b8c7dc">1 AB</text>
+    </g>
+
+    <g id="mars-etiketi">
+      <text x="496" y="775" font-size="20" font-weight="700"
+            fill="#f4b49a">Mars</text>
+      <text x="496" y="797" font-size="15" fill="#b8c7dc">1,52 AB</text>
+    </g>
+
+    <g id="asteroit-etiketi">
+      <text x="610" y="707" font-size="18" font-weight="600"
+            fill="#d7cbbb">Asteroit</text>
+      <text x="610" y="729" font-size="18" font-weight="600"
+            fill="#d7cbbb">kuşağı</text>
+    </g>
+
+    <g id="jupiter-etiketi">
+      <text x="770" y="733" font-size="25" font-weight="700"
+            fill="#f4dfc0">Jüpiter</text>
+      <text x="770" y="759" font-size="17" fill="#c3cfe0">5,2 AB</text>
+    </g>
+
+    <g id="saturn-etiketi">
+      <text x="1090" y="733" font-size="25" font-weight="700"
+            fill="#f2dfad">Satürn</text>
+      <text x="1090" y="759" font-size="17" fill="#c3cfe0">9,5 AB</text>
+    </g>
+
+    <g id="uranus-etiketi">
+      <text x="1400" y="733" font-size="24" font-weight="700"
+            fill="#b8e8e4">Uranüs</text>
+      <text x="1400" y="759" font-size="17" fill="#c3cfe0">19,2 AB</text>
+    </g>
+
+    <g id="neptun-etiketi">
+      <text x="1580" y="733" font-size="23" font-weight="700"
+            fill="#b7d2ff">Neptün</text>
+      <text x="1580" y="759" font-size="17" fill="#c3cfe0">30,1 AB</text>
+    </g>
+
+    <g id="pluton-etiketi">
+      <text x="1760" y="733" font-size="22" font-weight="700"
+            fill="#e8d2bf">Plüton</text>
+      <text x="1760" y="758" font-size="16" fill="#c3cfe0">39,5 AB</text>
+      <text x="1760" y="803" font-size="15" fill="#b7c6db">Cüce gezegen</text>
+    </g>
+
+    <g id="kuiper-etiketi">
+      <text x="1812" y="360" font-size="18" font-weight="600"
+            fill="#c9ccdc">Kuiper kuşağı</text>
+      <path d="M1812 370V400L1800 415" fill="none"
+            stroke="#8fa3c0" stroke-width="1" opacity=".7"/>
+    </g>
+
+    <g id="kuyruklu-yildiz-etiketi">
+      <text x="1382" y="310" font-size="16" fill="#bce5ff"
+            text-anchor="end">Kuyruklu yıldız</text>
+      <path d="M1390 304L1418 287" fill="none"
+            stroke="#a2cbe5" stroke-width="1" opacity=".7"/>
+    </g>
+
+    <g id="ay-etiketi">
+      <text x="450" y="473" font-size="14" fill="#d0dbea">Ay</text>
+    </g>
+
+    <g id="galilei-etiketi">
+      <text x="770" y="626" font-size="15" fill="#b9c9df">Dört Galilei uydusu</text>
+    </g>
+  </g>
+
+  <!-- ALT BİLGİ -->
+  <g id="alt-bilgi" font-family="Arial, Helvetica, sans-serif">
+    <path d="M70 915H1850" stroke="#627695" stroke-width="1" opacity=".46"/>
+    <path d="M70 915H168" stroke="#e0b36e" stroke-width="2" opacity=".85"/>
+
+    <text x="70" y="955" font-size="16" fill="#b9c8dc">
+      AB = Astronomik birim
+    </text>
+    <text x="70" y="982" font-size="15" fill="#91a4bf">
+      1 AB, Dünya ile Güneş arasındaki ortalama uzaklığa yakındır.
+    </text>
+
+    <text x="1850" y="1018" font-size="16" fill="#b7c7dc"
+          text-anchor="end">Boyutlar ve uzaklıklar ölçekli değildir.</text>
+  </g>
+
+</svg>

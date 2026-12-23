@@ -1,0 +1,974 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="594mm" height="420mm"
+     viewBox="0 0 5940 4200"
+     font-family="'Helvetica Neue', Arial, sans-serif"
+     fill="#1B2A41">
+
+  <title>Güneş Sistemi</title>
+  <desc>
+    Gezegenlerin, seçilmiş uyduların, Asteroit Kuşağı'nın ve Kuiper
+    Kuşağı'nın bilimsel şeması. Boyutlar ölçekli, uzaklıklar temsilidir.
+    Bir çizim birimi 150 kilometreye karşılık gelir.
+  </desc>
+
+  <defs>
+    <!-- Teknik kâğıt ızgarası -->
+    <pattern id="ince-izgara" width="100" height="100"
+             patternUnits="userSpaceOnUse">
+      <path d="M 100 0 H 0 V 100" fill="none"
+            stroke="#1B2A41" stroke-width="1.4" opacity="0.065"/>
+    </pattern>
+
+    <pattern id="ana-izgara" width="500" height="500"
+             patternUnits="userSpaceOnUse">
+      <rect width="500" height="500" fill="url(#ince-izgara)"/>
+      <path d="M 500 0 H 0 V 500" fill="none"
+            stroke="#1B2A41" stroke-width="2" opacity="0.09"/>
+    </pattern>
+
+    <!-- Güneş ve gezegen yüzeyleri -->
+    <radialGradient id="gunes-renk"
+                    gradientUnits="userSpaceOnUse"
+                    cx="-4142" cy="1800" r="4642"
+                    fx="-4700" fy="1100">
+      <stop offset="0" stop-color="#FFF0A6"/>
+      <stop offset="0.82" stop-color="#F9CB65"/>
+      <stop offset="0.97" stop-color="#ECA441"/>
+      <stop offset="1" stop-color="#D8832D"/>
+    </radialGradient>
+
+    <radialGradient id="merkur-renk" cx="30%" cy="25%" r="78%">
+      <stop offset="0" stop-color="#E2D8C9"/>
+      <stop offset="0.55" stop-color="#ACA399"/>
+      <stop offset="1" stop-color="#716D68"/>
+    </radialGradient>
+
+    <radialGradient id="venus-renk" cx="30%" cy="25%" r="78%">
+      <stop offset="0" stop-color="#FBE1A4"/>
+      <stop offset="0.55" stop-color="#D9AB65"/>
+      <stop offset="1" stop-color="#9E7545"/>
+    </radialGradient>
+
+    <radialGradient id="dunya-renk" cx="30%" cy="25%" r="78%">
+      <stop offset="0" stop-color="#90C7DE"/>
+      <stop offset="0.5" stop-color="#4389B2"/>
+      <stop offset="1" stop-color="#235373"/>
+    </radialGradient>
+
+    <radialGradient id="mars-renk" cx="30%" cy="25%" r="78%">
+      <stop offset="0" stop-color="#F0B38A"/>
+      <stop offset="0.52" stop-color="#C57450"/>
+      <stop offset="1" stop-color="#88482F"/>
+    </radialGradient>
+
+    <radialGradient id="jupiter-renk" cx="30%" cy="26%" r="78%">
+      <stop offset="0" stop-color="#F5DDBA"/>
+      <stop offset="0.55" stop-color="#D9B38C"/>
+      <stop offset="1" stop-color="#A57F60"/>
+    </radialGradient>
+
+    <radialGradient id="saturn-renk" cx="30%" cy="25%" r="78%">
+      <stop offset="0" stop-color="#F9E8B9"/>
+      <stop offset="0.55" stop-color="#DFC58E"/>
+      <stop offset="1" stop-color="#A78D59"/>
+    </radialGradient>
+
+    <radialGradient id="uranus-renk" cx="30%" cy="25%" r="78%">
+      <stop offset="0" stop-color="#C5EAE5"/>
+      <stop offset="0.55" stop-color="#87C6C7"/>
+      <stop offset="1" stop-color="#579499"/>
+    </radialGradient>
+
+    <radialGradient id="neptun-renk" cx="30%" cy="25%" r="78%">
+      <stop offset="0" stop-color="#8AB5E9"/>
+      <stop offset="0.55" stop-color="#497DBD"/>
+      <stop offset="1" stop-color="#2D528B"/>
+    </radialGradient>
+
+    <radialGradient id="uydu-renk" cx="28%" cy="22%" r="80%">
+      <stop offset="0" stop-color="#EEEAE0"/>
+      <stop offset="0.6" stop-color="#B8B4AA"/>
+      <stop offset="1" stop-color="#77766F"/>
+    </radialGradient>
+
+    <linearGradient id="jupiter-golge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="0.48" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#483628" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <linearGradient id="saturn-golge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#534124" stop-opacity="0.23"/>
+    </linearGradient>
+
+    <!-- Yerel koordinatlarda yüzey kırpma alanları -->
+    <clipPath id="dunya-kirp">
+      <circle r="43"/>
+    </clipPath>
+
+    <clipPath id="mars-kirp">
+      <circle r="23"/>
+    </clipPath>
+
+    <clipPath id="jupiter-kirp">
+      <circle r="477"/>
+    </clipPath>
+
+    <clipPath id="saturn-kirp">
+      <circle r="402"/>
+    </clipPath>
+
+    <clipPath id="uranus-kirp">
+      <circle r="170"/>
+    </clipPath>
+
+    <clipPath id="neptun-kirp">
+      <circle r="165"/>
+    </clipPath>
+
+    <!-- Satürn'ün ön yarısındaki halka alanı -->
+    <clipPath id="halka-on-kirp">
+      <rect x="-930" y="0" width="1860" height="220"/>
+    </clipPath>
+
+    <!-- Güneş yüzey dokusu -->
+    <pattern id="gunes-doku" width="160" height="130"
+             patternUnits="userSpaceOnUse">
+      <path d="M 8 36 Q 32 12 61 30
+               M 82 83 Q 115 53 148 76
+               M 24 113 Q 46 101 67 115"
+            fill="none" stroke="#A95D1E"
+            stroke-width="4" opacity="0.16"/>
+      <circle cx="108" cy="19" r="5" fill="#FFF1AD" opacity="0.5"/>
+      <circle cx="38" cy="66" r="7" fill="#B96B22" opacity="0.2"/>
+    </pattern>
+
+    <clipPath id="gunes-kirp">
+      <circle cx="-4142" cy="1800" r="4642"/>
+    </clipPath>
+
+    <!-- Satürn halka geometrisi -->
+    <g id="saturn-halka-geometri">
+      <path d="M -912 0
+               A 912 206 0 1 0 912 0
+               A 912 206 0 1 0 -912 0 Z
+               M -875 0
+               A 875 192 0 1 0 875 0
+               A 875 192 0 1 0 -875 0 Z"
+            fill="#C7AD78" fill-rule="evenodd"/>
+
+      <path d="M -865 0
+               A 865 188 0 1 0 865 0
+               A 865 188 0 1 0 -865 0 Z
+               M -765 0
+               A 765 157 0 1 0 765 0
+               A 765 157 0 1 0 -765 0 Z"
+            fill="#D6C299" fill-rule="evenodd"/>
+
+      <path d="M -745 0
+               A 745 151 0 1 0 745 0
+               A 745 151 0 1 0 -745 0 Z
+               M -635 0
+               A 635 122 0 1 0 635 0
+               A 635 122 0 1 0 -635 0 Z"
+            fill="#BCA574" fill-rule="evenodd"/>
+
+      <path d="M -625 0
+               A 625 119 0 1 0 625 0
+               A 625 119 0 1 0 -625 0 Z
+               M -565 0
+               A 565 101 0 1 0 565 0
+               A 565 101 0 1 0 -565 0 Z"
+            fill="#D5C5A5" fill-rule="evenodd"/>
+
+      <g fill="none" stroke="#786646" stroke-width="2" opacity="0.65">
+        <ellipse rx="912" ry="206"/>
+        <ellipse rx="875" ry="192"/>
+        <ellipse rx="865" ry="188"/>
+        <ellipse rx="765" ry="157"/>
+        <ellipse rx="745" ry="151"/>
+        <ellipse rx="635" ry="122"/>
+        <ellipse rx="565" ry="101"/>
+        <ellipse rx="826" ry="176" opacity="0.5"/>
+        <ellipse rx="799" ry="167" opacity="0.5"/>
+        <ellipse rx="699" ry="140" opacity="0.5"/>
+      </g>
+    </g>
+
+    <!-- Ortak çizgi biçimleri -->
+    <style>
+      .ince {
+        fill: none;
+        stroke: #1B2A41;
+        stroke-width: 2.5;
+      }
+      .kilavuz {
+        fill: none;
+        stroke: #1B2A41;
+        stroke-width: 2.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .kontur {
+        stroke: #1B2A41;
+        stroke-width: 3;
+      }
+      .eksen {
+        fill: none;
+        stroke: #1B2A41;
+        stroke-width: 3;
+        stroke-dasharray: 13 10;
+        opacity: 0.8;
+      }
+      .kucuk {
+        font-size: 34px;
+      }
+      .veri {
+        font-size: 37px;
+      }
+      .etiket {
+        font-size: 42px;
+        font-weight: 600;
+      }
+      .bolum {
+        font-size: 40px;
+        font-weight: 700;
+        letter-spacing: 3px;
+      }
+      .soluk {
+        fill: #526176;
+      }
+    </style>
+  </defs>
+
+  <!-- Arka plan -->
+  <g id="arka-plan">
+    <rect width="5940" height="4200" fill="#F7F5EF"/>
+    <rect width="5940" height="4200" fill="url(#ana-izgara)"/>
+  </g>
+
+  <!-- Güneş -->
+  <g id="gunes">
+    <circle cx="-4142" cy="1800" r="4642" fill="url(#gunes-renk)"/>
+    <g clip-path="url(#gunes-kirp)">
+      <rect x="0" y="0" width="520" height="4200"
+            fill="url(#gunes-doku)"/>
+      <g fill="none" stroke="#A65A1F" opacity="0.22">
+        <path d="M -35 1180 Q 150 1120 260 1205
+                 T 490 1290" stroke-width="7"/>
+        <path d="M -50 1870 Q 160 1790 295 1880
+                 T 515 1950" stroke-width="8"/>
+        <path d="M -30 2440 Q 100 2380 220 2425
+                 T 440 2500" stroke-width="6"/>
+      </g>
+    </g>
+    <circle cx="-4142" cy="1800" r="4642"
+            fill="none" stroke="#B77028" stroke-width="4"/>
+  </g>
+
+  <!-- Başlık -->
+  <g id="baslik">
+    <text x="600" y="370" font-size="142" font-weight="700"
+          letter-spacing="6">GÜNEŞ SİSTEMİ</text>
+    <text x="605" y="510" font-size="53" font-weight="400">
+      Boyutlar ölçekli, uzaklıklar temsilidir
+    </text>
+    <path d="M 600 620 H 5740" class="ince"/>
+    <path d="M 600 620 H 1240" fill="none"
+          stroke="#1B2A41" stroke-width="9"/>
+  </g>
+
+  <!-- Asteroit ve Kuiper kuşakları -->
+  <g id="kusaklar">
+    <g id="asteroit-kusagi" fill="#8C8276"
+       stroke="#645C52" stroke-width="1.2">
+      <g opacity="0.88">
+        <path d="M 1480 1334 l 8 -6 10 5 -1 12 -11 4 -8 -7 Z"/>
+        <path d="M 1435 1384 l 7 -5 8 3 3 9 -8 5 -9 -4 Z"/>
+        <path d="M 1520 1416 l 10 -8 12 5 4 13 -11 9 -12 -4 Z"/>
+        <path d="M 1464 1461 l 6 -4 7 5 -2 9 -8 1 Z"/>
+        <path d="M 1502 1514 l 7 -6 9 3 2 10 -9 6 -8 -4 Z"/>
+        <path d="M 1433 1562 l 11 -6 9 7 -3 12 -12 4 -7 -8 Z"/>
+        <path d="M 1534 1589 l 8 -7 10 7 -1 10 -9 5 -8 -5 Z"/>
+        <path d="M 1472 1632 l 12 -9 13 7 2 15 -13 8 -12 -6 Z"/>
+        <path d="M 1514 1691 l 5 -4 8 4 -1 8 -8 3 Z"/>
+        <path d="M 1449 1728 l 8 -8 11 4 3 11 -9 9 -10 -4 Z"/>
+        <path d="M 1496 1773 l 8 -5 9 6 -2 11 -10 4 -7 -7 Z"/>
+        <path d="M 1540 1824 l 7 -7 10 5 -1 13 -11 5 -7 -5 Z"/>
+        <path d="M 1468 1859 l 13 -8 13 9 -1 14 -12 8 -14 -7 Z"/>
+        <path d="M 1433 1914 l 6 -6 8 4 2 9 -8 5 -7 -3 Z"/>
+        <path d="M 1512 1940 l 9 -7 11 5 2 11 -11 8 -10 -6 Z"/>
+        <path d="M 1479 1991 l 7 -5 8 4 -1 9 -8 5 -7 -4 Z"/>
+        <path d="M 1540 2028 l 7 -6 8 5 -1 9 -9 4 -6 -4 Z"/>
+        <path d="M 1446 2070 l 10 -7 11 6 -1 13 -11 6 -9 -6 Z"/>
+        <path d="M 1500 2118 l 11 -8 12 7 -2 14 -11 7 -11 -7 Z"/>
+        <path d="M 1466 2170 l 7 -4 8 3 -1 10 -9 4 -6 -6 Z"/>
+        <path d="M 1531 2202 l 7 -6 8 6 -2 9 -8 4 -6 -6 Z"/>
+        <path d="M 1488 2257 l 8 -6 10 5 -1 11 -9 5 -8 -5 Z"/>
+      </g>
+      <g fill="#A49A8C" stroke="none">
+        <circle cx="1518" cy="1360" r="3"/>
+        <circle cx="1458" cy="1415" r="4"/>
+        <circle cx="1481" cy="1492" r="3"/>
+        <circle cx="1547" cy="1490" r="3"/>
+        <circle cx="1494" cy="1550" r="4"/>
+        <circle cx="1450" cy="1610" r="3"/>
+        <circle cx="1518" cy="1648" r="4"/>
+        <circle cx="1431" cy="1677" r="3"/>
+        <circle cx="1539" cy="1739" r="4"/>
+        <circle cx="1474" cy="1798" r="3"/>
+        <circle cx="1516" cy="1841" r="3"/>
+        <circle cx="1455" cy="1891" r="4"/>
+        <circle cx="1544" cy="1979" r="3"/>
+        <circle cx="1458" cy="2016" r="3"/>
+        <circle cx="1503" cy="2057" r="4"/>
+        <circle cx="1542" cy="2136" r="3"/>
+        <circle cx="1440" cy="2206" r="3"/>
+        <circle cx="1515" cy="2240" r="4"/>
+      </g>
+    </g>
+
+    <g id="kuiper-kusagi" fill="#92969B"
+       stroke="#65707B" stroke-width="1.3">
+      <path d="M 5551 1337 l 9 -6 10 6 -1 11 -9 5 -8 -6 Z"/>
+      <path d="M 5692 1360 l 6 -4 7 4 -1 8 -7 3 -5 -4 Z"/>
+      <path d="M 5610 1404 l 13 -8 12 7 2 14 -12 8 -12 -6 Z"/>
+      <path d="M 5518 1446 l 7 -6 9 4 -1 10 -8 5 -7 -5 Z"/>
+      <path d="M 5661 1476 l 10 -7 11 5 2 12 -10 8 -10 -5 Z"/>
+      <path d="M 5571 1525 l 8 -6 10 5 -1 10 -10 5 -7 -5 Z"/>
+      <path d="M 5710 1552 l 9 -5 8 7 -3 9 -8 3 -6 -5 Z"/>
+      <path d="M 5620 1588 l 11 -9 14 6 2 15 -12 8 -13 -6 Z"/>
+      <path d="M 5538 1633 l 8 -6 9 6 -1 10 -9 4 -7 -5 Z"/>
+      <path d="M 5683 1665 l 11 -8 12 7 -2 13 -11 6 -10 -6 Z"/>
+      <path d="M 5588 1703 l 7 -5 9 4 1 9 -8 6 -8 -4 Z"/>
+      <path d="M 5640 1744 l 12 -7 12 7 -1 15 -12 7 -11 -7 Z"/>
+      <path d="M 5510 1788 l 8 -6 9 5 -1 10 -8 4 -7 -5 Z"/>
+      <path d="M 5700 1816 l 8 -7 10 5 1 11 -9 6 -8 -4 Z"/>
+      <path d="M 5581 1855 l 13 -8 13 8 -1 14 -12 8 -13 -6 Z"/>
+      <path d="M 5643 1908 l 8 -6 9 4 1 10 -9 5 -8 -4 Z"/>
+      <path d="M 5526 1948 l 9 -7 11 6 -2 11 -9 5 -8 -5 Z"/>
+      <path d="M 5686 1983 l 12 -8 11 7 -1 13 -11 8 -10 -7 Z"/>
+      <path d="M 5608 2026 l 8 -6 9 4 1 10 -8 5 -8 -5 Z"/>
+      <path d="M 5552 2071 l 10 -7 11 5 1 12 -10 8 -10 -6 Z"/>
+      <path d="M 5720 2100 l 6 -5 8 5 -1 8 -7 4 -6 -4 Z"/>
+      <path d="M 5653 2134 l 11 -8 13 7 -1 14 -12 7 -11 -6 Z"/>
+      <path d="M 5582 2180 l 8 -6 10 5 -1 10 -9 5 -8 -5 Z"/>
+      <path d="M 5695 2212 l 9 -6 10 5 -1 11 -9 5 -8 -5 Z"/>
+      <path d="M 5528 2251 l 8 -6 9 5 -1 9 -8 5 -7 -4 Z"/>
+      <g fill="#AAB0B5" stroke="none">
+        <circle cx="5534" cy="1378" r="4"/>
+        <circle cx="5650" cy="1390" r="3"/>
+        <circle cx="5730" cy="1424" r="4"/>
+        <circle cx="5585" cy="1465" r="3"/>
+        <circle cx="5622" cy="1500" r="4"/>
+        <circle cx="5529" cy="1564" r="3"/>
+        <circle cx="5707" cy="1606" r="4"/>
+        <circle cx="5589" cy="1643" r="3"/>
+        <circle cx="5631" cy="1684" r="4"/>
+        <circle cx="5536" cy="1732" r="3"/>
+        <circle cx="5690" cy="1769" r="4"/>
+        <circle cx="5623" cy="1819" r="3"/>
+        <circle cx="5520" cy="1877" r="4"/>
+        <circle cx="5693" cy="1934" r="3"/>
+        <circle cx="5573" cy="1974" r="4"/>
+        <circle cx="5647" cy="2049" r="3"/>
+        <circle cx="5712" cy="2072" r="3"/>
+        <circle cx="5532" cy="2131" r="3"/>
+        <circle cx="5632" cy="2198" r="4"/>
+        <circle cx="5700" cy="2256" r="3"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Gezegenler -->
+  <g id="gezegenler">
+
+    <!-- Merkür -->
+    <g id="merkur" transform="translate(680 1800)">
+      <circle r="16" fill="url(#merkur-renk)" class="kontur"/>
+      <g fill="#736B61" opacity="0.55">
+        <circle cx="-5" cy="-5" r="3"/>
+        <circle cx="5" cy="4" r="4"/>
+        <circle cx="-6" cy="6" r="2"/>
+      </g>
+    </g>
+
+    <!-- Venüs -->
+    <g id="venus" transform="translate(880 1800)">
+      <circle r="40" fill="url(#venus-renk)" class="kontur"/>
+      <g fill="none" stroke="#F5D495" stroke-width="4" opacity="0.65">
+        <path d="M -33 -12 Q -4 -25 34 -10"/>
+        <path d="M -37 2 Q -7 -9 35 2"/>
+        <path d="M -28 19 Q 2 7 29 17"/>
+      </g>
+    </g>
+
+    <!-- Dünya -->
+    <g id="dunya" transform="translate(1110 1800)">
+      <circle r="43" fill="url(#dunya-renk)"/>
+      <g clip-path="url(#dunya-kirp)">
+        <g fill="#80A47B" stroke="#5F825F" stroke-width="1.2">
+          <path d="M -43 -22 L -34 -32 -21 -31 -15 -24
+                   -18 -16 -10 -11 -13 -3 -22 1 -25 9
+                   -33 2 -36 -8 -44 -9 Z"/>
+          <path d="M -24 5 L -14 8 -8 17 -10 27 -17 34
+                   -20 42 -24 32 -27 20 -31 12 Z"/>
+          <path d="M 0 -34 L 11 -39 19 -34 22 -28
+                   36 -26 43 -18 40 -10 31 -8 26 -14
+                   18 -9 10 -14 5 -21 -2 -24 Z"/>
+          <path d="M 3 -13 L 15 -12 24 -4 22 7 16 15
+                   12 27 5 21 1 11 -5 3 -5 -5 Z"/>
+          <path d="M 27 17 L 36 14 43 22 38 28 28 27
+                   23 22 Z"/>
+        </g>
+        <path d="M -27 -40 Q -7 -47 13 -39 L 6 -35
+                 -10 -36 -19 -33 Z"
+              fill="#E8E9DE"/>
+        <g fill="none" stroke="#E7EEF0" stroke-width="2.4" opacity="0.55">
+          <path d="M -37 -8 Q -17 -15 1 -7"/>
+          <path d="M -9 25 Q 9 17 30 20"/>
+        </g>
+      </g>
+      <circle r="43" fill="none" class="kontur"/>
+    </g>
+
+    <!-- Mars -->
+    <g id="mars" transform="translate(1320 1800)">
+      <circle r="23" fill="url(#mars-renk)"/>
+      <g clip-path="url(#mars-kirp)">
+        <path d="M -24 -3 Q -8 -12 3 -6
+                 L 13 -2 8 7 -4 9 -11 4 -24 8 Z"
+              fill="#98563C" opacity="0.7"/>
+        <path d="M -13 -23 Q 0 -14 13 -22 L 7 -28
+                 -8 -27 Z" fill="#F3E7D7"/>
+        <path d="M 2 13 Q 11 9 21 12" fill="none"
+              stroke="#E39B70" stroke-width="3"/>
+      </g>
+      <circle r="23" fill="none" class="kontur"/>
+    </g>
+
+    <!-- Jüpiter -->
+    <g id="jupiter" transform="translate(2130 1800)">
+      <circle r="477" fill="url(#jupiter-renk)"/>
+      <g clip-path="url(#jupiter-kirp)">
+        <path d="M -500 -392 Q -330 -370 -170 -393
+                 T 160 -390 T 500 -375
+                 L 500 -321 Q 330 -340 160 -322
+                 T -170 -330 T -500 -310 Z"
+              fill="#B58C70"/>
+        <path d="M -500 -299 Q -330 -317 -170 -292
+                 T 160 -295 T 500 -282
+                 L 500 -249 Q 330 -260 160 -245
+                 T -170 -259 T -500 -248 Z"
+              fill="#E6CAAA"/>
+        <path d="M -500 -233 Q -340 -220 -175 -235
+                 T 155 -229 T 500 -218
+                 L 500 -162 Q 325 -180 155 -165
+                 T -175 -178 T -500 -163 Z"
+              fill="#A87558"/>
+        <path d="M -500 -150 Q -335 -168 -170 -149
+                 T 160 -146 T 500 -133
+                 L 500 -82 Q 330 -95 160 -80
+                 T -170 -93 T -500 -77 Z"
+              fill="#E9CCAA"/>
+        <path d="M -500 -73 Q -340 -61 -175 -78
+                 T 155 -70 T 500 -64
+                 L 500 -15 Q 330 -25 160 -10
+                 T -170 -23 T -500 -7 Z"
+              fill="#C18D6C"/>
+        <path d="M -500 0 Q -340 -11 -175 5
+                 T 155 3 T 500 11
+                 L 500 56 Q 330 46 160 61
+                 T -170 52 T -500 67 Z"
+              fill="#ECD2AD"/>
+        <path d="M -500 75 Q -340 62 -175 78
+                 T 155 74 T 500 82
+                 L 500 132 Q 330 119 160 134
+                 T -170 123 T -500 139 Z"
+              fill="#A97457"/>
+        <path d="M -500 147 Q -340 135 -175 153
+                 T 155 146 T 500 158
+                 L 500 202 Q 330 194 160 207
+                 T -170 196 T -500 210 Z"
+              fill="#E3BE98"/>
+        <path d="M -500 220 Q -340 208 -175 225
+                 T 155 218 T 500 230
+                 L 500 278 Q 330 267 160 281
+                 T -170 267 T -500 283 Z"
+              fill="#BC8968"/>
+        <path d="M -500 292 Q -340 278 -175 296
+                 T 155 291 T 500 300
+                 L 500 349 Q 330 336 160 352
+                 T -170 340 T -500 354 Z"
+              fill="#DCC2A2"/>
+        <path d="M -500 370 Q -340 354 -175 374
+                 T 155 368 T 500 382
+                 L 500 430 Q 330 418 160 432
+                 T -170 421 T -500 435 Z"
+              fill="#B89073"/>
+
+        <g fill="none" stroke="#805C48" opacity="0.38"
+           stroke-width="4">
+          <path d="M -490 -271 Q -330 -255 -155 -270
+                   T 175 -263 T 490 -254"/>
+          <path d="M -490 -111 Q -330 -126 -155 -110
+                   T 175 -106 T 490 -98"/>
+          <path d="M -490 35 Q -330 24 -155 38
+                   T 175 37 T 490 42"/>
+          <path d="M -490 182 Q -330 172 -155 185
+                   T 175 184 T 490 193"/>
+          <path d="M -490 316 Q -330 305 -155 320
+                   T 175 314 T 490 327"/>
+        </g>
+
+        <!-- Büyük Kırmızı Leke -->
+        <g transform="translate(167 170) rotate(-7)">
+          <ellipse rx="111" ry="51" fill="#DCA980"/>
+          <ellipse rx="91" ry="39" fill="#B96548"
+                   stroke="#A45940" stroke-width="3"/>
+          <ellipse rx="68" ry="26" fill="#C87D5B"/>
+          <path d="M -63 4 Q -18 -26 43 -11
+                   Q 78 1 37 17 Q -4 28 -43 12"
+                fill="none" stroke="#E2A17C" stroke-width="5"/>
+        </g>
+
+        <g fill="none" stroke="#F4D7B7" opacity="0.75"
+           stroke-width="5">
+          <path d="M -340 -189 q 25 -20 51 1 q 23 17 49 -2"/>
+          <path d="M -260 102 q 31 -20 62 0 q 23 13 49 -3"/>
+          <path d="M 48 -46 q 27 -15 53 0 q 20 13 48 -2"/>
+          <path d="M 260 305 q 25 -18 49 0 q 21 14 44 -1"/>
+        </g>
+        <circle r="477" fill="url(#jupiter-golge)"/>
+      </g>
+      <circle r="477" fill="none" class="kontur"/>
+      <path d="M 0 -450 V 450" transform="rotate(3.1)"
+            class="eksen"/>
+    </g>
+
+    <!-- Satürn ve halkaları -->
+    <g id="saturn" transform="translate(3640 1800)">
+      <!-- Halkaların arka bölümü -->
+      <g transform="rotate(26.7)">
+        <use href="#saturn-halka-geometri"/>
+      </g>
+
+      <!-- Gezegen diski -->
+      <circle r="402" fill="url(#saturn-renk)"/>
+      <g clip-path="url(#saturn-kirp)">
+        <path d="M -420 -295 Q -210 -270 0 -294
+                 T 420 -285 L 420 -235
+                 Q 210 -250 0 -232 T -420 -242 Z"
+              fill="#C4AA75" opacity="0.72"/>
+        <path d="M -420 -210 Q -210 -225 0 -207
+                 T 420 -199 L 420 -163
+                 Q 210 -176 0 -162 T -420 -170 Z"
+              fill="#EFD8A4"/>
+        <path d="M -420 -142 Q -210 -154 0 -139
+                 T 420 -130 L 420 -93
+                 Q 210 -104 0 -91 T -420 -100 Z"
+              fill="#CBB17E"/>
+        <path d="M -420 -69 Q -210 -79 0 -66
+                 T 420 -59 L 420 -22
+                 Q 210 -31 0 -21 T -420 -29 Z"
+              fill="#EED5A0"/>
+        <path d="M -420 4 Q -210 -8 0 6
+                 T 420 11 L 420 52
+                 Q 210 40 0 53 T -420 44 Z"
+              fill="#C7AA72"/>
+        <path d="M -420 81 Q -210 68 0 84
+                 T 420 90 L 420 126
+                 Q 210 117 0 129 T -420 120 Z"
+              fill="#E8CD93"/>
+        <path d="M -420 153 Q -210 142 0 157
+                 T 420 163 L 420 205
+                 Q 210 193 0 209 T -420 197 Z"
+              fill="#BDA26C"/>
+        <path d="M -420 235 Q -210 223 0 238
+                 T 420 244 L 420 280
+                 Q 210 269 0 281 T -420 274 Z"
+              fill="#E7CE99"/>
+        <path d="M -420 302 Q -210 289 0 305
+                 T 420 310 L 420 345
+                 Q 210 333 0 348 T -420 339 Z"
+              fill="#BFA77A"/>
+        <circle r="402" fill="url(#saturn-golge)"/>
+      </g>
+      <circle r="402" fill="none" class="kontur"/>
+      <path d="M 0 -379 V 379" transform="rotate(26.7)"
+            class="eksen"/>
+
+      <!-- Halkaların öndeki yarısı -->
+      <g transform="rotate(26.7)">
+        <g clip-path="url(#halka-on-kirp)">
+          <use href="#saturn-halka-geometri"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Uranüs -->
+    <g id="uranus" transform="translate(4830 1800)">
+      <g transform="rotate(97.8)" fill="none"
+         stroke="#647B80" stroke-width="4">
+        <ellipse rx="233" ry="34"/>
+        <ellipse rx="222" ry="30"/>
+        <ellipse rx="209" ry="25"/>
+      </g>
+      <circle r="170" fill="url(#uranus-renk)"/>
+      <g clip-path="url(#uranus-kirp)">
+        <g transform="rotate(97.8)" fill="none"
+           stroke="#B2DFD9" opacity="0.5">
+          <path d="M -180 -90 Q 0 -78 180 -90" stroke-width="12"/>
+          <path d="M -180 -18 Q 0 -8 180 -18" stroke-width="8"/>
+          <path d="M -180 64 Q 0 74 180 64" stroke-width="10"/>
+        </g>
+      </g>
+      <circle r="170" fill="none" class="kontur"/>
+      <g transform="rotate(97.8)">
+        <path d="M 0 -150 V 150" class="eksen"/>
+        <path d="M -233 0 A 233 34 0 0 0 233 0
+                 M -222 0 A 222 30 0 0 0 222 0
+                 M -209 0 A 209 25 0 0 0 209 0"
+              fill="none" stroke="#647B80" stroke-width="4"/>
+      </g>
+    </g>
+
+    <!-- Neptün -->
+    <g id="neptun" transform="translate(5250 1800)">
+      <circle r="165" fill="url(#neptun-renk)"/>
+      <g clip-path="url(#neptun-kirp)">
+        <path d="M -175 -85 Q -60 -100 45 -82
+                 T 175 -75 L 175 -55
+                 Q 70 -65 -30 -52 T -175 -62 Z"
+              fill="#83A9D8" opacity="0.65"/>
+        <path d="M -175 -15 Q -60 -27 45 -12
+                 T 175 -5 L 175 12
+                 Q 70 4 -30 18 T -175 4 Z"
+              fill="#739ACF" opacity="0.6"/>
+        <ellipse cx="36" cy="40" rx="51" ry="23"
+                 transform="rotate(-9 36 40)"
+                 fill="#33558B"/>
+        <path d="M -100 85 Q -39 73 8 82"
+              fill="none" stroke="#A8C9E7"
+              stroke-width="6" opacity="0.7"/>
+      </g>
+      <circle r="165" fill="none" class="kontur"/>
+      <path d="M 0 -151 V 151" transform="rotate(28.3)"
+            class="eksen"/>
+    </g>
+  </g>
+
+  <!-- Gezegen ve kuşak etiketleri -->
+  <g id="etiketler">
+    <g class="kilavuz">
+      <path d="M 680 1782 V 1120 H 650"/>
+      <path d="M 880 1758 V 1250 H 843"/>
+      <path d="M 1110 1755 V 1380 H 1063"/>
+      <path d="M 1320 1775 V 1510 H 1282"/>
+      <path d="M 2130 1320 V 1100"/>
+      <path d="M 3640 1396 V 1100"/>
+      <path d="M 4830 1628 V 1100"/>
+      <path d="M 5250 1633 V 1100"/>
+      <path d="M 1490 1322 V 925 H 1390"/>
+      <path d="M 5620 1320 V 925 H 5480"/>
+    </g>
+
+    <g class="etiket">
+      <text x="625" y="1085">Merkür</text>
+      <text x="785" y="1215">Venüs</text>
+      <text x="1000" y="1345">Dünya</text>
+      <text x="1225" y="1475">Mars</text>
+      <text x="2130" y="1060" text-anchor="middle">Jüpiter</text>
+      <text x="3640" y="1060" text-anchor="middle">Satürn</text>
+      <text x="4830" y="1060" text-anchor="middle">Uranüs</text>
+      <text x="5250" y="1060" text-anchor="middle">Neptün</text>
+    </g>
+
+    <g font-size="36" font-weight="600">
+      <text x="1390" y="882">Asteroit Kuşağı</text>
+      <text x="5480" y="882" text-anchor="end">Kuiper Kuşağı</text>
+    </g>
+
+    <g fill="#1B2A41">
+      <circle cx="680" cy="1782" r="4"/>
+      <circle cx="880" cy="1758" r="4"/>
+      <circle cx="1110" cy="1755" r="4"/>
+      <circle cx="1320" cy="1775" r="4"/>
+      <circle cx="1490" cy="1322" r="4"/>
+      <circle cx="5620" cy="1320" r="4"/>
+    </g>
+
+    <text x="300" y="2385" font-size="38" font-weight="600"
+          text-anchor="middle">Güneş</text>
+    <path d="M 300 2340 V 2260 H 385" class="kilavuz"/>
+  </g>
+
+  <!-- Seçilmiş uydular -->
+  <g id="uydular">
+    <path d="M 600 2410 H 5740" class="ince" opacity="0.45"/>
+
+    <g id="dunya-uydulari">
+      <path d="M 1110 1850 V 2428" class="kilavuz"
+            stroke-dasharray="7 9" opacity="0.65"/>
+      <text x="1110" y="2475" class="kucuk"
+            font-weight="600" text-anchor="middle">Dünya</text>
+      <circle cx="1110" cy="2530" r="11.5"
+              fill="url(#uydu-renk)" stroke="#1B2A41" stroke-width="2"/>
+      <text x="1110" y="2600" class="kucuk"
+            text-anchor="middle">Ay</text>
+    </g>
+
+    <g id="mars-uydulari">
+      <path d="M 1320 1825 V 2428" class="kilavuz"
+            stroke-dasharray="7 9" opacity="0.65"/>
+      <text x="1350" y="2475" class="kucuk"
+            font-weight="600">Mars</text>
+      <circle cx="1305" cy="2540" r="2"
+              fill="#8D8174" stroke="#1B2A41" stroke-width="2"/>
+      <text x="1330" y="2552" class="kucuk">Phobos*</text>
+      <circle cx="1305" cy="2605" r="2"
+              fill="#8D8174" stroke="#1B2A41" stroke-width="2"/>
+      <text x="1330" y="2617" class="kucuk">Deimos*</text>
+    </g>
+
+    <g id="jupiter-uydulari">
+      <path d="M 2130 2280 V 2428" class="kilavuz"
+            stroke-dasharray="7 9" opacity="0.65"/>
+      <text x="2130" y="2475" class="kucuk"
+            font-weight="600" text-anchor="middle">Jüpiter</text>
+      <g class="kucuk">
+        <circle cx="1980" cy="2540" r="12"
+                fill="#D7AD69" stroke="#1B2A41" stroke-width="2"/>
+        <text x="2015" y="2552">Io</text>
+        <circle cx="1980" cy="2630" r="10.5"
+                fill="#D8C7AC" stroke="#1B2A41" stroke-width="2"/>
+        <text x="2015" y="2642">Europa</text>
+        <circle cx="1980" cy="2720" r="17.5"
+                fill="url(#uydu-renk)" stroke="#1B2A41" stroke-width="2"/>
+        <text x="2015" y="2732">Ganymede</text>
+        <circle cx="1980" cy="2810" r="16"
+                fill="#9B8C7C" stroke="#1B2A41" stroke-width="2"/>
+        <text x="2015" y="2822">Callisto</text>
+      </g>
+    </g>
+
+    <g id="saturn-uydulari">
+      <path d="M 3640 2210 V 2428" class="kilavuz"
+            stroke-dasharray="7 9" opacity="0.65"/>
+      <text x="3640" y="2475" class="kucuk"
+            font-weight="600" text-anchor="middle">Satürn</text>
+      <circle cx="3530" cy="2550" r="17"
+              fill="#D4B477" stroke="#1B2A41" stroke-width="2"/>
+      <text x="3570" y="2562" class="kucuk">Titan</text>
+      <circle cx="3530" cy="2650" r="2"
+              fill="#D5D3C8" stroke="#1B2A41" stroke-width="2"/>
+      <text x="3570" y="2662" class="kucuk">Enceladus*</text>
+    </g>
+
+    <g id="uranus-uydulari">
+      <path d="M 4830 2040 V 2428" class="kilavuz"
+            stroke-dasharray="7 9" opacity="0.65"/>
+      <text x="4830" y="2475" class="kucuk"
+            font-weight="600" text-anchor="middle">Uranüs</text>
+      <circle cx="4720" cy="2550" r="5"
+              fill="url(#uydu-renk)" stroke="#1B2A41" stroke-width="2"/>
+      <text x="4750" y="2562" class="kucuk">Titania</text>
+      <circle cx="4720" cy="2640" r="5"
+              fill="url(#uydu-renk)" stroke="#1B2A41" stroke-width="2"/>
+      <text x="4750" y="2652" class="kucuk">Oberon</text>
+    </g>
+
+    <g id="neptun-uydulari">
+      <path d="M 5250 1968 V 2428" class="kilavuz"
+            stroke-dasharray="7 9" opacity="0.65"/>
+      <text x="5250" y="2475" class="kucuk"
+            font-weight="600" text-anchor="middle">Neptün</text>
+      <circle cx="5220" cy="2550" r="9"
+              fill="#CFC3BA" stroke="#1B2A41" stroke-width="2"/>
+      <text x="5250" y="2562" class="kucuk">Triton</text>
+    </g>
+  </g>
+
+  <!-- Veri tablosu -->
+  <g id="tablo">
+    <text x="600" y="3025" class="bolum">GEZEGEN VERİLERİ</text>
+    <path d="M 600 3060 H 4120" class="ince"/>
+
+    <!-- Tablo başlığı -->
+    <rect x="600" y="3075" width="3520" height="125"
+          fill="#1B2A41" opacity="0.075"/>
+
+    <g font-size="34" font-weight="700">
+      <text x="625" y="3154">Gezegen</text>
+      <text x="1240" y="3154">Çap (km)</text>
+      <text x="1740" y="3123">Güneş'e uzaklık</text>
+      <text x="1740" y="3168">(AB)</text>
+      <text x="2420" y="3154">Yörünge süresi</text>
+      <text x="2960" y="3154">Dönme süresi</text>
+      <text x="3690" y="3123">Eksen</text>
+      <text x="3690" y="3168">eğikliği</text>
+    </g>
+
+    <!-- Satır zeminleri -->
+    <g fill="#1B2A41" opacity="0.035">
+      <rect x="600" y="3288" width="3520" height="88"/>
+      <rect x="600" y="3464" width="3520" height="88"/>
+      <rect x="600" y="3640" width="3520" height="88"/>
+      <rect x="600" y="3816" width="3520" height="88"/>
+    </g>
+
+    <!-- Tablo çizgileri -->
+    <g fill="none" stroke="#1B2A41" stroke-width="2" opacity="0.35">
+      <path d="M 600 3200 H 4120
+               M 600 3288 H 4120
+               M 600 3376 H 4120
+               M 600 3464 H 4120
+               M 600 3552 H 4120
+               M 600 3640 H 4120
+               M 600 3728 H 4120
+               M 600 3816 H 4120
+               M 600 3904 H 4120"/>
+      <path d="M 1210 3075 V 3904
+               M 1710 3075 V 3904
+               M 2390 3075 V 3904
+               M 2930 3075 V 3904
+               M 3660 3075 V 3904"/>
+    </g>
+
+    <!-- Veriler -->
+    <g class="veri">
+      <g transform="translate(0 3258)">
+        <text x="625" font-weight="600">Merkür</text>
+        <text x="1240">4.879</text>
+        <text x="1740">0,39</text>
+        <text x="2420">88 gün</text>
+        <text x="2960">58,6 gün</text>
+        <text x="3690">0,03°</text>
+      </g>
+      <g transform="translate(0 3346)">
+        <text x="625" font-weight="600">Venüs</text>
+        <text x="1240">12.104</text>
+        <text x="1740">0,72</text>
+        <text x="2420">224,7 gün</text>
+        <text x="2960">243 gün (ters)</text>
+        <text x="3690">177,4°</text>
+      </g>
+      <g transform="translate(0 3434)">
+        <text x="625" font-weight="600">Dünya</text>
+        <text x="1240">12.756</text>
+        <text x="1740">1,00</text>
+        <text x="2420">365,25 gün</text>
+        <text x="2960">23,9 saat</text>
+        <text x="3690">23,4°</text>
+      </g>
+      <g transform="translate(0 3522)">
+        <text x="625" font-weight="600">Mars</text>
+        <text x="1240">6.792</text>
+        <text x="1740">1,52</text>
+        <text x="2420">687 gün</text>
+        <text x="2960">24,6 saat</text>
+        <text x="3690">25,2°</text>
+      </g>
+      <g transform="translate(0 3610)">
+        <text x="625" font-weight="600">Jüpiter</text>
+        <text x="1240">142.984</text>
+        <text x="1740">5,20</text>
+        <text x="2420">11,9 yıl</text>
+        <text x="2960">9,9 saat</text>
+        <text x="3690">3,1°</text>
+      </g>
+      <g transform="translate(0 3698)">
+        <text x="625" font-weight="600">Satürn</text>
+        <text x="1240">120.536</text>
+        <text x="1740">9,58</text>
+        <text x="2420">29,4 yıl</text>
+        <text x="2960">10,7 saat</text>
+        <text x="3690">26,7°</text>
+      </g>
+      <g transform="translate(0 3786)">
+        <text x="625" font-weight="600">Uranüs</text>
+        <text x="1240">51.118</text>
+        <text x="1740">19,2</text>
+        <text x="2420">84 yıl</text>
+        <text x="2960">17,2 saat (ters)</text>
+        <text x="3690">97,8°</text>
+      </g>
+      <g transform="translate(0 3874)">
+        <text x="625" font-weight="600">Neptün</text>
+        <text x="1240">49.528</text>
+        <text x="1740">30,1</text>
+        <text x="2420">164,8 yıl</text>
+        <text x="2960">16,1 saat</text>
+        <text x="3690">28,3°</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Ölçek çubuğu ve lejant -->
+  <g id="lejant">
+    <text x="4340" y="3025" class="bolum">ÖLÇEK</text>
+    <path d="M 4340 3060 H 5740" class="ince"/>
+
+    <!-- 333 birim = yaklaşık 50.000 km -->
+    <g id="olcek-cubugu">
+      <text x="4340" y="3130" class="kucuk">50.000 km</text>
+      <rect x="4340" y="3165" width="333" height="32"
+            fill="#F7F5EF" stroke="#1B2A41" stroke-width="3"/>
+      <rect x="4340" y="3165" width="166.5" height="32"
+            fill="#1B2A41"/>
+      <path d="M 4340 3152 V 3210
+               M 4506.5 3152 V 3210
+               M 4673 3152 V 3210"
+            class="ince"/>
+      <g class="kucuk">
+        <text x="4340" y="3255">0</text>
+        <text x="4506.5" y="3255" text-anchor="middle">25.000</text>
+        <text x="4673" y="3255" text-anchor="middle">50.000</text>
+      </g>
+      <text x="4340" y="3320" class="kucuk soluk">
+        1 birim = 150 km
+      </text>
+    </g>
+
+    <text x="4340" y="3420" class="bolum">LEJANT</text>
+    <path d="M 4340 3450 H 5740" class="ince"/>
+
+    <g class="kucuk">
+      <g transform="translate(4340 3505)">
+        <text x="0" y="14" font-size="42" font-weight="600">*</text>
+        <text x="70" y="14">Sembolik boyutlu uydu</text>
+      </g>
+      <g transform="translate(4340 3580)">
+        <path d="M 0 0 H 52" class="eksen"/>
+        <text x="70" y="14">Dönme ekseni</text>
+      </g>
+      <g transform="translate(4340 3655)">
+        <ellipse cx="25" cy="0" rx="26" ry="8"
+                 fill="none" stroke="#1B2A41" stroke-width="3"
+                 transform="rotate(-15 25 0)"/>
+        <text x="70" y="14">Gezegen halkaları</text>
+      </g>
+      <g transform="translate(4340 3730)" fill="#8C8276">
+        <circle cx="8" cy="-5" r="4"/>
+        <path d="M 21 -8 l 8 -3 6 6 -3 7 -9 1 -4 -5 Z"/>
+        <circle cx="46" cy="4" r="3"/>
+        <text x="70" y="14" fill="#1B2A41">Kuşak parçacıkları</text>
+      </g>
+      <g transform="translate(4340 3805)">
+        <path d="M 0 0 H 52" class="kilavuz"/>
+        <text x="70" y="14">Kılavuz çizgisi</text>
+      </g>
+      <text x="4340" y="3895" class="soluk">
+        Uzaklıklar temsilidir.
+      </text>
+    </g>
+  </g>
+
+  <!-- Alt sınır çizgisi -->
+  <g id="alt-cizgi">
+    <path d="M 600 3990 H 5740" class="ince" opacity="0.55"/>
+  </g>
+</svg>

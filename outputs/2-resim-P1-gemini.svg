@@ -1,0 +1,1309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="poster-title poster-desc">
+  <title id="poster-title">Güneş Sistemi Poster İllüstrasyonu</title>
+  <desc id="poster-desc">Güneş'ten Kuiper Kuşağı ve cüce gezegen Plüton'a kadar tüm gezegenleri, uyduları, asteroit kuşağını, kuyruklu yıldızı ve Türkçe uzaklık etiketlerini gösteren detaylı Güneş Sistemi posteri.</desc>
+
+  <defs>
+    
+    <radialGradient id="bg-space" cx="28%" cy="50%" r="85%" fx="12%" fy="50%">
+      <stop offset="0%" stop-color="#0d1a38" />
+      <stop offset="32%" stop-color="#081126" />
+      <stop offset="68%" stop-color="#040915" />
+      <stop offset="100%" stop-color="#020308" />
+    </radialGradient>
+
+    <radialGradient id="nebula-indigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3c54a8" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#22326e" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#081126" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebula-teal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#257a8c" stop-opacity="0.13" />
+      <stop offset="50%" stop-color="#144559" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#040915" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebula-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6b3d8f" stop-opacity="0.12" />
+      <stop offset="55%" stop-color="#3a2057" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#020308" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="title-rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7fa4d6" stop-opacity="0" />
+      <stop offset="25%" stop-color="#9cc0ee" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#f3c57a" stop-opacity="0.85" />
+      <stop offset="75%" stop-color="#9cc0ee" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#7fa4d6" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <radialGradient id="sun-corona-outer" cx="50%" cy="50%" r="50%">
+      <stop offset="55%" stop-color="#ff9922" stop-opacity="0.34" />
+      <stop offset="70%" stop-color="#ff6b14" stop-opacity="0.18" />
+      <stop offset="85%" stop-color="#cc3d0a" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#330d02" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="sun-corona-inner" cx="50%" cy="50%" r="50%">
+      <stop offset="78%" stop-color="#ffe082" stop-opacity="0.72" />
+      <stop offset="88%" stop-color="#ff941f" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ff5500" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="sun-surface" cx="44%" cy="50%" r="56%" fx="38%" fy="48%">
+      <stop offset="0%" stop-color="#fffbe0" />
+      <stop offset="35%" stop-color="#ffdf70" />
+      <stop offset="68%" stop-color="#ffa228" />
+      <stop offset="88%" stop-color="#e85c10" />
+      <stop offset="100%" stop-color="#b52d04" />
+    </radialGradient>
+
+    <linearGradient id="sun-prominence-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffdf78" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#ff6e1a" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#d42c08" stop-opacity="0.2" />
+    </linearGradient>
+
+    
+    <radialGradient id="mercury-base" cx="35%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#bfb6aa" />
+      <stop offset="55%" stop-color="#8c8378" />
+      <stop offset="100%" stop-color="#4e4741" />
+    </radialGradient>
+
+    <radialGradient id="venus-base" cx="35%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#fbf0d1" />
+      <stop offset="48%" stop-color="#e5c484" />
+      <stop offset="82%" stop-color="#c39552" />
+      <stop offset="100%" stop-color="#875d28" />
+    </radialGradient>
+
+    <radialGradient id="venus-atmo" cx="50%" cy="50%" r="50%">
+      <stop offset="78%" stop-color="#f7dca0" stop-opacity="0" />
+      <stop offset="93%" stop-color="#f7dca0" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#f5c976" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="earth-ocean" cx="32%" cy="46%" r="70%">
+      <stop offset="0%" stop-color="#3c98e8" />
+      <stop offset="48%" stop-color="#1d65b8" />
+      <stop offset="82%" stop-color="#0e3a78" />
+      <stop offset="100%" stop-color="#071d42" />
+    </radialGradient>
+
+    <radialGradient id="earth-atmo" cx="50%" cy="50%" r="50%">
+      <stop offset="76%" stop-color="#5cc4ff" stop-opacity="0" />
+      <stop offset="90%" stop-color="#69ceff" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#3a9bff" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="moon-base" cx="32%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#e4e6e8" />
+      <stop offset="60%" stop-color="#aeb2b8" />
+      <stop offset="100%" stop-color="#5d6169" />
+    </radialGradient>
+
+    <radialGradient id="mars-base" cx="34%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#ec8358" />
+      <stop offset="50%" stop-color="#c95630" />
+      <stop offset="85%" stop-color="#96341a" />
+      <stop offset="100%" stop-color="#5c1c0d" />
+    </radialGradient>
+
+    <radialGradient id="mars-atmo" cx="50%" cy="50%" r="50%">
+      <stop offset="80%" stop-color="#f09870" stop-opacity="0" />
+      <stop offset="94%" stop-color="#e58058" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#c95630" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="jupiter-base" cx="34%" cy="46%" r="70%">
+      <stop offset="0%" stop-color="#f7ebd8" />
+      <stop offset="52%" stop-color="#d8b58d" />
+      <stop offset="86%" stop-color="#9e7653" />
+      <stop offset="100%" stop-color="#593f2b" />
+    </radialGradient>
+
+    <radialGradient id="jupiter-grs" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#e87a51" />
+      <stop offset="48%" stop-color="#c94b2b" />
+      <stop offset="82%" stop-color="#9c311b" />
+      <stop offset="100%" stop-color="#d99471" stop-opacity="0.8" />
+    </radialGradient>
+
+    <radialGradient id="saturn-base" cx="36%" cy="46%" r="70%">
+      <stop offset="0%" stop-color="#f6e7bd" />
+      <stop offset="50%" stop-color="#d9be82" />
+      <stop offset="84%" stop-color="#a88b54" />
+      <stop offset="100%" stop-color="#614e2c" />
+    </radialGradient>
+
+    <linearGradient id="saturn-ring-b-grad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#f4e6c2" />
+      <stop offset="45%" stop-color="#e2cda0" />
+      <stop offset="100%" stop-color="#bfa87e" />
+    </linearGradient>
+
+    <linearGradient id="saturn-ring-a-grad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#d8c8a5" />
+      <stop offset="50%" stop-color="#bcae8c" />
+      <stop offset="100%" stop-color="#98896d" />
+    </linearGradient>
+
+    <radialGradient id="uranus-base" cx="32%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#c9f7fa" />
+      <stop offset="45%" stop-color="#87dbe3" />
+      <stop offset="80%" stop-color="#4da8b8" />
+      <stop offset="100%" stop-color="#225e6e" />
+    </radialGradient>
+
+    <radialGradient id="uranus-atmo" cx="50%" cy="50%" r="50%">
+      <stop offset="76%" stop-color="#9df0f7" stop-opacity="0" />
+      <stop offset="92%" stop-color="#8ce8f2" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#58bec9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="neptune-base" cx="32%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#5d94f5" />
+      <stop offset="45%" stop-color="#2f61cf" />
+      <stop offset="80%" stop-color="#19388f" />
+      <stop offset="100%" stop-color="#0b1a4f" />
+    </radialGradient>
+
+    <radialGradient id="neptune-atmo" cx="50%" cy="50%" r="50%">
+      <stop offset="76%" stop-color="#5893ff" stop-opacity="0" />
+      <stop offset="92%" stop-color="#4d88ff" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#2554bf" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="pluto-base" cx="35%" cy="45%" r="68%">
+      <stop offset="0%" stop-color="#e8d6be" />
+      <stop offset="55%" stop-color="#c2a98d" />
+      <stop offset="100%" stop-color="#7a624d" />
+    </radialGradient>
+
+    
+    <radialGradient id="shade-sphere" cx="26%" cy="50%" r="78%" fx="16%" fy="50%">
+      <stop offset="0%" stop-color="#fff8e8" stop-opacity="0.22" />
+      <stop offset="36%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="62%" stop-color="#030714" stop-opacity="0.28" />
+      <stop offset="80%" stop-color="#020510" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#010208" stop-opacity="0.92" />
+    </radialGradient>
+
+    <linearGradient id="shade-terminator" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#fff7e2" stop-opacity="0.16" />
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="54%" stop-color="#040818" stop-opacity="0" />
+      <stop offset="74%" stop-color="#030612" stop-opacity="0.52" />
+      <stop offset="90%" stop-color="#01030a" stop-opacity="0.86" />
+      <stop offset="100%" stop-color="#010207" stop-opacity="0.94" />
+    </linearGradient>
+
+    <linearGradient id="sunward-rim" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#fff9e6" stop-opacity="0.45" />
+      <stop offset="14%" stop-color="#fff5d6" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <radialGradient id="comet-coma" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="28%" stop-color="#c9f4ff" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#65c8f0" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#2b84c9" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="comet-ion-grad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#a8ecff" stop-opacity="0.82" />
+      <stop offset="35%" stop-color="#5ebdf2" stop-opacity="0.45" />
+      <stop offset="75%" stop-color="#357bd1" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#1b468c" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="comet-dust-grad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.62" />
+      <stop offset="40%" stop-color="#d9d2bc" stop-opacity="0.28" />
+      <stop offset="80%" stop-color="#9ca6bd" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#697591" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <filter id="blur-nebula" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="52" />
+    </filter>
+
+    <filter id="blur-corona" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="20" />
+    </filter>
+
+    <filter id="blur-prominence" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+
+    <filter id="blur-glow-sm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" />
+    </filter>
+
+    <filter id="blur-glow-md" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+
+    <filter id="blur-shadow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" />
+    </filter>
+
+    <filter id="tex-sun-granules" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.042" numOctaves="4" seed="7" result="noise" />
+      <feColorMatrix type="matrix" values="
+        1.2 0   0   0  0.15
+        0.7 0.4 0   0 -0.05
+        0.1 0   0   0 -0.10
+        0   0   0   0.55 0" in="noise" />
+    </filter>
+
+    <filter id="tex-rocky" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.22" numOctaves="3" seed="14" result="noise" />
+      <feColorMatrix type="matrix" values="
+        0.4 0   0   0 0.1
+        0.3 0.2 0   0 0.05
+        0.2 0   0.1 0 0.02
+        0   0   0   0.4 0" in="noise" />
+    </filter>
+
+    <filter id="tex-gas-bands" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018 0.085" numOctaves="4" seed="29" result="noise" />
+      <feColorMatrix type="matrix" values="
+        0.6 0   0   0 0.2
+        0.5 0.2 0   0 0.12
+        0.3 0.1 0.1 0 0.05
+        0   0   0   0.32 0" in="noise" />
+    </filter>
+
+    <filter id="tex-venus-clouds" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05 0.14" numOctaves="3" seed="41" result="noise" />
+      <feColorMatrix type="matrix" values="
+        0.9 0   0   0 0.1
+        0.75 0  0   0 0.08
+        0.4 0   0   0 0.02
+        0   0   0   0.34 0" in="noise" />
+    </filter>
+
+    <filter id="tex-ice-giant" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03 0.09" numOctaves="3" seed="53" result="noise" />
+      <feColorMatrix type="matrix" values="
+        0.2 0   0   0 0.15
+        0.4 0.3 0   0 0.25
+        0.5 0.4 0.3 0 0.35
+        0   0   0   0.25 0" in="noise" />
+    </filter>
+
+    
+    <clipPath id="clip-sun">
+      <circle cx="-120" cy="540" r="300" />
+    </clipPath>
+    <clipPath id="clip-mercury">
+      <circle cx="0" cy="0" r="10" />
+    </clipPath>
+    <clipPath id="clip-venus">
+      <circle cx="0" cy="0" r="18" />
+    </clipPath>
+    <clipPath id="clip-earth">
+      <circle cx="0" cy="0" r="20" />
+    </clipPath>
+    <clipPath id="clip-moon">
+      <circle cx="0" cy="0" r="5.5" />
+    </clipPath>
+    <clipPath id="clip-mars">
+      <circle cx="0" cy="0" r="14" />
+    </clipPath>
+    <clipPath id="clip-jupiter">
+      <circle cx="0" cy="0" r="80" />
+    </clipPath>
+    <clipPath id="clip-saturn">
+      <circle cx="0" cy="0" r="66" />
+    </clipPath>
+    <clipPath id="clip-uranus">
+      <circle cx="0" cy="0" r="36" />
+    </clipPath>
+    <clipPath id="clip-neptune">
+      <circle cx="0" cy="0" r="34" />
+    </clipPath>
+    <clipPath id="clip-pluto">
+      <circle cx="0" cy="0" r="6" />
+    </clipPath>
+
+    
+    <mask id="mask-saturn-back-rings" maskUnits="userSpaceOnUse" x="-165" y="-60" width="330" height="70">
+      <rect x="-165" y="-60" width="330" height="70" fill="#000000" />
+      <path d="M -84,0 A 84,25.2 0 0,1 84,0" fill="none" stroke="#ffffff" stroke-width="11" stroke-opacity="0.85" />
+      <path d="M -98,0 A 98,29.4 0 0,1 98,0" fill="none" stroke="#ffffff" stroke-width="12" />
+      <path d="M -110.5,0 A 110.5,33.15 0 0,1 110.5,0" fill="none" stroke="#ffffff" stroke-width="13.5" />
+      <path d="M -135,0 A 135,40.5 0 0,1 135,0" fill="none" stroke="#ffffff" stroke-width="19" />
+      <path d="M -149.2,0 A 149.2,44.76 0 0,1 149.2,0" fill="none" stroke="#ffffff" stroke-width="1.6" />
+    </mask>
+  </defs>
+
+  
+  <g id="background">
+    <rect x="0" y="0" width="1920" height="1080" fill="url(#bg-space)" />
+    
+    <g id="nebula" filter="url(#blur-nebula)">
+      <ellipse cx="640" cy="240" rx="460" ry="190" transform="rotate(-14 640 240)" fill="url(#nebula-indigo)" />
+      <ellipse cx="1320" cy="760" rx="520" ry="210" transform="rotate(-18 1320 760)" fill="url(#nebula-teal)" />
+      <ellipse cx="1460" cy="280" rx="420" ry="175" transform="rotate(12 1460 280)" fill="url(#nebula-violet)" />
+      <ellipse cx="940" cy="540" rx="580" ry="150" transform="rotate(-6 940 540)" fill="url(#nebula-indigo)" opacity="0.6" />
+    </g>
+  </g>
+
+  
+  <g id="stars">
+    
+    <g id="stars-dim" fill="#b9cef2">
+      <circle cx="48" cy="42" r="0.7" opacity="0.38" />
+      <circle cx="112" cy="86" r="0.8" opacity="0.45" />
+      <circle cx="176" cy="34" r="0.6" opacity="0.35" />
+      <circle cx="218" cy="148" r="0.9" opacity="0.42" />
+      <circle cx="264" cy="72" r="0.7" opacity="0.40" />
+      <circle cx="308" cy="186" r="0.8" opacity="0.46" />
+      <circle cx="342" cy="48" r="0.6" opacity="0.32" />
+      <circle cx="394" cy="118" r="0.9" opacity="0.44" />
+      <circle cx="436" cy="252" r="0.7" opacity="0.38" />
+      <circle cx="482" cy="64" r="0.8" opacity="0.45" />
+      <circle cx="526" cy="134" r="0.7" opacity="0.36" />
+      <circle cx="578" cy="42" r="0.9" opacity="0.48" />
+      <circle cx="614" cy="212" r="0.6" opacity="0.34" />
+      <circle cx="658" cy="128" r="0.8" opacity="0.42" />
+      <circle cx="712" cy="178" r="0.7" opacity="0.40" />
+      <circle cx="754" cy="248" r="0.8" opacity="0.44" />
+      <circle cx="798" cy="142" r="0.6" opacity="0.35" />
+      <circle cx="844" cy="204" r="0.9" opacity="0.46" />
+      <circle cx="892" cy="166" r="0.7" opacity="0.38" />
+      <circle cx="936" cy="244" r="0.8" opacity="0.42" />
+      <circle cx="984" cy="158" r="0.7" opacity="0.40" />
+      <circle cx="1028" cy="284" r="0.9" opacity="0.45" />
+      <circle cx="1076" cy="146" r="0.6" opacity="0.36" />
+      <circle cx="1122" cy="316" r="0.8" opacity="0.42" />
+      <circle cx="1168" cy="112" r="0.7" opacity="0.38" />
+      <circle cx="1214" cy="286" r="0.8" opacity="0.44" />
+      <circle cx="1256" cy="96" r="0.7" opacity="0.40" />
+      <circle cx="1298" cy="264" r="0.9" opacity="0.48" />
+      <circle cx="1346" cy="62" r="0.6" opacity="0.34" />
+      <circle cx="1388" cy="198" r="0.8" opacity="0.42" />
+      <circle cx="1434" cy="88" r="0.7" opacity="0.38" />
+      <circle cx="1478" cy="242" r="0.8" opacity="0.45" />
+      <circle cx="1522" cy="54" r="0.7" opacity="0.36" />
+      <circle cx="1568" cy="124" r="0.9" opacity="0.44" />
+      <circle cx="1614" cy="268" r="0.6" opacity="0.35" />
+      <circle cx="1658" cy="68" r="0.8" opacity="0.42" />
+      <circle cx="1706" cy="144" r="0.7" opacity="0.40" />
+      <circle cx="1752" cy="48" r="0.8" opacity="0.45" />
+      <circle cx="1804" cy="116" r="0.6" opacity="0.34" />
+      <circle cx="1848" cy="64" r="0.9" opacity="0.46" />
+      <circle cx="1892" cy="158" r="0.7" opacity="0.38" />
+      <circle cx="246" cy="336" r="0.7" opacity="0.38" />
+      <circle cx="298" cy="412" r="0.8" opacity="0.42" />
+      <circle cx="364" cy="348" r="0.6" opacity="0.35" />
+      <circle cx="468" cy="364" r="0.8" opacity="0.44" />
+      <circle cx="546" cy="456" r="0.7" opacity="0.36" />
+      <circle cx="642" cy="378" r="0.9" opacity="0.42" />
+      <circle cx="718" cy="312" r="0.7" opacity="0.38" />
+      <circle cx="884" cy="342" r="0.8" opacity="0.44" />
+      <circle cx="964" cy="416" r="0.7" opacity="0.40" />
+      <circle cx="1034" cy="472" r="0.9" opacity="0.46" />
+      <circle cx="1166" cy="428" r="0.6" opacity="0.35" />
+      <circle cx="1238" cy="382" r="0.8" opacity="0.42" />
+      <circle cx="1296" cy="494" r="0.7" opacity="0.38" />
+      <circle cx="1474" cy="462" r="0.8" opacity="0.44" />
+      <circle cx="1532" cy="346" r="0.7" opacity="0.40" />
+      <circle cx="1644" cy="486" r="0.9" opacity="0.46" />
+      <circle cx="1698" cy="324" r="0.6" opacity="0.34" />
+      <circle cx="1836" cy="368" r="0.8" opacity="0.42" />
+      <circle cx="1886" cy="488" r="0.7" opacity="0.38" />
+      <circle cx="164" cy="942" r="0.7" opacity="0.40" />
+      <circle cx="214" cy="864" r="0.8" opacity="0.44" />
+      <circle cx="258" cy="996" r="0.6" opacity="0.35" />
+      <circle cx="312" cy="818" r="0.9" opacity="0.46" />
+      <circle cx="368" cy="924" r="0.7" opacity="0.38" />
+      <circle cx="422" cy="768" r="0.8" opacity="0.42" />
+      <circle cx="474" cy="884" r="0.6" opacity="0.36" />
+      <circle cx="528" cy="1024" r="0.8" opacity="0.45" />
+      <circle cx="586" cy="842" r="0.7" opacity="0.40" />
+      <circle cx="638" cy="954" r="0.9" opacity="0.46" />
+      <circle cx="692" cy="744" r="0.7" opacity="0.38" />
+      <circle cx="746" cy="866" r="0.8" opacity="0.42" />
+      <circle cx="798" cy="1012" r="0.6" opacity="0.35" />
+      <circle cx="852" cy="712" r="0.8" opacity="0.44" />
+      <circle cx="906" cy="936" r="0.7" opacity="0.38" />
+      <circle cx="958" cy="824" r="0.9" opacity="0.46" />
+      <circle cx="1012" cy="986" r="0.7" opacity="0.40" />
+      <circle cx="1068" cy="872" r="0.8" opacity="0.42" />
+      <circle cx="1124" cy="952" r="0.6" opacity="0.36" />
+      <circle cx="1178" cy="834" r="0.8" opacity="0.45" />
+      <circle cx="1234" cy="1018" r="0.7" opacity="0.38" />
+      <circle cx="1286" cy="746" r="0.9" opacity="0.46" />
+      <circle cx="1342" cy="898" r="0.7" opacity="0.40" />
+      <circle cx="1396" cy="642" r="0.8" opacity="0.44" />
+      <circle cx="1448" cy="968" r="0.6" opacity="0.35" />
+      <circle cx="1504" cy="812" r="0.8" opacity="0.42" />
+      <circle cx="1556" cy="926" r="0.7" opacity="0.38" />
+      <circle cx="1618" cy="1032" r="0.9" opacity="0.46" />
+      <circle cx="1668" cy="848" r="0.7" opacity="0.40" />
+      <circle cx="1724" cy="964" r="0.8" opacity="0.44" />
+      <circle cx="1778" cy="756" r="0.6" opacity="0.36" />
+      <circle cx="1832" cy="884" r="0.8" opacity="0.42" />
+      <circle cx="1888" cy="738" r="0.7" opacity="0.38" />
+      <circle cx="72" cy="988" r="0.8" opacity="0.44" />
+      <circle cx="128" cy="1038" r="0.7" opacity="0.36" />
+    </g>
+
+    
+    <g id="stars-medium">
+      <circle cx="84" cy="148" r="1.1" fill="#e6f0ff" opacity="0.68" />
+      <circle cx="162" cy="112" r="1.2" fill="#ffe8c2" opacity="0.64" />
+      <circle cx="242" cy="224" r="1.0" fill="#d9ecff" opacity="0.62" />
+      <circle cx="328" cy="116" r="1.3" fill="#ffffff" opacity="0.72" />
+      <circle cx="384" cy="278" r="1.1" fill="#cce2ff" opacity="0.65" />
+      <circle cx="464" cy="92" r="1.2" fill="#fff3d6" opacity="0.70" />
+      <circle cx="548" cy="264" r="1.0" fill="#dbeaff" opacity="0.60" />
+      <circle cx="628" cy="78" r="1.3" fill="#ffffff" opacity="0.74" />
+      <circle cx="696" cy="242" r="1.1" fill="#ffdcb5" opacity="0.66" />
+      <circle cx="786" cy="184" r="1.2" fill="#d6e9ff" opacity="0.68" />
+      <circle cx="868" cy="274" r="1.1" fill="#ffffff" opacity="0.64" />
+      <circle cx="946" cy="196" r="1.3" fill="#e8f3ff" opacity="0.72" />
+      <circle cx="1018" cy="138" r="1.1" fill="#ffe9c8" opacity="0.65" />
+      <circle cx="1088" cy="368" r="1.2" fill="#d4e7ff" opacity="0.68" />
+      <circle cx="1186" cy="164" r="1.0" fill="#ffffff" opacity="0.62" />
+      <circle cx="1264" cy="332" r="1.3" fill="#fff0cf" opacity="0.72" />
+      <circle cx="1328" cy="118" r="1.1" fill="#cce4ff" opacity="0.66" />
+      <circle cx="1418" cy="276" r="1.2" fill="#ffffff" opacity="0.70" />
+      <circle cx="1496" cy="108" r="1.1" fill="#ffe5bd" opacity="0.64" />
+      <circle cx="1584" cy="238" r="1.3" fill="#d9eeff" opacity="0.72" />
+      <circle cx="1676" cy="112" r="1.1" fill="#ffffff" opacity="0.66" />
+      <circle cx="1742" cy="288" r="1.2" fill="#d4e9ff" opacity="0.68" />
+      <circle cx="1828" cy="176" r="1.1" fill="#fff2d4" opacity="0.64" />
+      <circle cx="1876" cy="296" r="1.3" fill="#e3f0ff" opacity="0.72" />
+      <circle cx="282" cy="368" r="1.1" fill="#ffffff" opacity="0.62" />
+      <circle cx="446" cy="568" r="1.0" fill="#d8eaff" opacity="0.58" />
+      <circle cx="678" cy="624" r="1.2" fill="#ffe9c4" opacity="0.66" />
+      <circle cx="888" cy="596" r="1.1" fill="#ffffff" opacity="0.64" />
+      <circle cx="982" cy="524" r="1.3" fill="#d4e9ff" opacity="0.70" />
+      <circle cx="1216" cy="488" r="1.1" fill="#fff1d1" opacity="0.65" />
+      <circle cx="1334" cy="582" r="1.2" fill="#ffffff" opacity="0.68" />
+      <circle cx="1498" cy="542" r="1.1" fill="#cce4ff" opacity="0.64" />
+      <circle cx="1652" cy="574" r="1.2" fill="#ffe4bc" opacity="0.66" />
+      <circle cx="1848" cy="616" r="1.1" fill="#ffffff" opacity="0.64" />
+      <circle cx="184" cy="896" r="1.2" fill="#d8ecff" opacity="0.68" />
+      <circle cx="276" cy="768" r="1.1" fill="#ffffff" opacity="0.64" />
+      <circle cx="354" cy="864" r="1.3" fill="#ffecc8" opacity="0.72" />
+      <circle cx="436" cy="968" r="1.1" fill="#d6eaff" opacity="0.66" />
+      <circle cx="552" cy="774" r="1.2" fill="#ffffff" opacity="0.68" />
+      <circle cx="624" cy="898" r="1.1" fill="#cce2ff" opacity="0.64" />
+      <circle cx="716" cy="978" r="1.3" fill="#fff0d0" opacity="0.72" />
+      <circle cx="826" cy="816" r="1.1" fill="#ffffff" opacity="0.65" />
+      <circle cx="916" cy="744" r="1.2" fill="#d9eeff" opacity="0.68" />
+      <circle cx="998" cy="894" r="1.1" fill="#ffe6c0" opacity="0.64" />
+      <circle cx="1146" cy="892" r="1.3" fill="#ffffff" opacity="0.72" />
+      <circle cx="1248" cy="862" r="1.1" fill="#d4e8ff" opacity="0.66" />
+      <circle cx="1316" cy="992" r="1.2" fill="#fff2d6" opacity="0.68" />
+      <circle cx="1426" cy="776" r="1.1" fill="#ffffff" opacity="0.64" />
+      <circle cx="1488" cy="904" r="1.3" fill="#cce4ff" opacity="0.72" />
+      <circle cx="1632" cy="918" r="1.1" fill="#ffe9c4" opacity="0.66" />
+      <circle cx="1712" cy="812" r="1.2" fill="#ffffff" opacity="0.68" />
+      <circle cx="1798" cy="942" r="1.1" fill="#d8ecff" opacity="0.64" />
+      <circle cx="1872" cy="828" r="1.2" fill="#fff0cf" opacity="0.68" />
+      <circle cx="142" cy="996" r="1.1" fill="#ffffff" opacity="0.62" />
+      <circle cx="316" cy="1038" r="1.2" fill="#d6e9ff" opacity="0.66" />
+      <circle cx="674" cy="1044" r="1.1" fill="#ffffff" opacity="0.64" />
+      <circle cx="1056" cy="1036" r="1.2" fill="#ffe8c4" opacity="0.66" />
+      <circle cx="1384" cy="1042" r="1.1" fill="#d8ecff" opacity="0.64" />
+    </g>
+
+    
+    <g id="stars-bright">
+      <circle cx="136" cy="68" r="1.7" fill="#ffffff" opacity="0.92" />
+      <circle cx="294" cy="152" r="1.6" fill="#d9eeff" opacity="0.88" />
+      <circle cx="514" cy="106" r="1.8" fill="#fff3d4" opacity="0.92" />
+      <circle cx="732" cy="144" r="1.6" fill="#ffffff" opacity="0.86" />
+      <circle cx="912" cy="312" r="1.7" fill="#cce6ff" opacity="0.88" />
+      <circle cx="1064" cy="222" r="1.9" fill="#ffffff" opacity="0.94" />
+      <circle cx="1226" cy="128" r="1.6" fill="#ffe8c2" opacity="0.88" />
+      <circle cx="1456" cy="172" r="1.8" fill="#d9f0ff" opacity="0.92" />
+      <circle cx="1636" cy="78" r="1.7" fill="#ffffff" opacity="0.90" />
+      <circle cx="1862" cy="106" r="1.8" fill="#fff2d2" opacity="0.92" />
+      <circle cx="222" cy="952" r="1.7" fill="#d6ebff" opacity="0.88" />
+      <circle cx="486" cy="944" r="1.8" fill="#ffffff" opacity="0.92" />
+      <circle cx="774" cy="924" r="1.7" fill="#ffe9c4" opacity="0.90" />
+      <circle cx="964" cy="656" r="1.6" fill="#d8ecff" opacity="0.86" />
+      <circle cx="1194" cy="942" r="1.9" fill="#ffffff" opacity="0.94" />
+      <circle cx="1376" cy="836" r="1.6" fill="#cce6ff" opacity="0.88" />
+      <circle cx="1544" cy="988" r="1.8" fill="#fff2d4" opacity="0.92" />
+      <circle cx="1768" cy="634" r="1.6" fill="#ffffff" opacity="0.88" />
+      <circle cx="1864" cy="956" r="1.7" fill="#d9eeff" opacity="0.90" />
+      <circle cx="344" cy="402" r="1.5" fill="#fff4d8" opacity="0.84" />
+      <circle cx="634" cy="296" r="1.6" fill="#ffffff" opacity="0.86" />
+      <circle cx="1272" cy="434" r="1.6" fill="#d9eeff" opacity="0.88" />
+      <circle cx="1548" cy="436" r="1.5" fill="#ffffff" opacity="0.85" />
+      <circle cx="842" cy="996" r="1.6" fill="#d6ebff" opacity="0.86" />
+      <circle cx="386" cy="734" r="1.5" fill="#ffffff" opacity="0.84" />
+
+      
+      <path d="M 1064,213 L 1065.2,220.8 L 1073,222 L 1065.2,223.2 L 1064,231 L 1062.8,223.2 L 1055,222 L 1062.8,220.8 Z" fill="#e8f4ff" opacity="0.85" />
+      <path d="M 514,98 L 515,105 L 522,106 L 515,107 L 514,114 L 513,107 L 506,106 L 513,105 Z" fill="#fff2d4" opacity="0.8" />
+      <path d="M 1456,164 L 1457,171 L 1464,172 L 1457,173 L 1456,180 L 1455,173 L 1448,172 L 1455,171 Z" fill="#d9f0ff" opacity="0.82" />
+      <path d="M 1194,933 L 1195.2,940.8 L 1203,942 L 1195.2,943.2 L 1194,951 L 1192.8,943.2 L 1185,942 L 1192.8,940.8 Z" fill="#ffffff" opacity="0.84" />
+      <path d="M 486,936 L 487,943 L 494,944 L 487,945 L 486,952 L 485,945 L 478,944 L 485,943 Z" fill="#e6f2ff" opacity="0.78" />
+      <path d="M 1862,98 L 1863,105 L 1870,106 L 1863,107 L 1862,114 L 1861,107 L 1854,106 L 1861,105 Z" fill="#fff0cc" opacity="0.78" />
+      <path d="M 136,61 L 136.9,67.1 L 143,68 L 136.9,68.9 L 136,75 L 135.1,68.9 L 129,68 L 135.1,67.1 Z" fill="#ffffff" opacity="0.76" />
+      <path d="M 1544,981 L 1544.9,987.1 L 1551,988 L 1544.9,988.9 L 1544,995 L 1543.1,988.9 L 1537,988 L 1543.1,987.1 Z" fill="#fff2d4" opacity="0.76" />
+    </g>
+  </g>
+
+  
+  <g id="orbits" fill="none">
+    
+    <circle cx="-120" cy="540" r="725" stroke="#8a9cb8" stroke-width="68" stroke-opacity="0.032" />
+    <circle cx="-120" cy="540" r="1910" stroke="#7aa3d1" stroke-width="215" stroke-opacity="0.028" />
+
+    
+    <circle cx="-120" cy="540" r="372" stroke="#8eb4e6" stroke-width="1" stroke-opacity="0.24" />
+    <circle cx="-120" cy="540" r="450" stroke="#8eb4e6" stroke-width="1" stroke-opacity="0.24" />
+    <circle cx="-120" cy="540" r="540" stroke="#8eb4e6" stroke-width="1.1" stroke-opacity="0.28" />
+    <circle cx="-120" cy="540" r="626" stroke="#8eb4e6" stroke-width="1" stroke-opacity="0.24" />
+    <circle cx="-120" cy="540" r="895" stroke="#8eb4e6" stroke-width="1.1" stroke-opacity="0.24" />
+    <circle cx="-120" cy="540" r="1218" stroke="#8eb4e6" stroke-width="1.1" stroke-opacity="0.22" />
+    <circle cx="-120" cy="540" r="1524" stroke="#8eb4e6" stroke-width="1" stroke-opacity="0.20" />
+    <circle cx="-120" cy="540" r="1705" stroke="#8eb4e6" stroke-width="1" stroke-opacity="0.20" />
+    <circle cx="-120" cy="540" r="1885" stroke="#99b6de" stroke-width="1" stroke-opacity="0.24" stroke-dasharray="5 5" />
+  </g>
+
+  
+  <g id="asteroid-belt">
+    <polygon points="392,28 396,26 398,30 394,32" fill="#9a938b" opacity="0.72" />
+    <circle cx="418" cy="46" r="1.5" fill="#b3aa9e" opacity="0.64" />
+    <polygon points="434,62 438,60 439,65 435,66" fill="#857f78" opacity="0.68" />
+    <circle cx="404" cy="78" r="1.8" fill="#a69e94" opacity="0.58" />
+    <polygon points="452,88 457,86 458,91 453,93" fill="#948c84" opacity="0.75" />
+    <circle cx="476" cy="96" r="1.4" fill="#c2b8ab" opacity="0.62" />
+    <polygon points="444,114 449,112 451,116 446,118" fill="#7d7770" opacity="0.70" />
+    <circle cx="492" cy="118" r="2.1" fill="#a89e92" opacity="0.74" />
+    <polygon points="468,136 472,133 475,137 471,140" fill="#8f887f" opacity="0.66" />
+    <circle cx="512" cy="144" r="1.6" fill="#b8afa2" opacity="0.60" />
+    <polygon points="484,158 490,156 492,162 486,163" fill="#9c9489" opacity="0.78" />
+    <circle cx="526" cy="166" r="1.4" fill="#8c867e" opacity="0.64" />
+    <polygon points="502,182 507,179 509,184 504,186" fill="#aba296" opacity="0.72" />
+    <circle cx="542" cy="192" r="2.2" fill="#968e84" opacity="0.76" />
+    <polygon points="518,208 523,205 525,210 519,212" fill="#827c75" opacity="0.66" />
+    <circle cx="556" cy="216" r="1.5" fill="#bfb5a8" opacity="0.62" />
+    <polygon points="532,232 538,229 540,235 534,237" fill="#a1988d" opacity="0.78" />
+    <circle cx="508" cy="238" r="1.3" fill="#8f8880" opacity="0.55" />
+    <polygon points="564,244 569,242 570,247 565,248" fill="#918980" opacity="0.70" />
+    <circle cx="546" cy="258" r="1.9" fill="#b0a699" opacity="0.72" />
+    <polygon points="528,274 532,271 535,275 531,278" fill="#7f7972" opacity="0.64" />
+    <circle cx="578" cy="276" r="1.6" fill="#a39b90" opacity="0.68" />
+    <polygon points="554,292 560,289 562,295 556,297" fill="#948c83" opacity="0.80" />
+    <circle cx="536" cy="306" r="1.4" fill="#bdb3a6" opacity="0.60" />
+    <polygon points="586,312 591,309 593,314 588,316" fill="#8a837b" opacity="0.70" />
+    <circle cx="566" cy="328" r="2.3" fill="#a89e91" opacity="0.78" />
+    <polygon points="548,342 553,340 555,345 550,346" fill="#827c74" opacity="0.64" />
+    <circle cx="596" cy="348" r="1.5" fill="#c4baac" opacity="0.65" />
+    <polygon points="574,366 581,363 583,369 576,371" fill="#9c9388" opacity="0.82" />
+    <circle cx="558" cy="378" r="1.7" fill="#8f887f" opacity="0.66" />
+    <polygon points="604,386 609,384 611,389 605,390" fill="#a69d91" opacity="0.74" />
+    <circle cx="584" cy="402" r="1.4" fill="#b8aea0" opacity="0.62" />
+    <polygon points="568,418 574,415 576,421 570,423" fill="#857e77" opacity="0.72" />
+    <circle cx="614" cy="422" r="2.0" fill="#9e958a" opacity="0.76" />
+    <polygon points="592,438 597,435 599,441 593,442" fill="#b2a89a" opacity="0.78" />
+    <circle cx="574" cy="452" r="1.5" fill="#8e877e" opacity="0.60" />
+    <polygon points="622,458 627,455 629,461 623,462" fill="#968e84" opacity="0.74" />
+    <circle cx="600" cy="474" r="2.4" fill="#aba194" opacity="0.82" />
+    <polygon points="578,488 584,486 585,492 579,493" fill="#7f7972" opacity="0.68" />
+    <circle cx="628" cy="494" r="1.6" fill="#bfb5a8" opacity="0.66" />
+    <polygon points="604,510 611,507 613,514 606,516" fill="#9a9186" opacity="0.84" />
+    <circle cx="584" cy="522" r="1.5" fill="#8c857d" opacity="0.62" />
+    <polygon points="632,532 637,529 639,535 633,537" fill="#a89f93" opacity="0.78" />
+    <circle cx="608" cy="544" r="1.9" fill="#c2b8aa" opacity="0.74" />
+    <polygon points="582,554 587,551 589,557 583,558" fill="#857e76" opacity="0.68" />
+    <circle cx="634" cy="564" r="1.4" fill="#999187" opacity="0.64" />
+    <polygon points="604,578 611,575 612,582 606,584" fill="#afa598" opacity="0.82" />
+    <circle cx="580" cy="588" r="2.1" fill="#918980" opacity="0.72" />
+    <polygon points="628,602 633,599 635,605 629,606" fill="#827c75" opacity="0.70" />
+    <circle cx="602" cy="616" r="1.5" fill="#bdb3a6" opacity="0.66" />
+    <polygon points="576,628 582,626 584,632 578,633" fill="#9e958a" opacity="0.76" />
+    <circle cx="622" cy="638" r="1.8" fill="#8c867e" opacity="0.68" />
+    <polygon points="596,652 602,649 604,655 598,657" fill="#a89e92" opacity="0.80" />
+    <circle cx="572" cy="664" r="1.4" fill="#7d7770" opacity="0.62" />
+    <polygon points="614,676 619,673 621,679 615,680" fill="#b5ab9e" opacity="0.74" />
+    <circle cx="588" cy="690" r="2.2" fill="#968e83" opacity="0.78" />
+    <polygon points="564,704 570,701 572,707 566,708" fill="#8a837b" opacity="0.68" />
+    <circle cx="604" cy="714" r="1.5" fill="#c2b8aa" opacity="0.64" />
+    <polygon points="578,728 584,725 586,731 580,733" fill="#a39a8e" opacity="0.80" />
+    <circle cx="556" cy="742" r="1.7" fill="#857e77" opacity="0.66" />
+    <polygon points="594,754 599,751 601,757 595,758" fill="#948c82" opacity="0.74" />
+    <circle cx="568" cy="768" r="1.4" fill="#b8aea0" opacity="0.62" />
+    <polygon points="544,780 550,778 551,783 546,785" fill="#7f7972" opacity="0.68" />
+    <circle cx="582" cy="792" r="2.0" fill="#aba194" opacity="0.76" />
+    <polygon points="554,806 560,803 562,809 556,811" fill="#918980" opacity="0.74" />
+    <circle cx="530" cy="818" r="1.5" fill="#bfb5a8" opacity="0.62" />
+    <polygon points="566,832 571,829 573,835 567,836" fill="#888179" opacity="0.70" />
+    <circle cx="538" cy="846" r="1.8" fill="#a1988c" opacity="0.72" />
+    <polygon points="514,858 520,855 522,861 516,863" fill="#7d7770" opacity="0.66" />
+    <circle cx="550" cy="872" r="1.4" fill="#b2a89b" opacity="0.64" />
+    <polygon points="522,886 528,883 530,889 524,891" fill="#999186" opacity="0.78" />
+    <circle cx="498" cy="898" r="1.6" fill="#8c857d" opacity="0.62" />
+    <polygon points="532,912 537,909 539,915 533,916" fill="#a89e92" opacity="0.72" />
+    <circle cx="504" cy="928" r="2.1" fill="#948c83" opacity="0.76" />
+    <polygon points="478,940 484,938 486,943 480,945" fill="#827c75" opacity="0.68" />
+    <circle cx="512" cy="954" r="1.5" fill="#bdb3a6" opacity="0.64" />
+    <polygon points="484,968 490,965 492,971 486,973" fill="#9e958a" opacity="0.76" />
+    <circle cx="456" cy="982" r="1.7" fill="#8a837b" opacity="0.66" />
+    <polygon points="468,998 474,995 476,1001 470,1002" fill="#aba194" opacity="0.74" />
+    <circle cx="436" cy="1012" r="1.4" fill="#948c82" opacity="0.62" />
+    <polygon points="444,1028 450,1025 452,1031 446,1033" fill="#857e77" opacity="0.70" />
+    <circle cx="412" cy="1044" r="1.8" fill="#b3a99c" opacity="0.72" />
+    <polygon points="424,1056 429,1054 431,1059 425,1060" fill="#968e84" opacity="0.68" />
+    <circle cx="392" cy="1068" r="1.5" fill="#8c857d" opacity="0.60" />
+    
+    <circle cx="590" cy="462" r="1.0" fill="#d1c8bc" opacity="0.55" />
+    <circle cx="618" cy="524" r="1.1" fill="#d1c8bc" opacity="0.58" />
+    <circle cx="594" cy="596" r="1.0" fill="#d1c8bc" opacity="0.52" />
+    <circle cx="566" cy="648" r="1.1" fill="#d1c8bc" opacity="0.54" />
+    <circle cx="564" cy="396" r="1.0" fill="#d1c8bc" opacity="0.52" />
+    <circle cx="540" cy="322" r="1.0" fill="#d1c8bc" opacity="0.50" />
+  </g>
+
+  
+  <g id="kuiper-belt">
+    <circle cx="1692" cy="24" r="1.8" fill="#9ab5d4" opacity="0.62" />
+    <polygon points="1748,36 1753,34 1755,39 1750,41" fill="#b8cce3" opacity="0.68" />
+    <circle cx="1814" cy="48" r="2.2" fill="#8da7c7" opacity="0.64" />
+    <circle cx="1868" cy="32" r="1.5" fill="#c7d8eb" opacity="0.58" />
+    <polygon points="1718,74 1723,71 1725,76 1719,78" fill="#a2b9d4" opacity="0.72" />
+    <circle cx="1776" cy="88" r="1.6" fill="#d2e0f0" opacity="0.64" />
+    <polygon points="1836,96 1842,94 1843,99 1837,101" fill="#91aac9" opacity="0.70" />
+    <circle cx="1892" cy="84" r="2.0" fill="#b4c8e0" opacity="0.66" />
+    <circle cx="1698" cy="126" r="1.5" fill="#8fa8c7" opacity="0.58" />
+    <polygon points="1754,138 1760,136 1761,141 1756,143" fill="#c2d4e8" opacity="0.74" />
+    <circle cx="1812" cy="146" r="2.4" fill="#9bb3cf" opacity="0.76" />
+    <circle cx="1866" cy="134" r="1.6" fill="#d4e2f2" opacity="0.62" />
+    <polygon points="1726,184 1731,181 1733,187 1728,188" fill="#94aecb" opacity="0.68" />
+    <circle cx="1788" cy="192" r="1.9" fill="#bccfe6" opacity="0.72" />
+    <polygon points="1848,202 1854,199 1856,205 1850,206" fill="#89a1bf" opacity="0.66" />
+    <circle cx="1898" cy="196" r="1.5" fill="#c8d9ec" opacity="0.58" />
+    <circle cx="1704" cy="238" r="2.1" fill="#a4bcd6" opacity="0.70" />
+    <polygon points="1762,248 1768,246 1770,251 1764,253" fill="#cfdef0" opacity="0.74" />
+    <circle cx="1826" cy="256" r="1.7" fill="#92abc9" opacity="0.64" />
+    <circle cx="1882" cy="244" r="2.2" fill="#b5c9e0" opacity="0.72" />
+    <polygon points="1732,294 1738,292 1739,297 1734,299" fill="#8ba3c2" opacity="0.68" />
+    <circle cx="1796" cy="306" r="1.6" fill="#c6d7eb" opacity="0.62" />
+    <polygon points="1854,314 1860,312 1862,318 1856,319" fill="#9cb5d1" opacity="0.74" />
+    <circle cx="1708" cy="346" r="1.8" fill="#b8cce3" opacity="0.66" />
+    <circle cx="1768" cy="356" r="1.4" fill="#8fa8c7" opacity="0.58" />
+    <polygon points="1834,362 1840,360 1841,366 1835,367" fill="#c4d6ea" opacity="0.72" />
+    <circle cx="1894" cy="352" r="2.0" fill="#96b0cd" opacity="0.68" />
+    <circle cx="1694" cy="396" r="1.6" fill="#a8bed8" opacity="0.62" />
+    <polygon points="1828,412 1834,409 1836,415 1830,417" fill="#b4c8e0" opacity="0.74" />
+    <circle cx="1884" cy="404" r="1.9" fill="#8da6c4" opacity="0.66" />
+    <circle cx="1706" cy="452" r="2.1" fill="#c2d4e8" opacity="0.70" />
+    <polygon points="1844,462 1850,459 1852,465 1846,466" fill="#98b1ce" opacity="0.72" />
+    <circle cx="1896" cy="456" r="1.5" fill="#d2e0f0" opacity="0.60" />
+    <circle cx="1688" cy="512" r="1.7" fill="#8ea7c6" opacity="0.64" />
+    <polygon points="1742,524 1748,521 1750,527 1744,529" fill="#b9cde3" opacity="0.74" />
+    <circle cx="1804" cy="518" r="2.5" fill="#a2bad6" opacity="0.78" />
+    <circle cx="1862" cy="528" r="1.6" fill="#cfdef0" opacity="0.64" />
+    <polygon points="1714,564 1720,562 1721,567 1716,569" fill="#91aac8" opacity="0.68" />
+    <circle cx="1776" cy="576" r="1.9" fill="#c4d6ea" opacity="0.72" />
+    <polygon points="1838,568 1844,566 1846,572 1840,573" fill="#89a1bf" opacity="0.66" />
+    <circle cx="1894" cy="582" r="2.1" fill="#b2c6de" opacity="0.70" />
+    <circle cx="1696" cy="616" r="1.5" fill="#a6bcd6" opacity="0.60" />
+    <polygon points="1752,626 1758,624 1760,629 1754,631" fill="#cadbee" opacity="0.74" />
+    <circle cx="1816" cy="634" r="1.8" fill="#94aecb" opacity="0.68" />
+    <circle cx="1876" cy="624" r="2.3" fill="#b8cce3" opacity="0.74" />
+    <polygon points="1722,674 1728,671 1730,677 1724,679" fill="#8da6c4" opacity="0.68" />
+    <circle cx="1786" cy="686" r="1.6" fill="#d2e0f0" opacity="0.64" />
+    <polygon points="1848,678 1854,676 1855,682 1849,683" fill="#9eb7d4" opacity="0.72" />
+    <circle cx="1898" cy="692" r="1.5" fill="#b4c8e0" opacity="0.60" />
+    <circle cx="1702" cy="728" r="2.0" fill="#a0b8d4" opacity="0.70" />
+    <polygon points="1760,738 1766,736 1768,742 1762,743" fill="#c6d7eb" opacity="0.74" />
+    <circle cx="1824" cy="744" r="1.7" fill="#8fa8c7" opacity="0.64" />
+    <circle cx="1880" cy="734" r="2.2" fill="#b6cae0" opacity="0.72" />
+    <polygon points="1728,782 1734,780 1736,785 1730,787" fill="#94aecb" opacity="0.68" />
+    <circle cx="1792" cy="794" r="1.8" fill="#cfdef0" opacity="0.70" />
+    <polygon points="1852,788 1858,785 1860,791 1854,793" fill="#8aa2c0" opacity="0.66" />
+    <circle cx="1704" cy="836" r="1.6" fill="#b2c6de" opacity="0.62" />
+    <polygon points="1764,848 1770,846 1772,851 1766,853" fill="#9eb7d4" opacity="0.74" />
+    <circle cx="1828" cy="856" r="2.3" fill="#c4d6ea" opacity="0.76" />
+    <circle cx="1886" cy="842" r="1.6" fill="#8ea7c6" opacity="0.64" />
+    <polygon points="1732,894 1738,892 1740,897 1734,899" fill="#b8cce3" opacity="0.72" />
+    <circle cx="1796" cy="906" r="1.7" fill="#92abc9" opacity="0.66" />
+    <polygon points="1856,914 1862,911 1864,917 1858,919" fill="#c8d9ec" opacity="0.74" />
+    <circle cx="1708" cy="948" r="2.0" fill="#a2bad6" opacity="0.70" />
+    <circle cx="1768" cy="962" r="1.5" fill="#d2e0f0" opacity="0.62" />
+    <polygon points="1832,968 1838,966 1840,972 1834,973" fill="#8fa8c7" opacity="0.68" />
+    <circle cx="1890" cy="958" r="1.8" fill="#b6cae0" opacity="0.66" />
+    <polygon points="1736,1004 1742,1002 1744,1007 1738,1009" fill="#98b1ce" opacity="0.72" />
+    <circle cx="1798" cy="1014" r="1.6" fill="#c4d6ea" opacity="0.64" />
+    <circle cx="1860" cy="1008" r="2.1" fill="#8ca5c4" opacity="0.68" />
+    <circle cx="1712" cy="1052" r="1.7" fill="#b2c6de" opacity="0.62" />
+    <polygon points="1774,1058 1780,1056 1782,1061 1776,1063" fill="#a4bcd6" opacity="0.68" />
+    <circle cx="1836" cy="1062" r="1.5" fill="#cfdef0" opacity="0.60" />
+    <circle cx="1888" cy="1046" r="1.6" fill="#94aecb" opacity="0.58" />
+  </g>
+
+  
+  <g id="sun">
+    
+    <circle cx="-120" cy="540" r="495" fill="url(#sun-corona-outer)" filter="url(#blur-corona)" />
+    <circle cx="-120" cy="540" r="348" fill="url(#sun-corona-inner)" filter="url(#blur-glow-md)" />
+
+    
+    <g id="sun-prominences">
+      
+      <path d="M 116,356 C 148,324 188,334 180,372 C 175,392 154,398 136,390" fill="none" stroke="url(#sun-prominence-grad)" stroke-width="9" stroke-linecap="round" filter="url(#blur-prominence)" />
+      <path d="M 116,356 C 146,328 182,338 176,370 C 172,388 154,394 136,390" fill="none" stroke="#ffe599" stroke-width="2.5" stroke-linecap="round" opacity="0.85" />
+
+      
+      <path d="M 176,492 C 208,482 224,504 214,524 C 206,540 192,542 178,538" fill="none" stroke="url(#sun-prominence-grad)" stroke-width="8" stroke-linecap="round" filter="url(#blur-prominence)" />
+      <path d="M 176,492 C 204,485 218,504 210,522 C 203,535 190,538 178,538" fill="none" stroke="#ffdf80" stroke-width="2.2" stroke-linecap="round" opacity="0.82" />
+
+      
+      <path d="M 152,658 C 186,668 206,698 186,722 C 172,738 148,732 126,714" fill="none" stroke="url(#sun-prominence-grad)" stroke-width="10" stroke-linecap="round" filter="url(#blur-prominence)" />
+      <path d="M 152,658 C 182,670 198,696 182,718 C 170,732 148,728 126,714" fill="none" stroke="#ffe38a" stroke-width="2.4" stroke-linecap="round" opacity="0.8" />
+
+      
+      <path d="M 48,286 C 72,262 96,268 104,292" fill="none" stroke="url(#sun-prominence-grad)" stroke-width="6" stroke-linecap="round" filter="url(#blur-prominence)" />
+      <path d="M 52,286 C 72,268 92,272 100,292" fill="none" stroke="#ffdf85" stroke-width="1.8" stroke-linecap="round" opacity="0.78" />
+
+      
+      <path d="M 42,792 C 66,818 92,812 96,784" fill="none" stroke="url(#sun-prominence-grad)" stroke-width="6.5" stroke-linecap="round" filter="url(#blur-prominence)" />
+    </g>
+
+    
+    <g clip-path="url(#clip-sun)">
+      <circle cx="-120" cy="540" r="300" fill="url(#sun-surface)" />
+      
+      <rect x="-420" y="240" width="600" height="600" filter="url(#tex-sun-granules)" opacity="0.78" />
+
+      
+      <ellipse cx="122" cy="434" rx="22" ry="11" transform="rotate(24 122 434)" fill="#fff6bd" opacity="0.34" filter="url(#blur-glow-sm)" />
+      <ellipse cx="144" cy="586" rx="18" ry="12" transform="rotate(-14 144 586)" fill="#fff4b5" opacity="0.30" filter="url(#blur-glow-sm)" />
+      <ellipse cx="76" cy="672" rx="26" ry="12" transform="rotate(-28 76 672)" fill="#ffefaa" opacity="0.28" filter="url(#blur-glow-sm)" />
+
+      
+      <g id="sunspots">
+        
+        <ellipse cx="64" cy="442" rx="13" ry="9" transform="rotate(14 64 442)" fill="#7d2204" opacity="0.75" />
+        <ellipse cx="64" cy="442" rx="6.5" ry="4.5" transform="rotate(14 64 442)" fill="#290900" opacity="0.92" />
+        <ellipse cx="84" cy="451" rx="7" ry="5" transform="rotate(14 84 451)" fill="#852605" opacity="0.72" />
+        <ellipse cx="84" cy="451" rx="3.4" ry="2.4" transform="rotate(14 84 451)" fill="#2b0a00" opacity="0.90" />
+        <circle cx="74" cy="436" r="2.4" fill="#4a1302" opacity="0.78" />
+
+        
+        <ellipse cx="124" cy="594" rx="8.5" ry="11.5" transform="rotate(-10 124 594)" fill="#7a1f03" opacity="0.74" />
+        <ellipse cx="124" cy="594" rx="4.2" ry="5.8" transform="rotate(-10 124 594)" fill="#240700" opacity="0.92" />
+        <ellipse cx="114" cy="610" rx="5.5" ry="4.5" fill="#822405" opacity="0.68" />
+        <ellipse cx="114" cy="610" rx="2.6" ry="2.2" fill="#2b0900" opacity="0.88" />
+
+        
+        <ellipse cx="38" cy="662" rx="9" ry="6.5" transform="rotate(-22 38 662)" fill="#7f2304" opacity="0.70" />
+        <ellipse cx="38" cy="662" rx="4.2" ry="3.0" transform="rotate(-22 38 662)" fill="#260800" opacity="0.90" />
+        <circle cx="52" cy="656" r="2.8" fill="#541602" opacity="0.74" />
+      </g>
+
+      
+      <circle cx="-120" cy="540" r="300" fill="none" stroke="#9e2002" stroke-width="18" opacity="0.42" filter="url(#blur-glow-md)" />
+    </g>
+  </g>
+
+  
+  <g id="mercury" transform="translate(249.2, 494.7)">
+    <g clip-path="url(#clip-mercury)">
+      <circle cx="0" cy="0" r="10" fill="url(#mercury-base)" />
+      <rect x="-11" y="-11" width="22" height="22" filter="url(#tex-rocky)" opacity="0.65" />
+      
+      <circle cx="-3.8" cy="-2.6" r="2.2" fill="#5e5750" opacity="0.85" />
+      <path d="M -5.4,-1.2 A 2.2,2.2 0 0,1 -2.4,-4.2" fill="none" stroke="#d4cbc0" stroke-width="0.6" opacity="0.7" />
+      <circle cx="1.6" cy="2.8" r="2.6" fill="#575049" opacity="0.80" />
+      <path d="M -0.4,4.2 A 2.6,2.6 0 0,1 3.0,0.8" fill="none" stroke="#cfc6ba" stroke-width="0.6" opacity="0.62" />
+      <circle cx="-1.5" cy="4.4" r="1.4" fill="#4f4842" opacity="0.82" />
+      <circle cx="-5.8" cy="2.2" r="1.5" fill="#635c55" opacity="0.78" />
+      <circle cx="2.8" cy="-4.0" r="1.6" fill="#544d46" opacity="0.75" />
+      <circle cx="-0.4" cy="-6.2" r="1.3" fill="#615952" opacity="0.75" />
+      <circle cx="4.8" cy="-0.4" r="1.4" fill="#4d4640" opacity="0.72" />
+      
+      <g transform="rotate(-7)">
+        <circle cx="0" cy="0" r="10" fill="url(#shade-sphere)" />
+        <circle cx="0" cy="0" r="10" fill="url(#shade-terminator)" />
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="venus" transform="translate(325.6, 602.6)">
+    
+    <circle cx="0" cy="0" r="21" fill="url(#venus-atmo)" filter="url(#blur-glow-sm)" />
+    <g clip-path="url(#clip-venus)">
+      <circle cx="0" cy="0" r="18" fill="url(#venus-base)" />
+      
+      <path d="M -20,-10 C -8,-14 6,-6 20,-11" fill="none" stroke="#fff7df" stroke-width="3.6" opacity="0.52" />
+      <path d="M -20,-3 C -6,-7 4,2 20,-4" fill="none" stroke="#c8974e" stroke-width="3.2" opacity="0.50" />
+      <path d="M -20,4 C -9,0 6,8 20,2" fill="none" stroke="#fbf0d1" stroke-width="4.2" opacity="0.55" />
+      <path d="M -20,10 C -6,7 5,14 20,9" fill="none" stroke="#b5833e" stroke-width="3.0" opacity="0.48" />
+      <path d="M -14,-15 C -2,-11 8,-16 18,-13" fill="none" stroke="#d9ae68" stroke-width="2.6" opacity="0.46" />
+      <path d="M -12,15 C -1,12 9,17 17,13" fill="none" stroke="#f2dca8" stroke-width="2.8" opacity="0.45" />
+      <rect x="-19" y="-19" width="38" height="38" filter="url(#tex-venus-clouds)" opacity="0.65" />
+      
+      <g transform="rotate(8)">
+        <circle cx="0" cy="0" r="18" fill="url(#shade-sphere)" />
+        <circle cx="0" cy="0" r="18" fill="url(#shade-terminator)" />
+        <circle cx="0" cy="0" r="18" fill="url(#sunward-rim)" />
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="earth">
+    
+    <circle cx="413.4" cy="455.5" r="37.4" fill="none" stroke="#8cb6e8" stroke-width="0.7" stroke-opacity="0.28" stroke-dasharray="2.5 3.5" />
+
+    
+    <g transform="translate(413.4, 455.5)">
+      
+      <circle cx="0" cy="0" r="23.5" fill="url(#earth-atmo)" filter="url(#blur-glow-sm)" />
+      <g clip-path="url(#clip-earth)">
+        <circle cx="0" cy="0" r="20" fill="url(#earth-ocean)" />
+
+        
+        <g transform="rotate(-14)">
+          
+          <path d="M -2,-5 C 2,-7 8,-6 11,-2 C 13,1 10,5 8,9 C 6,13 3,13 1,9 C 0,5 -4,3 -4,-1 Z" fill="#4f8f4b" />
+          <path d="M -2,-4 C 2,-5 7,-4 9,-1 C 7,1 2,1 -2,0 Z" fill="#c9ae74" opacity="0.88" />
+          
+          <path d="M -3,-13 C 2,-16 11,-15 16,-10 C 18,-7 14,-4 10,-5 C 6,-6 2,-7 -1,-8 C -4,-9 -5,-11 -3,-13 Z" fill="#468545" />
+          
+          <path d="M -18,-10 C -13,-12 -9,-8 -11,-4 C -13,-1 -15,1 -12,4 C -10,7 -12,12 -16,13 L -21,10 Z" fill="#52944c" />
+          
+          <ellipse cx="0" cy="-19" rx="10" ry="3.2" fill="#eef6ff" opacity="0.90" />
+          <ellipse cx="0" cy="19.5" rx="9" ry="2.6" fill="#e6f1ff" opacity="0.85" />
+        </g>
+
+        
+        <path d="M -17,-6 C -11,-9 -5,-5 1,-7 C 5,-8 9,-6 13,-8" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.72" />
+        <path d="M -14,5 C -8,2 -1,6 6,3 C 10,1 14,3 17,1" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.68" />
+        <path d="M -8,12 C -2,10 5,13 12,11" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" opacity="0.62" />
+        <ellipse cx="-6" cy="-12" rx="5.5" ry="2.1" transform="rotate(-12 -6 -12)" fill="#ffffff" opacity="0.62" />
+        <ellipse cx="8" cy="-2" rx="4.5" ry="1.8" transform="rotate(15 8 -2)" fill="#ffffff" opacity="0.58" />
+
+        
+        <circle cx="0" cy="0" r="19.5" fill="none" stroke="#7dd4ff" stroke-width="1.3" opacity="0.58" />
+
+        
+        <g transform="rotate(-9)">
+          <circle cx="0" cy="0" r="20" fill="url(#shade-sphere)" />
+          <circle cx="0" cy="0" r="20" fill="url(#shade-terminator)" />
+          <circle cx="0" cy="0" r="20" fill="url(#sunward-rim)" />
+        </g>
+      </g>
+    </g>
+
+    
+    <g id="moon" transform="translate(444, 434)">
+      <g clip-path="url(#clip-moon)">
+        <circle cx="0" cy="0" r="5.5" fill="url(#moon-base)" />
+        
+        <ellipse cx="-1.5" cy="-1.2" rx="2.0" ry="1.6" fill="#7c8087" opacity="0.78" />
+        <ellipse cx="1.6" cy="-0.4" rx="1.6" ry="1.3" fill="#72767d" opacity="0.72" />
+        <circle cx="-0.4" cy="2.0" r="1.2" fill="#82868e" opacity="0.70" />
+        <circle cx="-2.6" cy="1.4" r="0.8" fill="#5e626a" opacity="0.75" />
+        
+        <g transform="rotate(-9)">
+          <circle cx="0" cy="0" r="5.5" fill="url(#shade-sphere)" />
+          <circle cx="0" cy="0" r="5.5" fill="url(#shade-terminator)" />
+        </g>
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="mars" transform="translate(502.6, 605.4)">
+    <circle cx="0" cy="0" r="16.2" fill="url(#mars-atmo)" filter="url(#blur-glow-sm)" />
+    <g clip-path="url(#clip-mars)">
+      <circle cx="0" cy="0" r="14" fill="url(#mars-base)" />
+      
+      <path d="M -8,-3 C -4,-6 2,-4 6,-1 C 8,1 5,5 1,4 C -3,3 -6,6 -9,3 Z" fill="#782814" opacity="0.62" />
+      <path d="M -5,6 C 0,4 6,5 10,8 C 7,11 -1,11 -5,9 Z" fill="#6b2311" opacity="0.55" />
+      <path d="M -4,1 C 0,0 5,0.8 8,2.2" fill="none" stroke="#571b0d" stroke-width="1.3" stroke-linecap="round" opacity="0.68" />
+      <ellipse cx="-5" cy="-7" rx="4.5" ry="2.4" fill="#e89468" opacity="0.38" />
+      <rect x="-15" y="-15" width="30" height="30" filter="url(#tex-rocky)" opacity="0.45" />
+
+      
+      <ellipse cx="-0.5" cy="-12.8" rx="6.2" ry="2.4" transform="rotate(8 -0.5 -12.8)" fill="#f7f9fc" opacity="0.92" />
+      <ellipse cx="0.8" cy="13.4" rx="3.8" ry="1.3" transform="rotate(8 0.8 13.4)" fill="#f2f6fa" opacity="0.72" />
+
+      
+      <g transform="rotate(6)">
+        <circle cx="0" cy="0" r="14" fill="url(#shade-sphere)" />
+        <circle cx="0" cy="0" r="14" fill="url(#shade-terminator)" />
+        <circle cx="0" cy="0" r="14" fill="url(#sunward-rim)" />
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="jupiter">
+    <g transform="translate(771.6, 462.0)">
+      <g clip-path="url(#clip-jupiter)">
+        <circle cx="0" cy="0" r="80" fill="url(#jupiter-base)" />
+
+        
+        <g transform="rotate(-3)">
+          
+          <rect x="-86" y="-84" width="172" height="22" fill="#8f8377" opacity="0.85" />
+          <path d="M -86,-62 Q -30,-65 20,-61 T 86,-63 L 86,-52 Q 20,-50 -35,-54 T -86,-52 Z" fill="#b89878" opacity="0.88" />
+          
+          <path d="M -86,-52 Q -20,-49 30,-53 T 86,-51 L 86,-40 Q 25,-37 -30,-42 T -86,-40 Z" fill="#ebd9be" opacity="0.92" />
+          <path d="M -86,-40 Q -25,-43 25,-39 T 86,-41 L 86,-28 Q 30,-25 -25,-30 T -86,-28 Z" fill="#a86743" opacity="0.90" />
+          
+          <path d="M -86,-28 Q -15,-25 35,-29 T 86,-27 L 86,-16 Q 20,-14 -30,-18 T -86,-16 Z" fill="#f5e9d5" opacity="0.95" />
+          
+          <path d="M -86,-16 Q -45,-19 -15,-14 Q 18,-10 48,-16 Q 70,-19 86,-15 L 86,2 Q 55,6 25,1 Q -10,-3 -42,2 Q -68,5 -86,1 Z" fill="#9c5232" opacity="0.92" />
+          <path d="M -78,-6 Q -32,-10 10,-5 Q 48,-1 82,-7" fill="none" stroke="#c97d55" stroke-width="3.5" opacity="0.72" />
+          
+          <path d="M -86,1 Q -40,5 5,1 Q 45,-2 86,2 L 86,18 Q 40,21 -5,17 Q -48,14 -86,18 Z" fill="#f7eedd" opacity="0.95" />
+          <path d="M -80,9 Q -20,12 30,8 T 82,10" fill="none" stroke="#dec8a6" stroke-width="2.5" opacity="0.65" />
+          
+          <path d="M -86,18 Q -35,15 15,19 Q 55,21 86,17 L 86,38 Q 45,42 12,37 Q -35,34 -86,38 Z" fill="#ab5a36" opacity="0.92" />
+          <path d="M -84,26 Q -35,28 -4,24 Q 12,17 30,23 Q 52,29 84,25" fill="none" stroke="#f0dcc0" stroke-width="4.2" opacity="0.78" />
+          
+          <path d="M -86,38 Q -20,35 30,40 T 86,38 L 86,50 Q 25,53 -30,48 T -86,50 Z" fill="#efe0c6" opacity="0.92" />
+          <path d="M -86,50 Q -25,48 25,52 T 86,50 L 86,61 Q 20,64 -35,59 T -86,61 Z" fill="#b88862" opacity="0.88" />
+          <path d="M -86,61 Q -15,60 35,63 T 86,61 L 86,69 Q 20,71 -30,68 T -86,69 Z" fill="#e3d2b6" opacity="0.85" />
+          
+          <rect x="-86" y="69" width="172" height="16" fill="#82776c" opacity="0.88" />
+
+          
+          <ellipse cx="-26" cy="44" rx="5.2" ry="2.8" fill="#faf4e8" opacity="0.88" />
+          <ellipse cx="-10" cy="45" rx="4.0" ry="2.3" fill="#f7efe0" opacity="0.82" />
+          <ellipse cx="-44" cy="-21" rx="6.0" ry="2.4" fill="#d99a72" opacity="0.65" />
+
+          
+          <g transform="translate(14, 28) rotate(-4)">
+            <ellipse cx="0" cy="0" rx="19.5" ry="11.5" fill="#f3e1c6" opacity="0.82" />
+            <ellipse cx="0" cy="0" rx="16.5" ry="9.5" fill="url(#jupiter-grs)" />
+            <path d="M -11,-1 C -6,-6 6,-6 11,-1 C 7,5 -6,5 -11,1 C -6,-2 4,-2 7,0" fill="none" stroke="#f09c72" stroke-width="1.6" stroke-linecap="round" opacity="0.72" />
+            <ellipse cx="0" cy="0" rx="5.5" ry="2.8" fill="#b3391e" opacity="0.85" />
+          </g>
+        </g>
+
+        
+        <rect x="-82" y="-82" width="164" height="164" filter="url(#tex-gas-bands)" opacity="0.52" />
+
+        
+        <g transform="rotate(-5)">
+          <circle cx="0" cy="0" r="80" fill="url(#shade-sphere)" />
+          <circle cx="0" cy="0" r="80" fill="url(#shade-terminator)" />
+          <circle cx="0" cy="0" r="80" fill="url(#sunward-rim)" />
+        </g>
+      </g>
+    </g>
+
+    
+    <g id="galilean-moons">
+      
+      <g transform="translate(654, 488)">
+        <circle cx="0" cy="0" r="4.0" fill="#8b847d" />
+        <circle cx="-1.1" cy="-0.8" r="1.3" fill="#b8b2aa" opacity="0.55" />
+        <circle cx="1.2" cy="1.0" r="1.4" fill="#3a3632" opacity="0.75" />
+      </g>
+      
+      <g transform="translate(676, 482)">
+        <circle cx="0" cy="0" r="3.5" fill="#ebd26e" />
+        <circle cx="-0.9" cy="-0.6" r="1.1" fill="#fff2ad" opacity="0.7" />
+        <circle cx="1.1" cy="0.8" r="1.2" fill="#a86d25" opacity="0.75" />
+      </g>
+      
+      <g transform="translate(868, 441)">
+        <circle cx="0" cy="0" r="3.2" fill="#e6edf2" />
+        <path d="M -2.2,-0.8 L 1.8,0.9" stroke="#b88c6c" stroke-width="0.6" opacity="0.65" />
+        <circle cx="1.2" cy="0.5" r="1.3" fill="#526070" opacity="0.55" />
+      </g>
+      
+      <g transform="translate(890, 434)">
+        <circle cx="0" cy="0" r="4.6" fill="#ada59a" />
+        <ellipse cx="-1.3" cy="-0.9" rx="1.8" ry="1.3" fill="#d9d2c7" opacity="0.65" />
+        <ellipse cx="1.6" cy="0.9" rx="1.7" ry="1.8" fill="#46423d" opacity="0.72" />
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="saturn" transform="translate(1092.4, 656.7)">
+    
+    <g id="saturn-rings-back" transform="rotate(-20)">
+      
+      <path d="M -84,0 A 84,25.2 0 0,1 84,0" fill="none" stroke="#8f8370" stroke-width="11" stroke-opacity="0.34" />
+      
+      <path d="M -98,0 A 98,29.4 0 0,1 98,0" fill="none" stroke="url(#saturn-ring-b-grad)" stroke-width="12" stroke-opacity="0.88" />
+      <path d="M -110.5,0 A 110.5,33.15 0 0,1 110.5,0" fill="none" stroke="url(#saturn-ring-b-grad)" stroke-width="13.5" stroke-opacity="0.95" />
+      
+      <path d="M -103.5,0 A 103.5,31.05 0 0,1 103.5,0" fill="none" stroke="#fff6db" stroke-width="1.3" stroke-opacity="0.62" />
+      <path d="M -115.2,0 A 115.2,34.56 0 0,1 115.2,0" fill="none" stroke="#998562" stroke-width="1.2" stroke-opacity="0.45" />
+      
+      
+      <path d="M -135,0 A 135,40.5 0 0,1 135,0" fill="none" stroke="url(#saturn-ring-a-grad)" stroke-width="19" stroke-opacity="0.80" />
+      <path d="M -141.5,0 A 141.5,42.45 0 0,1 141.5,0" fill="none" stroke="#080c18" stroke-width="1.4" stroke-opacity="0.72" />
+      
+      <path d="M -149.2,0 A 149.2,44.76 0 0,1 149.2,0" fill="none" stroke="#d9ccb0" stroke-width="1.5" stroke-opacity="0.58" />
+
+      
+      <g mask="url(#mask-saturn-back-rings)">
+        <rect x="0" y="-66" width="195" height="132" transform="rotate(25.5)" fill="#020510" fill-opacity="0.88" filter="url(#blur-shadow-soft)" />
+      </g>
+    </g>
+
+    
+    <g id="saturn-globe" clip-path="url(#clip-saturn)">
+      <circle cx="0" cy="0" r="66" fill="url(#saturn-base)" />
+      
+      <g transform="rotate(-20)">
+        <rect x="-72" y="-70" width="144" height="18" fill="#8f866a" opacity="0.82" />
+        <rect x="-72" y="-52" width="144" height="12" fill="#c9b27d" opacity="0.85" />
+        <rect x="-72" y="-40" width="144" height="11" fill="#ebd9a7" opacity="0.90" />
+        <rect x="-72" y="-29" width="144" height="12" fill="#d4ba82" opacity="0.88" />
+        <rect x="-72" y="-17" width="144" height="16" fill="#f7eac5" opacity="0.94" />
+        <rect x="-72" y="-1" width="144" height="11" fill="#dec68e" opacity="0.88" />
+        <rect x="-72" y="10" width="144" height="13" fill="#c2a66e" opacity="0.86" />
+        <rect x="-72" y="23" width="144" height="12" fill="#e5d19e" opacity="0.88" />
+        <rect x="-72" y="35" width="144" height="14" fill="#b59a64" opacity="0.85" />
+        <rect x="-72" y="49" width="144" height="22" fill="#8c7a55" opacity="0.88" />
+        
+        <path d="M -70,22 Q 0,34 70,22" fill="none" stroke="#1f1a10" stroke-width="4.5" opacity="0.24" filter="url(#blur-shadow-soft)" />
+      </g>
+
+      
+      <rect x="-68" y="-68" width="136" height="136" filter="url(#tex-gas-bands)" opacity="0.34" />
+
+      
+      <g transform="rotate(5.5)">
+        <circle cx="0" cy="0" r="66" fill="url(#shade-sphere)" />
+        <circle cx="0" cy="0" r="66" fill="url(#shade-terminator)" />
+        <circle cx="0" cy="0" r="66" fill="url(#sunward-rim)" />
+      </g>
+    </g>
+
+    
+    <g id="saturn-rings-front" transform="rotate(-20)">
+      
+      <path d="M -84,0 A 84,25.2 0 0,0 84,0" fill="none" stroke="#968973" stroke-width="11" stroke-opacity="0.38" />
+      
+      <path d="M -98,0 A 98,29.4 0 0,0 98,0" fill="none" stroke="url(#saturn-ring-b-grad)" stroke-width="12" stroke-opacity="0.90" />
+      <path d="M -110.5,0 A 110.5,33.15 0 0,0 110.5,0" fill="none" stroke="url(#saturn-ring-b-grad)" stroke-width="13.5" stroke-opacity="0.96" />
+      <path d="M -103.5,0 A 103.5,31.05 0 0,0 103.5,0" fill="none" stroke="#fff8e0" stroke-width="1.4" stroke-opacity="0.68" />
+      <path d="M -115.2,0 A 115.2,34.56 0 0,0 115.2,0" fill="none" stroke="#9e8a66" stroke-width="1.2" stroke-opacity="0.48" />
+      
+      
+      <path d="M -135,0 A 135,40.5 0 0,0 135,0" fill="none" stroke="url(#saturn-ring-a-grad)" stroke-width="19" stroke-opacity="0.82" />
+      <path d="M -141.5,0 A 141.5,42.45 0 0,0 141.5,0" fill="none" stroke="#080c18" stroke-width="1.4" stroke-opacity="0.70" />
+      
+      <path d="M -149.2,0 A 149.2,44.76 0 0,0 149.2,0" fill="none" stroke="#e0d3b6" stroke-width="1.5" stroke-opacity="0.62" />
+    </g>
+  </g>
+
+  
+  <g id="uranus" transform="translate(1397.0, 393.9)">
+    
+    <g id="uranus-rings-back" transform="rotate(-8)">
+      <path d="M 0,-60 A 15,60 0 0,1 0,60" fill="none" stroke="#a6dce3" stroke-width="2.2" stroke-opacity="0.46" />
+      <path d="M 0,-54 A 13.5,54 0 0,1 0,54" fill="none" stroke="#8ec8d1" stroke-width="1.0" stroke-opacity="0.30" />
+      <path d="M 0,-49 A 12,49 0 0,1 0,49" fill="none" stroke="#7cb6bf" stroke-width="0.9" stroke-opacity="0.22" />
+    </g>
+
+    
+    <circle cx="0" cy="0" r="40" fill="url(#uranus-atmo)" filter="url(#blur-glow-sm)" />
+
+    
+    <g clip-path="url(#clip-uranus)">
+      <circle cx="0" cy="0" r="36" fill="url(#uranus-base)" />
+      
+      <g transform="rotate(-8)">
+        <ellipse cx="-14" cy="0" rx="22" ry="38" fill="#c7f6fa" opacity="0.20" />
+        <ellipse cx="4" cy="0" rx="14" ry="38" fill="#5bb8c7" opacity="0.16" />
+      </g>
+      <rect x="-38" y="-38" width="76" height="76" filter="url(#tex-ice-giant)" opacity="0.18" />
+      
+      <g transform="rotate(-5.5)">
+        <circle cx="0" cy="0" r="36" fill="url(#shade-sphere)" />
+        <circle cx="0" cy="0" r="36" fill="url(#shade-terminator)" />
+        <circle cx="0" cy="0" r="36" fill="url(#sunward-rim)" />
+      </g>
+    </g>
+
+    
+    <g id="uranus-rings-front" transform="rotate(-8)">
+      <path d="M 0,-60 A 15,60 0 0,0 0,60" fill="none" stroke="#bcebf0" stroke-width="2.3" stroke-opacity="0.62" />
+      <path d="M 0,-54 A 13.5,54 0 0,0 0,54" fill="none" stroke="#9fd7e0" stroke-width="1.1" stroke-opacity="0.38" />
+      <path d="M 0,-49 A 12,49 0 0,0 0,49" fill="none" stroke="#8bc4cf" stroke-width="0.9" stroke-opacity="0.28" />
+    </g>
+  </g>
+
+  
+  <g id="neptune" transform="translate(1579.7, 673.8)">
+    
+    <circle cx="0" cy="0" r="38" fill="url(#neptune-atmo)" filter="url(#blur-glow-sm)" />
+    <g clip-path="url(#clip-neptune)">
+      <circle cx="0" cy="0" r="34" fill="url(#neptune-base)" />
+      
+      <g transform="rotate(-12)">
+        <rect x="-38" y="-22" width="76" height="9" fill="#1e44a8" opacity="0.52" />
+        <rect x="-38" y="-4" width="76" height="8" fill="#4680eb" opacity="0.38" />
+        <rect x="-38" y="10" width="76" height="10" fill="#163285" opacity="0.54" />
+
+        
+        <ellipse cx="-5" cy="7" rx="8.5" ry="5.0" fill="#0d1e5e" opacity="0.82" />
+        <ellipse cx="-5" cy="7" rx="6.0" ry="3.2" fill="#091547" opacity="0.75" />
+
+        
+        <path d="M -14,12 C -8,14 -1,13 5,11" fill="none" stroke="#eaf4ff" stroke-width="1.8" stroke-linecap="round" opacity="0.88" />
+        <path d="M -22,-9 C -13,-11 -5,-9 2,-10" fill="none" stroke="#d8ebff" stroke-width="1.4" stroke-linecap="round" opacity="0.72" />
+        <path d="M -12,-17 C -4,-19 5,-17 11,-18" fill="none" stroke="#cce4ff" stroke-width="1.2" stroke-linecap="round" opacity="0.60" />
+        <path d="M -18,19 C -10,20 -2,19 4,18" fill="none" stroke="#d8ebff" stroke-width="1.3" stroke-linecap="round" opacity="0.65" />
+      </g>
+
+      <rect x="-36" y="-36" width="72" height="72" filter="url(#tex-ice-giant)" opacity="0.30" />
+
+      
+      <g transform="rotate(4.5)">
+        <circle cx="0" cy="0" r="34" fill="url(#shade-sphere)" />
+        <circle cx="0" cy="0" r="34" fill="url(#shade-terminator)" />
+        <circle cx="0" cy="0" r="34" fill="url(#sunward-rim)" />
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="pluto" transform="translate(1760.4, 408.5)">
+    <g clip-path="url(#clip-pluto)">
+      <circle cx="0" cy="0" r="6" fill="url(#pluto-base)" />
+      
+      <path d="M -6,1.2 C -3,0.4 -0.5,1.4 1.2,3.4 C -1,5 -4.5,4.8 -6,3.5 Z" fill="#6b4b38" opacity="0.78" />
+      
+      <path d="M 0.3,2.2 C -1.4,0.8 -2.3,-0.4 -2.1,-1.5 C -1.9,-2.5 -0.8,-2.7 0.2,-1.7 C 1.1,-2.7 2.3,-2.4 2.5,-1.3 C 2.7,-0.2 1.6,0.9 0.3,2.2 Z" fill="#f7efe2" opacity="0.94" />
+      
+      <g transform="rotate(-4)">
+        <circle cx="0" cy="0" r="6" fill="url(#shade-sphere)" />
+        <circle cx="0" cy="0" r="6" fill="url(#shade-terminator)" />
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="comet" transform="translate(1140, 215) rotate(-14.5)">
+    
+    <path d="M 0,-3 C 75,-12 165,-16 258,-24 L 252,18 C 160,12 72,10 0,4 Z" fill="url(#comet-dust-grad)" filter="url(#blur-glow-md)" />
+    
+    <path d="M 0,-2.5 L 282,-13 L 282,11 L 0,2.5 Z" fill="url(#comet-ion-grad)" filter="url(#blur-glow-sm)" />
+    <path d="M 0,-0.8 L 245,-3.2 L 245,2.4 L 0,0.8 Z" fill="#c7f4ff" opacity="0.55" filter="url(#blur-glow-sm)" />
+    
+    <circle cx="0" cy="0" r="18" fill="url(#comet-coma)" />
+    <circle cx="0" cy="0" r="3.4" fill="#ffffff" />
+  </g>
+
+  
+  <g id="labels" font-family="&#39;Segoe UI&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif">
+    
+    <text x="960" y="74" text-anchor="middle" fill="#f4f7ff" font-size="40" font-weight="700" letter-spacing="12">GÜNEŞ SİSTEMİ</text>
+    <line x1="650" y1="92" x2="1270" y2="92" stroke="url(#title-rule)" stroke-width="1.5" />
+
+    
+    <text x="58" y="886" text-anchor="middle" fill="#ffd996" font-size="18" font-weight="600" letter-spacing="1">Güneş</text>
+
+    
+    <g id="label-mercury">
+      <line x1="249.2" y1="511" x2="249.2" y2="531" stroke="#8fb3de" stroke-width="1" stroke-opacity="0.6" />
+      <text x="249.2" y="551" text-anchor="middle" fill="#f2f6ff" font-size="17" font-weight="600">Merkür</text>
+      <text x="249.2" y="571" text-anchor="middle" fill="#9db6d8" font-size="14">0,39 AB</text>
+    </g>
+
+    
+    <g id="label-venus">
+      <line x1="325.6" y1="627" x2="325.6" y2="646" stroke="#8fb3de" stroke-width="1" stroke-opacity="0.6" />
+      <text x="325.6" y="666" text-anchor="middle" fill="#f2f6ff" font-size="17" font-weight="600">Venüs</text>
+      <text x="325.6" y="686" text-anchor="middle" fill="#9db6d8" font-size="14">0,72 AB</text>
+    </g>
+
+    
+    <g id="label-earth">
+      <line x1="413.4" y1="483" x2="413.4" y2="503" stroke="#8fb3de" stroke-width="1" stroke-opacity="0.6" />
+      <text x="413.4" y="523" text-anchor="middle" fill="#f2f6ff" font-size="17" font-weight="600">Dünya</text>
+      <text x="413.4" y="543" text-anchor="middle" fill="#9db6d8" font-size="14">1 AB</text>
+      
+      <line x1="448" y1="425" x2="454" y2="414" stroke="#8fb3de" stroke-width="1" stroke-opacity="0.55" />
+      <text x="457" y="408" text-anchor="start" fill="#c7d8f0" font-size="14">Ay</text>
+    </g>
+
+    
+    <g id="label-mars">
+      <line x1="502.6" y1="625" x2="502.6" y2="646" stroke="#8fb3de" stroke-width="1" stroke-opacity="0.6" />
+      <text x="502.6" y="666" text-anchor="middle" fill="#f2f6ff" font-size="17" font-weight="600">Mars</text>
+      <text x="502.6" y="686" text-anchor="middle" fill="#9db6d8" font-size="14">1,52 AB</text>
+    </g>
+
+    
+    <g id="label-asteroid-belt">
+      <line x1="472" y1="172" x2="508" y2="172" stroke="#9bb2cf" stroke-width="1" stroke-opacity="0.65" />
+      <circle cx="508" cy="172" r="2.2" fill="#9bb2cf" opacity="0.8" />
+      <text x="462" y="177" text-anchor="end" fill="#c3d4eb" font-size="15" font-weight="500" letter-spacing="0.6">Asteroit Kuşağı</text>
+    </g>
+
+    
+    <g id="label-jupiter">
+      <text x="771.6" y="576" text-anchor="middle" fill="#f2f6ff" font-size="19" font-weight="600">Jüpiter</text>
+      <text x="771.6" y="598" text-anchor="middle" fill="#9db6d8" font-size="14">5,2 AB</text>
+      
+      <line x1="890" y1="425" x2="890" y2="408" stroke="#8fb3de" stroke-width="1" stroke-opacity="0.55" />
+      <text x="890" y="400" text-anchor="middle" fill="#c7d8f0" font-size="14">Galilei uyduları</text>
+    </g>
+
+    
+    <g id="label-saturn">
+      <text x="1092.4" y="760" text-anchor="middle" fill="#f2f6ff" font-size="19" font-weight="600">Satürn</text>
+      <text x="1092.4" y="782" text-anchor="middle" fill="#9db6d8" font-size="14">9,5 AB</text>
+    </g>
+
+    
+    <g id="label-uranus">
+      <text x="1397.0" y="486" text-anchor="middle" fill="#f2f6ff" font-size="18" font-weight="600">Uranüs</text>
+      <text x="1397.0" y="508" text-anchor="middle" fill="#9db6d8" font-size="14">19,2 AB</text>
+    </g>
+
+    
+    <g id="label-neptune">
+      <text x="1579.7" y="742" text-anchor="middle" fill="#f2f6ff" font-size="18" font-weight="600">Neptün</text>
+      <text x="1579.7" y="764" text-anchor="middle" fill="#9db6d8" font-size="14">30,1 AB</text>
+    </g>
+
+    
+    <g id="label-pluto">
+      <line x1="1760.4" y1="420" x2="1760.4" y2="439" stroke="#8fb3de" stroke-width="1" stroke-opacity="0.6" />
+      <text x="1760.4" y="459" text-anchor="middle" fill="#f2f6ff" font-size="17" font-weight="600">Plüton</text>
+      <text x="1760.4" y="479" text-anchor="middle" fill="#bdd0ea" font-size="14" font-style="italic">cüce gezegen</text>
+      <text x="1760.4" y="499" text-anchor="middle" fill="#9db6d8" font-size="14">39,5 AB</text>
+    </g>
+
+    
+    <g id="label-kuiper-belt">
+      <line x1="1648" y1="172" x2="1706" y2="172" stroke="#9bb2cf" stroke-width="1" stroke-opacity="0.65" />
+      <circle cx="1706" cy="172" r="2.2" fill="#9bb2cf" opacity="0.8" />
+      <text x="1638" y="177" text-anchor="end" fill="#c3d4eb" font-size="15" font-weight="500" letter-spacing="0.6">Kuiper Kuşağı</text>
+    </g>
+
+    
+    <g id="label-comet">
+      <line x1="1140" y1="236" x2="1140" y2="250" stroke="#8ec8e8" stroke-width="1" stroke-opacity="0.55" />
+      <text x="1140" y="268" text-anchor="middle" fill="#c2e4f7" font-size="14">Kuyruklu yıldız</text>
+    </g>
+
+    
+    <text x="1880" y="1048" text-anchor="end" fill="#8ea4c4" font-size="14">Boyutlar ve uzaklıklar ölçekli değildir.</text>
+  </g>
+</svg>

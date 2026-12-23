@@ -1,0 +1,332 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="60%" stop-color="#020617" />
+      <stop offset="100%" stop-color="#000000" />
+    </radialGradient>
+
+    <!-- Sun Gradient and Glow -->
+    <radialGradient id="sunGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="30%" stop-color="#FFF59D" />
+      <stop offset="70%" stop-color="#FFB300" />
+      <stop offset="100%" stop-color="#E65100" />
+    </radialGradient>
+    <filter id="sunGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Universal Shadow for 3D Effect -->
+    <radialGradient id="shadow" cx="70%" cy="70%" r="50%">
+      <stop offset="0%" stop-color="rgba(0,0,0,0)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0.85)" />
+    </radialGradient>
+
+    <!-- Planet Gradients -->
+    <radialGradient id="mercuryGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D3D3D3" />
+      <stop offset="100%" stop-color="#696969" />
+    </radialGradient>
+    <radialGradient id="venusGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF8DC" />
+      <stop offset="100%" stop-color="#DAA520" />
+    </radialGradient>
+    <radialGradient id="earthGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#00BFFF" />
+      <stop offset="100%" stop-color="#00008B" />
+    </radialGradient>
+    <radialGradient id="marsGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF6347" />
+      <stop offset="100%" stop-color="#8B0000" />
+    </radialGradient>
+    <radialGradient id="jupiterGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F5DEB3" />
+      <stop offset="100%" stop-color="#8B4513" />
+    </radialGradient>
+    <radialGradient id="saturnGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF5E1" />
+      <stop offset="100%" stop-color="#A0522D" />
+    </radialGradient>
+    <radialGradient id="uranusGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E0FFFF" />
+      <stop offset="100%" stop-color="#008B8B" />
+    </radialGradient>
+    <radialGradient id="neptuneGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#87CEFA" />
+      <stop offset="100%" stop-color="#000080" />
+    </radialGradient>
+
+    <!-- Great Red Spot Gradient -->
+    <radialGradient id="grsGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FF4500" />
+      <stop offset="70%" stop-color="#B22222" />
+      <stop offset="100%" stop-color="#800000" />
+    </radialGradient>
+
+    <!-- Clip Paths -->
+    <clipPath id="earthClip">
+      <circle cx="444" cy="345" r="13" />
+    </clipPath>
+    <clipPath id="jupiterClip">
+      <circle cx="590" cy="260" r="35" />
+    </clipPath>
+    
+    <!-- Label Style -->
+    <style>
+      .label-bg { fill: rgba(2, 6, 23, 0.85); rx: 4px; }
+      .label-text { fill: #FFFFFF; font-family: 'Segoe UI', Arial, sans-serif; font-weight: bold; font-size: 14px; }
+      .label-small { fill: #E2E8F0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; }
+      .orbit { fill: none; stroke: rgba(255, 255, 255, 0.15); stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" fill="url(#bgGrad)" />
+
+  <!-- Starfield (Manually Generated for Performance and Reliability) -->
+  <g id="stars" fill="#FFFFFF">
+    <circle cx="50" cy="80" r="1.5" opacity="0.8" />
+    <circle cx="150" cy="50" r="1" opacity="0.5" />
+    <circle cx="280" cy="120" r="2" opacity="0.9" />
+    <circle cx="400" cy="60" r="1" opacity="0.4" />
+    <circle cx="550" cy="90" r="1.5" opacity="0.7" />
+    <circle cx="700" cy="40" r="1" opacity="0.6" />
+    <circle cx="850" cy="110" r="2" opacity="0.8" />
+    <circle cx="1050" cy="70" r="1.5" opacity="0.5" />
+    <circle cx="1150" cy="180" r="1" opacity="0.9" />
+    <circle cx="80" cy="250" r="1" opacity="0.4" />
+    <circle cx="190" cy="180" r="1.5" opacity="0.8" />
+    <circle cx="320" cy="300" r="1" opacity="0.6" />
+    <circle cx="480" cy="220" r="2" opacity="0.9" />
+    <circle cx="620" cy="150" r="1" opacity="0.5" />
+    <circle cx="780" cy="280" r="1.5" opacity="0.7" />
+    <circle cx="920" cy="190" r="1" opacity="0.8" />
+    <circle cx="1080" cy="320" r="2" opacity="0.6" />
+    <circle cx="1180" cy="400" r="1" opacity="0.4" />
+    <circle cx="40" cy="450" r="1.5" opacity="0.9" />
+    <circle cx="120" cy="580" r="1" opacity="0.5" />
+    <circle cx="250" cy="650" r="2" opacity="0.8" />
+    <circle cx="380" cy="720" r="1" opacity="0.6" />
+    <circle cx="520" cy="600" r="1.5" opacity="0.7" />
+    <circle cx="670" cy="750" r="1" opacity="0.4" />
+    <circle cx="810" cy="680" r="2" opacity="0.9" />
+    <circle cx="950" cy="760" r="1" opacity="0.5" />
+    <circle cx="1100" cy="620" r="1.5" opacity="0.8" />
+    <circle cx="1020" cy="550" r="1" opacity="0.6" />
+    <circle cx="70" cy="720" r="2" opacity="0.7" />
+    <circle cx="600" cy="450" r="1" opacity="0.5" />
+    <circle cx="850" cy="500" r="1.5" opacity="0.8" />
+    
+    <!-- Bright Stars with Cross Flares -->
+    <path d="M 180 100 L 180 110 M 175 105 L 185 105" stroke="#FFF" stroke-width="1.5" opacity="0.9" />
+    <path d="M 650 200 L 650 210 M 645 205 L 655 205" stroke="#FFF" stroke-width="1.5" opacity="0.9" />
+    <path d="M 1000 300 L 1000 310 M 995 305 L 1005 305" stroke="#FFF" stroke-width="1.5" opacity="0.9" />
+    <path d="M 400 680 L 400 690 M 395 685 L 405 685" stroke="#FFF" stroke-width="1.5" opacity="0.9" />
+  </g>
+
+  <!-- Orbital Paths -->
+  <g id="orbits">
+    <!-- Mercury -->
+    <ellipse cx="200" cy="400" rx="140" ry="80" class="orbit" />
+    <!-- Venus -->
+    <ellipse cx="200" cy="400" rx="200" ry="120" class="orbit" />
+    <!-- Earth -->
+    <ellipse cx="200" cy="400" rx="260" ry="160" class="orbit" />
+    <!-- Mars -->
+    <ellipse cx="200" cy="400" rx="320" ry="200" class="orbit" />
+    <!-- Jupiter -->
+    <ellipse cx="200" cy="400" rx="450" ry="280" class="orbit" />
+    <!-- Saturn -->
+    <ellipse cx="200" cy="400" rx="550" ry="340" class="orbit" />
+    <!-- Uranus -->
+    <ellipse cx="200" cy="400" rx="650" ry="400" class="orbit" />
+    <!-- Neptune -->
+    <ellipse cx="200" cy="400" rx="750" ry="460" class="orbit" />
+  </g>
+
+  <!-- Sun -->
+  <g id="sun">
+    <!-- Sun Rays -->
+    <g stroke="rgba(255, 200, 0, 0.3)" stroke-width="3" stroke-linecap="round">
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(0, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(30, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(60, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(90, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(120, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(150, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(180, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(210, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(240, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(270, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(300, 200, 400)" />
+      <line x1="200" y1="300" x2="200" y2="270" transform="rotate(330, 200, 400)" />
+    </g>
+    <!-- Sun Body -->
+    <circle cx="200" cy="400" r="80" fill="url(#sunGrad)" filter="url(#sunGlow)" />
+    <circle cx="200" cy="400" r="80" fill="url(#shadow)" opacity="0.3" />
+  </g>
+
+  <!-- Asteroid Belt -->
+  <g id="asteroid-belt">
+    <!-- Overlapping dashed ellipses to simulate a dense belt -->
+    <ellipse cx="200" cy="400" rx="370" ry="230" fill="none" stroke="#A9A9A9" stroke-width="6" stroke-dasharray="1 15" stroke-linecap="round" opacity="0.7" />
+    <ellipse cx="200" cy="400" rx="375" ry="233" fill="none" stroke="#808080" stroke-width="4" stroke-dasharray="2 20" stroke-linecap="round" opacity="0.5" />
+    <ellipse cx="200" cy="400" rx="365" ry="227" fill="none" stroke="#D3D3D3" stroke-width="3" stroke-dasharray="1 12" stroke-linecap="round" opacity="0.6" />
+    <ellipse cx="200" cy="400" rx="380" ry="236" fill="none" stroke="#696969" stroke-width="2" stroke-dasharray="3 25" stroke-linecap="round" opacity="0.4" />
+  </g>
+
+  <!-- Planets -->
+  <g id="planets">
+    
+    <!-- Mercury (Merkür) -->
+    <g id="mercury">
+      <circle cx="340" cy="400" r="8" fill="url(#mercuryGrad)" />
+      <circle cx="340" cy="400" r="8" fill="url(#shadow)" />
+    </g>
+
+    <!-- Venus (Venüs) -->
+    <g id="venus">
+      <circle cx="388" cy="441" r="12" fill="url(#venusGrad)" />
+      <!-- Cloud swirls -->
+      <path d="M 380 438 Q 385 435 390 440 Q 395 445 388 445" fill="none" stroke="rgba(255, 255, 240, 0.4)" stroke-width="2" />
+      <path d="M 385 446 Q 390 448 395 443" fill="none" stroke="rgba(255, 255, 240, 0.3)" stroke-width="1.5" />
+      <circle cx="388" cy="441" r="12" fill="url(#shadow)" />
+    </g>
+
+    <!-- Earth (Dünya) and Moon (Ay) -->
+    <g id="earth-group">
+      <!-- Moon Orbit -->
+      <circle cx="444" cy="345" r="22" fill="none" stroke="rgba(255, 255, 255, 0.3)" stroke-width="1" stroke-dasharray="2 3" />
+      <!-- Moon -->
+      <circle cx="460" cy="332" r="3.5" fill="#D3D3D3" />
+      <circle cx="460" cy="332" r="3.5" fill="url(#shadow)" opacity="0.7" />
+      <!-- Earth -->
+      <circle cx="444" cy="345" r="13" fill="url(#earthGrad)" />
+      <!-- Continents -->
+      <g clip-path="url(#earthClip)">
+        <path d="M 432 340 Q 438 345 435 352 Q 442 355 448 350 Q 452 345 445 340 Z" fill="#32CD32" />
+        <path d="M 450 348 Q 455 342 458 346 Q 455 354 450 350 Z" fill="#32CD32" />
+        <path d="M 436 355 Q 440 358 445 356 Z" fill="#32CD32" />
+      </g>
+      <circle cx="444" cy="345" r="13" fill="url(#shadow)" />
+    </g>
+
+    <!-- Mars -->
+    <g id="mars">
+      <circle cx="477" cy="500" r="10" fill="url(#marsGrad)" />
+      <!-- Polar Ice Cap -->
+      <ellipse cx="477" cy="492" rx="4" ry="2" fill="#FFFFFF" opacity="0.9" />
+      <circle cx="477" cy="500" r="10" fill="url(#shadow)" />
+    </g>
+
+    <!-- Jupiter (Jüpiter) -->
+    <g id="jupiter">
+      <circle cx="590" cy="260" r="35" fill="url(#jupiterGrad)" />
+      <!-- Bands and Great Red Spot -->
+      <g clip-path="url(#jupiterClip)">
+        <ellipse cx="590" cy="242" rx="40" ry="5" fill="rgba(139, 69, 19, 0.6)" />
+        <ellipse cx="590" cy="252" rx="40" ry="4" fill="rgba(160, 82, 45, 0.5)" />
+        <ellipse cx="590" cy="265" rx="40" ry="6" fill="rgba(139, 69, 19, 0.7)" />
+        <ellipse cx="590" cy="278" rx="40" ry="4" fill="rgba(160, 82, 45, 0.5)" />
+        <ellipse cx="590" cy="288" rx="40" ry="5" fill="rgba(139, 69, 19, 0.6)" />
+        <!-- Great Red Spot -->
+        <ellipse cx="600" cy="268" rx="10" ry="6" fill="url(#grsGrad)" />
+      </g>
+      <circle cx="590" cy="260" r="35" fill="url(#shadow)" />
+    </g>
+
+    <!-- Saturn (Satürn) -->
+    <g id="saturn">
+      <!-- Rings Back -->
+      <g transform="translate(698, 544) rotate(-20)">
+        <path d="M -55 0 A 55 15 0 0 1 55 0" fill="none" stroke="rgba(210, 180, 140, 0.9)" stroke-width="6" />
+        <path d="M -45 0 A 45 12 0 0 1 45 0" fill="none" stroke="rgba(180, 150, 100, 0.7)" stroke-width="4" />
+        <path d="M -65 0 A 65 18 0 0 1 65 0" fill="none" stroke="rgba(160, 130, 80, 0.5)" stroke-width="2" />
+      </g>
+      <!-- Planet -->
+      <circle cx="698" cy="544" r="28" fill="url(#saturnGrad)" />
+      <circle cx="698" cy="544" r="28" fill="url(#shadow)" />
+      <!-- Rings Front -->
+      <g transform="translate(698, 544) rotate(-20)">
+        <path d="M -55 0 A 55 15 0 0 0 55 0" fill="none" stroke="rgba(210, 180, 140, 0.9)" stroke-width="6" />
+        <path d="M -45 0 A 45 12 0 0 0 45 0" fill="none" stroke="rgba(180, 150, 100, 0.7)" stroke-width="4" />
+        <path d="M -65 0 A 65 18 0 0 0 65 0" fill="none" stroke="rgba(160, 130, 80, 0.5)" stroke-width="2" />
+      </g>
+    </g>
+
+    <!-- Uranus (Uranüs) -->
+    <g id="uranus">
+      <!-- Faint Rings -->
+      <g transform="translate(828, 296) rotate(80)">
+        <ellipse cx="0" cy="0" rx="28" ry="5" fill="none" stroke="rgba(175, 238, 238, 0.6)" stroke-width="2" />
+        <ellipse cx="0" cy="0" rx="35" ry="7" fill="none" stroke="rgba(175, 238, 238, 0.4)" stroke-width="1.5" />
+      </g>
+      <circle cx="828" cy="296" r="20" fill="url(#uranusGrad)" />
+      <circle cx="828" cy="296" r="20" fill="url(#shadow)" />
+    </g>
+
+    <!-- Neptune (Neptün) -->
+    <g id="neptune">
+      <circle cx="939" cy="480" r="19" fill="url(#neptuneGrad)" />
+      <!-- Faint storm -->
+      <ellipse cx="945" cy="485" rx="6" ry="3" fill="rgba(0, 0, 139, 0.6)" />
+      <circle cx="939" cy="480" r="19" fill="url(#shadow)" />
+    </g>
+
+  </g>
+
+  <!-- Labels (Background Rectangles to prevent overlap) -->
+  <g id="labels">
+    
+    <!-- Sun -->
+    <rect x="175" y="285" width="50" height="20" class="label-bg" />
+    <text x="180" y="300" class="label-text">Güneş</text>
+
+    <!-- Mercury -->
+    <rect x="345" y="380" width="55" height="20" class="label-bg" />
+    <text x="350" y="395" class="label-text">Merkür</text>
+
+    <!-- Venus -->
+    <rect x="405" y="435" width="50" height="20" class="label-bg" />
+    <text x="410" y="450" class="label-text">Venüs</text>
+
+    <!-- Earth -->
+    <rect x="450" y="320" width="50" height="20" class="label-bg" />
+    <text x="455" y="335" class="label-text">Dünya</text>
+
+    <!-- Moon -->
+    <rect x="475" y="315" width="25" height="15" class="label-bg" />
+    <text x="478" y="326" class="label-small">Ay</text>
+
+    <!-- Mars -->
+    <rect x="485" y="490" width="40" height="20" class="label-bg" />
+    <text x="490" y="505" class="label-text">Mars</text>
+
+    <!-- Asteroid Belt -->
+    <rect x="290" y="185" width="110" height="20" class="label-bg" />
+    <text x="295" y="200" class="label-text">Asteroit Kuşağı</text>
+
+    <!-- Jupiter -->
+    <rect x="565" y="195" width="60" height="20" class="label-bg" />
+    <text x="570" y="210" class="label-text">Jüpiter</text>
+
+    <!-- Saturn -->
+    <rect x="680" y="580" width="55" height="20" class="label-bg" />
+    <text x="685" y="595" class="label-text">Satürn</text>
+
+    <!-- Uranus -->
+    <rect x="840" y="245" width="55" height="20" class="label-bg" />
+    <text x="845" y="260" class="label-text">Uranüs</text>
+
+    <!-- Neptune -->
+    <rect x="950" y="480" width="55" height="20" class="label-bg" />
+    <text x="955" y="495" class="label-text">Neptün</text>
+
+  </g>
+</svg>
