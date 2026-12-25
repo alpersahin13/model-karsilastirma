@@ -64,4 +64,3 @@ Modellerin Güneş Sistemi çizimlerini yan yana görmek için: [gorseller.md](g
 - `maliyet.md`: Model sürümleri, fiyat, limit, süre
 - `benchmark.md`: Benchmark araştırması
 - `SONUC.md`: Sonuçları analiz ettikten sonraki yorumum
-- `ek-gorev-algoritma-secimi/`: Makine öğrenmesi ek görevi (karşılaştırmadan ayrı)
