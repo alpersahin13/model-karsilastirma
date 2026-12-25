@@ -20,20 +20,18 @@
 
 ## **Kendi sonucumla karşılaştırma**
 
-Kendi puanlarımda beş modelin de tamamladığı üç konuyu (Kod, Ürün, Proje) kullandım, 60 üzerinden.
+Kendi puanlarımda beş modelin de tamamladığı üç konuyu kullandım.
 
-| Model | Benim puanım (60) | Artificial Analysis zeka endeksi | Endekste baktığım sürüm |
+| Model | Benim puanım | Artificial Analysis zeka endeksi | Endekste baktığım sürüm |
 |---|---|---|---|
-| Claude | 56 | 65 | Claude Opus 5.6 Max |
-| Gemini | 54 | 59 | Gemini 4 Neon Xhigh |
+| Claude | 56 | 65 | Claude Opus 5.6 Nedium-High |
+| Gemini | 54 | 59 | Gemini 4 Neon |
 | ChatGPT | 51 | 24 | GPT-6 Luna Max |
-| DeepSeek | 41 | 40 | DeepSeek V4.1 Flash Max |
-| Grok | 38 | 34 | Grok 4.7 Xhigh |
+| DeepSeek | 41 | 40 | DeepSeek V4.1 |
+| Grok | 38 | 34 | Grok 4.7 hızlı |
 
-- **Uyuşan yer:** İlk iki sıra aynı, Claude birinci, Gemini ikinci. DeepSeek ile Grok'un kendi aralarındaki sırası da aynı.
-- **Ayrılan yer:** ChatGPT benim puanlarımda üçüncü, endekste ise bu beş model arasında sonuncu.
-- **Neden olabilir:** Endeks zor testlerle ölçüyor, benim konularım ise daha basit ve günlük işler. Basit işlerde küçük bir model de iyi sonuç verebiliyor.
-- **IFBench ile fark:** IFBench'te gördüğüm en yüksek puan Grok'undu (Grok 4.3, 83,3). Benim konularımda ise Grok, Ürün P1 ve P2 ile Proje P1 ve P2'nin dördünde de istenen kelime sınırının altında kaldı. Yani kurala uyma konusunda IFBench benim sonucumla uyuşmadı.
-- **Dikkat edilmesi gereken:** Benchmarklar modelleri API ile ve belirli ayarlarla test ediyor. Ben sohbet ekranını kullandım, bu yüzden sürüm ve ayarlar birebir aynı değil. DeepSeek ve Grok'un sohbet ekranında tam sürümü göremediğim için endekste listelenen sürümlerine baktım. Ayrıca puanları tek kişi olarak ben verdim.
-
-Endeks puanlarına 25 Aralık 2026'da baktım.
+- **Uyuşan yer:** İlk iki sıra aynı. DeepSeek ile Grok'un kendi aralarındaki sırası da aynı.
+- **Ayrılan yer:** ChatGPT benim puanlarımda üçüncü, endekste bu beş model arasında sonuncu.
+- **Neden olabilir:** Endeks zor testlerle ölçüyor, benim konularım daha basit ve günlük işler. Basit işlerde küçük bir model de iyi sonuç verebiliyor.
+- **IFBench ile fark:** IFBench'te gördüğüm en yüksek puan Grok'undu. Benim konularımda ise Grok, Ürün P1 ve P2 ile Proje P1 ve P2'nin dördünde de istenen kelime sınırının altında kaldı. Kurala uyma konusunda IFBench benim sonucumla uyuşmadı.
+- **Dikkat edilmesi gereken:** Benchmarklar modelleri API ile ve belirli ayarlarla test ediyor. Ben sohbet ekranını kullandım. DeepSeek ve Grok'un sohbet ekranında tam sürümü göremediğim için endekste listelenen sürümlerine baktım.
