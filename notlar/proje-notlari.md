@@ -28,3 +28,12 @@ Prompt 900-1200 kelime, varsayımlar, takvim tablosu, net karar ölçütleri, 3-
 - **ChatGPT:** Yaklaşık 1.170 kelime. Tek kişilik ekibe uygun etiket kontrolü öneriyor. Riskleri tek paragrafa sıkıştırdı, Türkçe model adı vermedi, bazı ölçütler belirsiz.
 - **Gemini:** Yaklaşık 1.070 kelime. Küçük ve ücretsiz Colab'a uygun bir Türkçe model öneriyor, modelin var olduğu ve MIT lisanslı olduğu kontrol edildi. Paragraflar sıkışık ve İngilizce terimlerle dolu.
 - **DeepSeek:** Karar ölçütü net (en az 5 puan artış, kesinlikte en fazla 2 puan düşüş). Belirsiz yorumlar için üçüncü bir "belirsiz" etiketi öneriyor. Model adı vermiyor, bazı bölümler uzun tek paragraf.
+
+## P2
+
+Prompt 1000-1300 kelime, 48 saatlik takvim, veri kaynağı için izinli yollar, somut bir B planı ve uydurma ad vermeme şartı istiyordu. Dördü de kelime sınırına uydu. Önerilen B planı veri setlerinin sayfalarına bakıldı.
+
+- **Claude:** Yaklaşık 1.180 kelime. B planı veri seti gerçek, sorunlu yanını (kazınmış yorumlar) kendisi uyarıyor. Saat hesabı tutarlı. Özet projeyi tam tanıtmıyor, bir haftada yaklaşık 300 katılımcı bulmak zor.
+- **ChatGPT:** Yaklaşık 1.180 kelime. B planı veri seti (UCI, 37.056 yorum, CC BY 4.0) gerçek. İstenen "Kapsam dışı" başlığı yok, 1. haftanın geçiş ölçütü 100 yorum iken hedef 2.000.
+- **Gemini:** Yaklaşık 1.160 kelime. B planı veri seti (235.165 yorum) gerçek. Anketle bir haftada 2.000-6.000 yorum toplamak gerçekçi değil, paragraflar çok sıkışık.
+- **DeepSeek:** Yaklaşık 1.180 kelime. **B planı işe yaramıyor:** önerdiği veri seti sadece 50 satırlık bir demo, plan ise en az 1.500 yorum istiyor. Ürün kimliğini toplamayacağını söyleyip veriyi ürün kimliğine göre ayırıyor. Veriyi kazımaya izin veren bir siteden alacağını söylüyor ama site adı vermiyor.
