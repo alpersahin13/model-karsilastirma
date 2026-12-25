@@ -45,7 +45,7 @@ Notlar: [resim-notlari.md](notlar/resim-notlari.md)
 | Claude | 4 | 5 | 4 | 5 | **18** |
 | ChatGPT | 5 | 4 | 4 | 3 | **16** |
 | Gemini | 4 | 4 | 4 | 5 | **17** |
-| Grok | – | – | – | – | – |
+| Grok | 3 | 3 | 2 | 4 | **12** |
 | DeepSeek | 3 | 2 | 3 | 3 | **11** |
 
 Notlar: [urun-notlari.md](notlar/urun-notlari.md)
@@ -57,7 +57,7 @@ Notlar: [urun-notlari.md](notlar/urun-notlari.md)
 | Claude | 4 | 5 | 5 | 4 | **18** |
 | ChatGPT | 3 | 5 | 4 | 4 | **16** |
 | Gemini | 5 | 5 | 4 | 5 | **19** |
-| Grok | – | – | – | – | – |
+| Grok | 4 | 2 | 3 | 3 | **12** |
 | DeepSeek | 3 | 4 | 2 | 4 | **13** |
 
 Notlar: [proje-notlari.md](notlar/proje-notlari.md)
@@ -73,7 +73,15 @@ Dört konuyu da tamamlayan modeller, 80 üzerinden:
 | ChatGPT | 19 | 15 | 16 | 16 | **66** |
 | DeepSeek | 17 | 11 | 11 | 13 | **52** |
 
-Grok'un ücretsiz limiti dolduğu için Resim, Ürün ve Proje çıktıları alınamadı. Bu yüzden genel toplama girmedi.
+Grok'un Resim çizimlerini alamadığım için 80 üzerinden toplama girmedi. Resim hariç, beş model 60 üzerinden:
+
+| Model | Kod | Ürün | Proje | Toplam (60) |
+|---|---|---|---|---|
+| Claude | 20 | 18 | 18 | **56** |
+| Gemini | 18 | 17 | 19 | **54** |
+| ChatGPT | 19 | 16 | 16 | **51** |
+| DeepSeek | 17 | 11 | 13 | **41** |
+| Grok | 14 | 12 | 12 | **38** |
 
 ## Hangi prompt daha iyi sonuç verdi?
 
