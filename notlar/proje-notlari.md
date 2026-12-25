@@ -10,3 +10,12 @@ Kopyalarken kaybolan başlık, liste ve tablo biçimleri geri kondu, cevapların
 - **ChatGPT:** Adımların sırası doğru ama yüzeysel. Hiçbir algoritma, araç ya da veri seti adı yok.
 - **Gemini:** En ayrıntılı plan. Gerçek veri seti ve model adları, klasör yapısı ve hata analizi veriyor. Yaklaşık 1.000 kelime ve yeni başlayan için ağır. Promptta olmadığı halde "RTX 5060 (8 GB VRAM)" ekran kartından bahsediyor. Bu kart gerçekten benim bilgisayarımda var, Gemini bunu muhtemelen önceki sohbetlerimden biliyor. Yani cevabı diğer modellerinkinden daha kişisel olabilir.
 - **DeepSeek:** Düzenli, her adımın çıktısını yazıyor, takvim veriyor. "Gereksiz kelimeleri temizle" derken "değil" gibi kelimeler için uyarmıyor. Veriyi özellik çıkardıktan sonra bölüyor, bu test sonucunu olduğundan iyi gösterebilir.
+
+## P3
+
+Prompt dört başlık, algoritma gerekçesi, temizleme ve tokenizasyon anlatımı ve en fazla 400 kelime istiyordu. Dördü de bu şartlara uydu, dördü de TF-IDF ve lojistik regresyon seçti ve "değil" kelimesini silmemeyi hatırlattı.
+
+- **Claude:** Yaklaşık 310 kelime. Üç gerekçe veriyor, Naive Bayes ve BERT'le karşılaştırıyor, Türkçe I/ı sorununu gösteriyor. İstenmediği halde kod ekledi, bazı terimleri açıklamadı.
+- **ChatGPT:** Yaklaşık 150 kelime. Sade ve P0 cevabından çok daha somut. Örnek vermiyor, kontrol notunu ("Dört başlık tamam") cevabın sonunda bıraktı.
+- **Gemini:** Yaklaşık 315 kelime. Terimleri açıklayarak anlatıyor, yeni başlayana en uygun anlatım. Türkçe I/ı sorunundan bahsetmiyor.
+- **DeepSeek:** Teknik olarak eksiksiz, bölme ve çapraz doğrulama doğru. "Stratified", "vectorizer", "fit" gibi terimleri açıklamıyor, tokenizasyona örnek vermiyor.
