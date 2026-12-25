@@ -25,5 +25,5 @@ Prompt 500-700 kelime, uydurma bilgi vermeme ve "prompt", "model", "token" gibi 
 
 - **Claude:** 583 kelime. Uydurma bilgi yok, eksikleri [EKLENECEK] diye bıraktı, yasak terimleri kullanmadı.
 - **ChatGPT:** 517 kelime. Zayıf ve güçlü isteği tabloda gösterdi. "Model eğitiminde" diyerek yasak terim kullandı, bir eksik alanı istenen kalıbın dışında yazdı.
-- **Gemini:** Eksik alan listesi hariç yaklaşık 700 kelime, listeyle birlikte sınırı geçiyor. Örnekleri gerçekçi. "[EKLENECEK] bilgisinden görebilirsin" gibi cümleler alan doldurulunca bozulur.
+- **Gemini:** 686 kelime, sınırın içinde. Örnekleri gerçekçi. "[EKLENECEK] bilgisinden görebilirsin" gibi cümleler alan doldurulunca bozulur.
 - **DeepSeek:** Yaklaşık 450 kelime, alt sınırın altında. Aynı kombi örneğini 3 kez kullandı, bilginin neden doğrulanması gerektiğini açıklamadı.
