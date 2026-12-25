@@ -1,7 +1,7 @@
 # Görseller
 
 Güneş Sistemi konusunda modellerin çizdiği görseller. Resme tıklayınca modelin verdiği SVG dosyası açılır.
-Grok'un çizimleri ücretsiz limit dolduğu için henüz eklenmedi.
+Grok'tan çizimleri alamadığım için bu sayfada Grok yok.
 
 ## P0
 

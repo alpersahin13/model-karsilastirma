@@ -10,7 +10,7 @@ SVG dosyalarını modellerden geldiği gibi bıraktım, bu yüzden model sürüm
 | ChatGPT | ChatGPT 6 Luna (Yüksek) |
 | Gemini | Gemini Neon |
 | DeepSeek | DeepSeek (Akıllı Arama ve Derin Düşünme) |
-| Grok | Ücretsiz limit dolduğu için çizimleri henüz eklenmedi |
+| Grok | Çizimleri alınamadı |
 
 Eklenen 16 çizimin hepsi geçerli SVG ve hepsinde Güneş ile 8 gezegen doğru sırada.
 

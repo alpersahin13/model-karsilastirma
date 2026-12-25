@@ -14,7 +14,7 @@ Aynı işleri farklı promptlarla 5 yapay zeka modeline yaptırıp kalite ve mal
 ## **Konuları Seçme Nedenlerim**
 
 Birbirinden farklı dört türde iş seçtim. Amacım modellerin hangi türde iyi, hangi türde zayıf olduğunu gösterebilmek.
-İşleri olabildiğince basit tuttum çünkü toplamda 80 çıktıyı okuyup puanlayacağım.
+İşleri olabildiğince basit tuttum çünkü çıktıların hepsini tek tek puanlamam gerekiyordu.
 Kelime sayma fonksiyonunu, sonucunu kısa bir metinle elle sayarak kolayca doğrulayabileceğim için seçtim.
 Güneş Sistemi çizimini, modellerin hem doğru bilgiyi hem de görsel kaliteyi ne kadar iyi verdiğini test etmek için seçtim.
 Kullanım rehberini modellerin hedef kitleye uygun, kısa ve anlaşılır yazıp yazamadığını görmek için seçtim.
@@ -39,6 +39,8 @@ Her biri farklı bir şirketin modeli. Hangi sürümü kullandığım `maliyet.m
 
 **4 konu × 4 prompt × 5 model = 80 çıktı**
 
+Bunların 76'sını topladım. Eksik olan 4 çıktı Grok'un Güneş Sistemi çizimleri: Grok'tan bu çizimleri alamadım.
+
 ## **Promptlar**
 
 | Konu | P0 | P1 | P2 | P3 |
@@ -55,9 +57,9 @@ Modellerin Güneş Sistemi çizimlerini yan yana görmek için: [gorseller.md](g
 ## Repo yapısı
 
 - `prompts/`: 16 prompt
-- `outputs/`: 80 çıktı
+- `outputs/`: 76 çıktı
 - `gorseller.md`: Resim konusunun çizimleri yan yana
-- `notlar/`: Puanlamada kullanacağım test notları
+- `notlar/`: Puanlarken kullandığım test ve inceleme notları
 - `puanlama.md`: Kriterler ve puan tabloları
 - `maliyet.md`: Model sürümleri, fiyat, limit, süre
 - `benchmark.md`: Benchmark araştırması
