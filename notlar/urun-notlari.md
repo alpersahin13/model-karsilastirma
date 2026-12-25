@@ -27,3 +27,19 @@ Prompt 500-700 kelime, uydurma bilgi vermeme ve "prompt", "model", "token" gibi 
 - **ChatGPT:** 517 kelime. Zayıf ve güçlü isteği tabloda gösterdi. "Model eğitiminde" diyerek yasak terim kullandı, bir eksik alanı istenen kalıbın dışında yazdı.
 - **Gemini:** 686 kelime, sınırın içinde. Örnekleri gerçekçi. "[EKLENECEK] bilgisinden görebilirsin" gibi cümleler alan doldurulunca bozulur.
 - **DeepSeek:** Yaklaşık 450 kelime, alt sınırın altında. Aynı kombi örneğini 3 kez kullandı, bilginin neden doğrulanması gerektiğini açıklamadı.
+
+## P3
+
+Prompt tam 3 adım, adım başına en fazla 15 kelime ve sade dil istiyordu. Dördü de sınırlara uydu.
+
+| Model | Adımların kelime sayısı |
+|---|---|
+| Claude | 8, 11, 11 |
+| ChatGPT | 8, 9, 8 |
+| Gemini | 12, 13, 12 |
+| DeepSeek | 5, 6, 7 |
+
+- **Claude:** Kayıttan başlıyor, örnek soru veriyor, bilgiyi ders kaynaklarından doğrulamayı söylüyor.
+- **ChatGPT:** Kelime sayılarını rehberin içinde bıraktı ve son adımı 9 kelime diye yanlış saydı (8 kelime).
+- **Gemini:** Ders ve ödev üzerinden anlattığı için öğrenciye en uygun olanı. Kayıt adımı yok.
+- **DeepSeek:** Doğru ama çok genel. Örnek, uyarı ya da öğrenciye özel bir şey yok.
