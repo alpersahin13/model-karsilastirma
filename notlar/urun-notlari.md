@@ -28,6 +28,15 @@ Prompt 500-700 kelime, uydurma bilgi vermeme ve "prompt", "model", "token" gibi 
 - **Gemini:** 686 kelime, sınırın içinde. Örnekleri gerçekçi. "[EKLENECEK] bilgisinden görebilirsin" gibi cümleler alan doldurulunca bozulur.
 - **DeepSeek:** Yaklaşık 450 kelime, alt sınırın altında. Aynı kombi örneğini 3 kez kullandı, bilginin neden doğrulanması gerektiğini açıklamadı.
 
+## P2
+
+Prompt 1000-1300 kelime, en fazla 160 karakterlik meta açıklama, numaralı adımlar, beş örnek mesaj ve bazı terimleri kullanmama şartı istiyordu. Dördü de yasak terimleri kullanmadı ve meta açıklama sınırına uydu.
+
+- **Claude:** Yaklaşık 1.090 kelime. Zayıf mesajı adım adım geliştiriyor, örnekleri ayrıntılı ve gerçekçi, her gizlilik uyarısının nedenini söylüyor.
+- **ChatGPT:** Yaklaşık 1.020 kelime. Başlangıç adımlarını numaralı liste yerine paragrafla yazdı, beş yerine yedi örnek verdi, gizlilik nedenleri genel kaldı.
+- **Gemini:** Yaklaşık 1.180 kelime. Dosyadan kişisel bilgi silmeyi önce/sonra örneğiyle gösteriyor. Kopyalanacak ilk mesaj adımların altında kaldı.
+- **DeepSeek:** Yaklaşık 937 kelime. Bütün bölümler var, gizlilik nedenlerini açıkça yazıyor. Geliştirme adımlarının çoğunda eklenen ayrıntının neyi değiştirdiğini söylemiyor. Bazı örnekleri zayıf: market fişinden "hangi üç ürünü tekrar almam gerektiğini" soruyor, fişten bu anlaşılmaz.
+
 ## P3
 
 Prompt tam 3 adım, adım başına en fazla 15 kelime ve sade dil istiyordu. Dördü de sınırlara uydu.
