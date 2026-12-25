@@ -35,7 +35,7 @@ Prompt 1000-1300 kelime, en fazla 160 karakterlik meta açıklama, numaralı ad�
 - **Claude:** Yaklaşık 1.090 kelime. Zayıf mesajı adım adım geliştiriyor, örnekleri ayrıntılı ve gerçekçi, her gizlilik uyarısının nedenini söylüyor.
 - **ChatGPT:** Yaklaşık 1.020 kelime. Başlangıç adımlarını numaralı liste yerine paragrafla yazdı, beş yerine yedi örnek verdi, gizlilik nedenleri genel kaldı.
 - **Gemini:** Yaklaşık 1.180 kelime. Dosyadan kişisel bilgi silmeyi önce/sonra örneğiyle gösteriyor. Kopyalanacak ilk mesaj adımların altında kaldı.
-- **DeepSeek:** Yaklaşık 937 kelime. Bütün bölümler var, gizlilik nedenlerini açıkça yazıyor. Geliştirme adımlarının çoğunda eklenen ayrıntının neyi değiştirdiğini söylemiyor. Bazı örnekleri zayıf: market fişinden "hangi üç ürünü tekrar almam gerektiğini" soruyor, fişten bu anlaşılmaz.
+- **DeepSeek:** Yaklaşık 940 kelime, 1000 kelimelik alt sınırın altında. Bütün bölümler var, gizlilik nedenlerini açıkça yazıyor. Geliştirme adımlarının çoğunda eklenen ayrıntının neyi değiştirdiğini söylemiyor. Bazı örnekleri zayıf: market fişinden "hangi üç ürünü tekrar almam gerektiğini" soruyor, fişten bu anlaşılmaz.
 
 ## P3
 
