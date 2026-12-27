@@ -9,10 +9,3 @@ Modelleri API ile değil, sohbet ekranlarından kullandım. Bu yüzden tabloda A
 | Gemini | Gemini Neon | Google AI Pro, öğrenci fiyatıyla aylık 180 TL | Google AI Pro aylık 19,99 dolar. Neon ücretsiz planda yok. | [gemini.google/subscriptions](https://gemini.google/subscriptions/) |
 | Grok | Grok (Hızlı) | 1 hafta için 60 TL | Ücretsiz plan var ama mesaj limiti açıkça yayımlanmıyor. | [Grok limitleri (justinmckelvey.com)](https://justinmckelvey.com/blog/grok-usage-limits) |
 | DeepSeek | DeepSeek (Akıllı Arama ve Derin Düşünme) | Ücretsiz | Sohbet ekranı ücretsiz, ücretli sohbet planı yok. | [DeepSeek fiyatları (aiformortals.co)](https://www.aiformortals.co/blog/deepseek-pricing) |
-
-Liste fiyatlarına 25 Aralık 2026'da baktım.
-
-## Limitlerle ilgili yaşadıklarım
-
-- Grok'un ücretsiz limiti 23 Aralık'ta Kod konusundan sonra doldu. Kalan cevapları almak için 1 haftalık ödeme yaptım.
-- Ödemeden sonra Ürün ve Proje cevaplarını aldım, Güneş Sistemi çizimlerini ise sonradan, 27 Aralık'ta alabildim.
