@@ -10,7 +10,7 @@ SVG dosyalarını modellerden geldiği gibi bıraktım, bu yüzden model sürüm
 | ChatGPT | ChatGPT 6 Luna (Yüksek) |
 | Gemini | Gemini Neon |
 | DeepSeek | DeepSeek (Akıllı Arama ve Derin Düşünme) |
-| Grok | Grok (27 Aralık'ta alındı) |
+| Grok | Grok |
 
 Eklenen 20 çizimin hepsi geçerli SVG ve hepsinde Güneş ile 8 gezegen doğru sırada.
 
@@ -42,6 +42,3 @@ Dördü de promptun ölçülerine, en küçük yazı boyutuna ve teknik kurallar
 - **Gemini:** Yazı çakışması yok, ışık yönü doğru. Satürn'ün yanında halkadan taşan koyu bir gölge var.
 - **DeepSeek:** Ay, "Dünya" etiketinin altında kaldığı için görünmüyor. "Ay" ve "Dünya" yazıları üst üste, gölgeler ters yönde.
 - **Grok:** Sade ve temiz. Gezegenler yörünge çizgilerinin üstünde değil, asteroit kuşağı seyrek.
-
-## Konu değişikliği
-İlk resim konum bir sinir ağı şemasıydı. Çizimler çok basit kaldığı ve modeller arasındaki fark görülmediği için konuyu Güneş Sistemi olarak değiştirdim.
