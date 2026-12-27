@@ -39,8 +39,6 @@ Her biri farklı bir şirketin modeli. Hangi sürümü kullandığım `maliyet.m
 
 **4 konu × 4 prompt × 5 model = 80 çıktı**
 
-Hepsini topladım. Grok'un Güneş Sistemi çizimlerini sonradan, 27 Aralık'ta alabildim.
-
 ## **Promptlar**
 
 | Konu | P0 | P1 | P2 | P3 |
