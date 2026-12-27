@@ -1,7 +1,6 @@
 # Görseller
 
 Güneş Sistemi konusunda modellerin çizdiği görseller. Resme tıklayınca modelin verdiği SVG dosyası açılır.
-Grok'tan çizimleri alamadığım için bu sayfada Grok yok.
 
 ## P0
 
@@ -14,6 +13,10 @@ Grok'tan çizimleri alamadığım için bu sayfada Grok yok.
 | Gemini | DeepSeek |
 |---|---|
 | [![Gemini P0](outputs/onizleme/2-resim-P0-gemini.jpg)](outputs/2-resim-P0-gemini.svg) | [![DeepSeek P0](outputs/onizleme/2-resim-P0-deepseek.jpg)](outputs/2-resim-P0-deepseek.svg) |
+
+| Grok |
+|---|
+| [![Grok P0](outputs/onizleme/2-resim-P0-grok.jpg)](outputs/2-resim-P0-grok.svg) |
 
 
 ## P1
@@ -28,6 +31,10 @@ Grok'tan çizimleri alamadığım için bu sayfada Grok yok.
 |---|---|
 | [![Gemini P1](outputs/onizleme/2-resim-P1-gemini.jpg)](outputs/2-resim-P1-gemini.svg) | [![DeepSeek P1](outputs/onizleme/2-resim-P1-deepseek.jpg)](outputs/2-resim-P1-deepseek.svg) |
 
+| Grok |
+|---|
+| [![Grok P1](outputs/onizleme/2-resim-P1-grok.jpg)](outputs/2-resim-P1-grok.svg) |
+
 
 ## P2
 
@@ -41,6 +48,10 @@ Grok'tan çizimleri alamadığım için bu sayfada Grok yok.
 |---|---|
 | [![Gemini P2](outputs/onizleme/2-resim-P2-gemini.jpg)](outputs/2-resim-P2-gemini.svg) | [![DeepSeek P2](outputs/onizleme/2-resim-P2-deepseek.jpg)](outputs/2-resim-P2-deepseek.svg) |
 
+| Grok |
+|---|
+| [![Grok P2](outputs/onizleme/2-resim-P2-grok.jpg)](outputs/2-resim-P2-grok.svg) |
+
 
 ## P3
 
@@ -53,3 +64,7 @@ Grok'tan çizimleri alamadığım için bu sayfada Grok yok.
 | Gemini | DeepSeek |
 |---|---|
 | [![Gemini P3](outputs/onizleme/2-resim-P3-gemini.jpg)](outputs/2-resim-P3-gemini.svg) | [![DeepSeek P3](outputs/onizleme/2-resim-P3-deepseek.jpg)](outputs/2-resim-P3-deepseek.svg) |
+
+| Grok |
+|---|
+| [![Grok P3](outputs/onizleme/2-resim-P3-grok.jpg)](outputs/2-resim-P3-grok.svg) |

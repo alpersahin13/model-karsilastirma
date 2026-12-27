@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 5940 4200">
+  <title>Güneş Sistemi — Bilimsel Şema</title>
+  <desc>Güneş Sistemi'nin A2 yatay teknik poster illüstrasyonu. Boyutlar 1 birim = 150 km ölçeğinde, uzaklıklar temsilidir. Tüm metinler Türkçe.</desc>
+
+  <defs>
+    <radialGradient id="sunArc" cx="100%" cy="50%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="70%" stop-color="#FF8F00"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </radialGradient>
+    <radialGradient id="earthGrad" cx="40%" cy="40%">
+      <stop offset="0%" stop-color="#64B5F6"/>
+      <stop offset="50%" stop-color="#1976D2"/>
+      <stop offset="100%" stop-color="#0D47A1"/>
+    </radialGradient>
+    <radialGradient id="marsGrad" cx="40%" cy="40%">
+      <stop offset="0%" stop-color="#FFAB91"/>
+      <stop offset="100%" stop-color="#D84315"/>
+    </radialGradient>
+    <radialGradient id="jupiterGrad" cx="35%" cy="35%">
+      <stop offset="0%" stop-color="#FFE0B2"/>
+      <stop offset="40%" stop-color="#FFB74D"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </radialGradient>
+    <radialGradient id="saturnGrad" cx="40%" cy="40%">
+      <stop offset="0%" stop-color="#FFF8E1"/>
+      <stop offset="100%" stop-color="#FBC02D"/>
+    </radialGradient>
+    <radialGradient id="uranusGrad" cx="40%" cy="40%">
+      <stop offset="0%" stop-color="#E1F5FE"/>
+      <stop offset="100%" stop-color="#4FC3F7"/>
+    </radialGradient>
+    <radialGradient id="neptuneGrad" cx="40%" cy="40%">
+      <stop offset="0%" stop-color="#BBDEFB"/>
+      <stop offset="100%" stop-color="#1565C0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- arka-plan -->
+  <g id="arka-plan">
+    <rect width="5940" height="4200" fill="#F7F5EF"/>
+    <g stroke="#E0E0E0" stroke-width="1" opacity="0.4">
+      <line x1="200" y1="200" x2="5740" y2="200"/>
+      <line x1="200" y1="4000" x2="5740" y2="4000"/>
+      <line x1="200" y1="200" x2="200" y2="4000"/>
+      <line x1="5740" y1="200" x2="5740" y2="4000"/>
+    </g>
+  </g>
+
+  <!-- gunes -->
+  <g id="gunes">
+    <circle cx="-4142" cy="1800" r="4642" fill="url(#sunArc)" stroke="#1B2A41" stroke-width="4"/>
+    <text x="400" y="1780" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="48" font-weight="bold">Güneş</text>
+  </g>
+
+  <!-- kusaklar -->
+  <g id="kusaklar">
+    <!-- Asteroit Kuşağı -->
+    <g fill="#8D6E63" opacity="0.8">
+      <circle cx="1435" cy="1680" r="4"/><circle cx="1450" cy="1750" r="3"/><circle cx="1465" cy="1620" r="5"/>
+      <circle cx="1480" cy="1820" r="3.5"/><circle cx="1495" cy="1700" r="4"/><circle cx="1510" cy="1880" r="2.5"/>
+      <circle cx="1525" cy="1650" r="4.5"/><circle cx="1540" cy="1760" r="3"/><circle cx="1555" cy="1920" r="4"/>
+      <circle cx="1430" cy="1900" r="3"/><circle cx="1470" cy="1950" r="4"/><circle cx="1500" cy="1580" r="3.5"/>
+    </g>
+    <text x="1490" y="1520" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="bold">Asteroit Kuşağı</text>
+
+    <!-- Kuiper Kuşağı -->
+    <g fill="#A1887F" opacity="0.7">
+      <circle cx="5520" cy="1650" r="4"/><circle cx="5550" cy="1780" r="3"/><circle cx="5580" cy="1600" r="5"/>
+      <circle cx="5610" cy="1850" r="3.5"/><circle cx="5640" cy="1720" r="4"/><circle cx="5670" cy="1900" r="2.5"/>
+      <circle cx="5700" cy="1680" r="4.5"/><circle cx="5730" cy="1800" r="3"/><circle cx="5510" cy="1950" r="4"/>
+    </g>
+    <text x="5620" y="1520" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="bold">Kuiper Kuşağı</text>
+  </g>
+
+  <!-- gezegenler -->
+  <g id="gezegenler">
+    <!-- Merkür -->
+    <g id="merkur">
+      <circle cx="680" cy="1800" r="16" fill="#9E9E9E" stroke="#1B2A41" stroke-width="2"/>
+      <circle cx="676" cy="1796" r="3" fill="#757575"/>
+      <line x1="680" y1="1816" x2="680" y2="1680" stroke="#1B2A41" stroke-width="1"/>
+      <text x="680" y="1660" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="bold">Merkür</text>
+    </g>
+
+    <!-- Venüs -->
+    <g id="venus">
+      <circle cx="880" cy="1800" r="40" fill="#FFF59D" stroke="#1B2A41" stroke-width="2"/>
+      <ellipse cx="875" cy="1790" rx="12" ry="8" fill="#FFECB3" opacity="0.6"/>
+      <line x1="880" y1="1840" x2="880" y2="2000" stroke="#1B2A41" stroke-width="1"/>
+      <text x="880" y="2030" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="bold">Venüs</text>
+    </g>
+
+    <!-- Dünya -->
+    <g id="dunya">
+      <circle cx="1110" cy="1800" r="43" fill="url(#earthGrad)" stroke="#1B2A41" stroke-width="2"/>
+      <ellipse cx="1100" cy="1790" rx="15" ry="10" fill="#4CAF50" opacity="0.7"/>
+      <ellipse cx="1120" cy="1810" rx="12" ry="8" fill="#388E3C" opacity="0.6"/>
+      <line x1="1110" y1="1843" x2="1110" y2="1600" stroke="#1B2A41" stroke-width="1"/>
+      <text x="1110" y="1580" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="bold">Dünya</text>
+    </g>
+
+    <!-- Mars -->
+    <g id="mars">
+      <circle cx="1320" cy="1800" r="23" fill="url(#marsGrad)" stroke="#1B2A41" stroke-width="2"/>
+      <circle cx="1324" cy="1790" r="4" fill="#FFFFFF"/>
+      <line x1="1320" y1="1823" x2="1320" y2="2100" stroke="#1B2A41" stroke-width="1"/>
+      <text x="1320" y="2130" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="bold">Mars</text>
+    </g>
+
+    <!-- Jüpiter -->
+    <g id="jupiter">
+      <circle cx="2130" cy="1800" r="477" fill="url(#jupiterGrad)" stroke="#1B2A41" stroke-width="3"/>
+      <ellipse cx="2130" cy="1700" rx="470" ry="40" fill="#EF6C00" opacity="0.5"/>
+      <ellipse cx="2130" cy="1780" rx="470" ry="35" fill="#FFE0B2" opacity="0.4"/>
+      <ellipse cx="2130" cy="1860" rx="460" ry="30" fill="#BF360C" opacity="0.5"/>
+      <ellipse cx="2200" cy="1880" rx="40" ry="22" fill="#D32F2F" opacity="0.85"/>
+      <line x1="2130" y1="1323" x2="2130" y2="1100" stroke="#1B2A41" stroke-width="1" stroke-dasharray="8 6"/>
+      <text x="2130" y="1080" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="48" font-weight="bold">Jüpiter</text>
+      <text x="2130" y="2280" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="36">Eksen eğikliği 3,1°</text>
+    </g>
+
+    <!-- Satürn -->
+    <g id="saturn">
+      <ellipse cx="3640" cy="1800" rx="912" ry="120" fill="none" stroke="#D7CCC8" stroke-width="40" opacity="0.5" transform="rotate(26.7 3640 1800)"/>
+      <circle cx="3640" cy="1800" r="402" fill="url(#saturnGrad)" stroke="#1B2A41" stroke-width="3"/>
+      <ellipse cx="3640" cy="1750" rx="390" ry="30" fill="#FFF8E1" opacity="0.4"/>
+      <ellipse cx="3640" cy="1800" rx="912" ry="120" fill="none" stroke="#EFEBE9" stroke-width="28" opacity="0.8" transform="rotate(26.7 3640 1800)"/>
+      <ellipse cx="3640" cy="1800" rx="780" ry="100" fill="none" stroke="#BCAAA4" stroke-width="8" opacity="0.9" transform="rotate(26.7 3640 1800)"/>
+      <line x1="3640" y1="1398" x2="3640" y2="1150" stroke="#1B2A41" stroke-width="1" stroke-dasharray="8 6" transform="rotate(26.7 3640 1800)"/>
+      <text x="3640" y="1120" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="48" font-weight="bold">Satürn</text>
+      <text x="3640" y="2280" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="36">Eksen eğikliği 26,7°</text>
+    </g>
+
+    <!-- Uranüs -->
+    <g id="uranus">
+      <circle cx="4830" cy="1800" r="170" fill="url(#uranusGrad)" stroke="#1B2A41" stroke-width="2"/>
+      <ellipse cx="4830" cy="1800" rx="12" ry="200" fill="none" stroke="#B3E5FC" stroke-width="4" opacity="0.8"/>
+      <line x1="4830" y1="1630" x2="4830" y2="1400" stroke="#1B2A41" stroke-width="1" stroke-dasharray="6 5"/>
+      <text x="4830" y="1370" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="44" font-weight="bold">Uranüs</text>
+      <text x="4830" y="2050" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Eksen eğikliği 97,8°</text>
+    </g>
+
+    <!-- Neptün -->
+    <g id="neptun">
+      <circle cx="5250" cy="1800" r="165" fill="url(#neptuneGrad)" stroke="#1B2A41" stroke-width="2"/>
+      <ellipse cx="5270" cy="1780" rx="20" ry="12" fill="#0D47A1" opacity="0.7"/>
+      <ellipse cx="5230" cy="1820" rx="30" ry="6" fill="#FFFFFF" opacity="0.4"/>
+      <line x1="5250" y1="1965" x2="5250" y2="2150" stroke="#1B2A41" stroke-width="1" stroke-dasharray="6 5"/>
+      <text x="5250" y="2180" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="44" font-weight="bold">Neptün</text>
+      <text x="5250" y="2050" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Eksen eğikliği 28,3°</text>
+    </g>
+  </g>
+
+  <!-- uydular -->
+  <g id="uydular">
+    <!-- Dünya: Ay -->
+    <circle cx="1110" cy="2550" r="23" fill="#E0E0E0" stroke="#1B2A41" stroke-width="1.5"/>
+    <text x="1110" y="2590" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Ay</text>
+
+    <!-- Mars -->
+    <circle cx="1290" cy="2550" r="4" fill="#9E9E9E"/>
+    <text x="1290" y="2580" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Phobos*</text>
+    <circle cx="1350" cy="2550" r="4" fill="#BDBDBD"/>
+    <text x="1350" y="2580" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Deimos*</text>
+
+    <!-- Jüpiter Galilei -->
+    <circle cx="1950" cy="2550" r="24" fill="#BDBDBD" stroke="#1B2A41" stroke-width="1"/>
+    <text x="1950" y="2590" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Io</text>
+    <circle cx="2050" cy="2550" r="21" fill="#E0E0E0" stroke="#1B2A41" stroke-width="1"/>
+    <text x="2050" y="2590" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Europa</text>
+    <circle cx="2160" cy="2550" r="35" fill="#EEEEEE" stroke="#1B2A41" stroke-width="1"/>
+    <text x="2160" y="2600" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Ganymede</text>
+    <circle cx="2280" cy="2550" r="32" fill="#B0BEC5" stroke="#1B2A41" stroke-width="1"/>
+    <text x="2280" y="2600" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Callisto</text>
+
+    <!-- Satürn -->
+    <circle cx="3500" cy="2550" r="34" fill="#D7CCC8" stroke="#1B2A41" stroke-width="1"/>
+    <text x="3500" y="2600" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Titan</text>
+    <circle cx="3600" cy="2550" r="4" fill="#BCAAA4"/>
+    <text x="3600" y="2580" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Enceladus*</text>
+
+    <!-- Uranüs -->
+    <circle cx="4780" cy="2550" r="10" fill="#B3E5FC" stroke="#1B2A41" stroke-width="1"/>
+    <text x="4780" y="2580" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Titania</text>
+    <circle cx="4860" cy="2550" r="10" fill="#81D4FA" stroke="#1B2A41" stroke-width="1"/>
+    <text x="4860" y="2580" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Oberon</text>
+
+    <!-- Neptün -->
+    <circle cx="5250" cy="2550" r="18" fill="#90CAF9" stroke="#1B2A41" stroke-width="1"/>
+    <text x="5250" y="2590" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Triton</text>
+  </g>
+
+  <!-- etiketler (başlık) -->
+  <g id="etiketler">
+    <text x="600" y="320" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="120" font-weight="bold">GÜNEŞ SİSTEMİ</text>
+    <text x="600" y="420" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="48">Boyutlar ölçekli, uzaklıklar temsilidir</text>
+  </g>
+
+  <!-- tablo -->
+  <g id="tablo">
+    <text x="600" y="3100" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="48" font-weight="bold">Gezegen Verileri</text>
+    <g font-family="Helvetica Neue, Arial, sans-serif" font-size="36" fill="#1B2A41">
+      <text x="600" y="3180" font-weight="bold">Gezegen</text>
+      <text x="1200" y="3180" font-weight="bold">Çap (km)</text>
+      <text x="1800" y="3180" font-weight="bold">Uzaklık (AB)</text>
+      <text x="2400" y="3180" font-weight="bold">Yörünge süresi</text>
+      <text x="3100" y="3180" font-weight="bold">Dönme süresi</text>
+      <text x="3900" y="3180" font-weight="bold">Eksen eğikliği</text>
+
+      <text x="600" y="3250">Merkür</text><text x="1200" y="3250">4.879</text><text x="1800" y="3250">0,39</text><text x="2400" y="3250">88 gün</text><text x="3100" y="3250">58,6 gün</text><text x="3900" y="3250">0,03°</text>
+      <text x="600" y="3310">Venüs</text><text x="1200" y="3310">12.104</text><text x="1800" y="3310">0,72</text><text x="2400" y="3310">224,7 gün</text><text x="3100" y="3310">243 gün (ters)</text><text x="3900" y="3310">177,4°</text>
+      <text x="600" y="3370">Dünya</text><text x="1200" y="3370">12.756</text><text x="1800" y="3370">1,00</text><text x="2400" y="3370">365,25 gün</text><text x="3100" y="3370">23,9 saat</text><text x="3900" y="3370">23,4°</text>
+      <text x="600" y="3430">Mars</text><text x="1200" y="3430">6.792</text><text x="1800" y="3430">1,52</text><text x="2400" y="3430">687 gün</text><text x="3100" y="3430">24,6 saat</text><text x="3900" y="3430">25,2°</text>
+      <text x="600" y="3490">Jüpiter</text><text x="1200" y="3490">142.984</text><text x="1800" y="3490">5,20</text><text x="2400" y="3490">11,9 yıl</text><text x="3100" y="3490">9,9 saat</text><text x="3900" y="3490">3,1°</text>
+      <text x="600" y="3550">Satürn</text><text x="1200" y="3550">120.536</text><text x="1800" y="3550">9,58</text><text x="2400" y="3550">29,4 yıl</text><text x="3100" y="3550">10,7 saat</text><text x="3900" y="3550">26,7°</text>
+      <text x="600" y="3610">Uranüs</text><text x="1200" y="3610">51.118</text><text x="1800" y="3610">19,2</text><text x="2400" y="3610">84 yıl</text><text x="3100" y="3610">17,2 saat (ters)</text><text x="3900" y="3610">97,8°</text>
+      <text x="600" y="3670">Neptün</text><text x="1200" y="3670">49.528</text><text x="1800" y="3670">30,1</text><text x="2400" y="3670">164,8 yıl</text><text x="3100" y="3670">16,1 saat</text><text x="3900" y="3670">28,3°</text>
+    </g>
+  </g>
+
+  <!-- lejant -->
+  <g id="lejant">
+    <text x="4800" y="3100" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="bold">Ölçek ve Lejant</text>
+    <line x1="4800" y1="3180" x2="5133" y2="3180" stroke="#1B2A41" stroke-width="6"/>
+    <text x="4966" y="3220" text-anchor="middle" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="36">50.000 km</text>
+    <text x="4800" y="3300" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">* Sembolik boyut (gerçek çap çok küçük)</text>
+    <text x="4800" y="3360" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">1 birim = 150 km (gezegen boyutları)</text>
+    <text x="4800" y="3420" fill="#1B2A41" font-family="Helvetica Neue, Arial, sans-serif" font-size="34">Uzaklıklar ölçekli değildir</text>
+  </g>
+</svg>

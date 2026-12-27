@@ -15,4 +15,4 @@ Liste fiyatlarına 25 Aralık 2026'da baktım.
 ## Limitlerle ilgili yaşadıklarım
 
 - Grok'un ücretsiz limiti 23 Aralık'ta Kod konusundan sonra doldu. Kalan cevapları almak için 1 haftalık ödeme yaptım.
-- Ödemeden sonra Ürün ve Proje cevaplarını aldım, ama Grok'tan Güneş Sistemi çizimlerini alamadım.
+- Ödemeden sonra Ürün ve Proje cevaplarını aldım, Güneş Sistemi çizimlerini ise sonradan, 27 Aralık'ta alabildim.

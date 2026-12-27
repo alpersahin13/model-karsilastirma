@@ -39,7 +39,7 @@ Her biri farklı bir şirketin modeli. Hangi sürümü kullandığım `maliyet.m
 
 **4 konu × 4 prompt × 5 model = 80 çıktı**
 
-Bunların 76'sını topladım. Eksik olan 4 çıktı Grok'un Güneş Sistemi çizimleri: Grok'tan bu çizimleri alamadım.
+Hepsini topladım. Grok'un Güneş Sistemi çizimlerini sonradan, 27 Aralık'ta alabildim.
 
 ## **Promptlar**
 
@@ -57,7 +57,7 @@ Modellerin Güneş Sistemi çizimlerini yan yana görmek için: [gorseller.md](g
 ## Repo yapısı
 
 - `prompts/`: 16 prompt
-- `outputs/`: 76 çıktı
+- `outputs/`: 80 çıktı
 - `gorseller.md`: Resim konusunun çizimleri yan yana
 - `notlar/`: Puanlarken kullandığım test ve inceleme notları
 - `puanlama.md`: Kriterler ve puan tabloları

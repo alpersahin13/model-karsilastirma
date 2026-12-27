@@ -33,7 +33,7 @@ Notlar: [kod-testleri.md](notlar/kod-testleri.md)
 | Claude | 5 | 5 | 5 | 5 | **20** |
 | ChatGPT | 3 | 4 | 4 | 4 | **15** |
 | Gemini | 4 | 5 | 3 | 5 | **17** |
-| Grok | – | – | – | – | – |
+| Grok | 3 | 4 | 2 | 3 | **12** |
 | DeepSeek | 2 | 4 | 2 | 3 | **11** |
 
 Notlar: [resim-notlari.md](notlar/resim-notlari.md)
@@ -64,7 +64,7 @@ Notlar: [proje-notlari.md](notlar/proje-notlari.md)
 
 ## Genel toplam
 
-Dört konuyu da tamamlayan modeller, 80 üzerinden:
+Beş model, 80 üzerinden:
 
 | Model | Kod | Resim | Ürün | Proje | Toplam (80) |
 |---|---|---|---|---|---|
@@ -72,8 +72,9 @@ Dört konuyu da tamamlayan modeller, 80 üzerinden:
 | Gemini | 18 | 17 | 17 | 19 | **71** |
 | ChatGPT | 19 | 15 | 16 | 16 | **66** |
 | DeepSeek | 17 | 11 | 11 | 13 | **52** |
+| Grok | 14 | 12 | 12 | 12 | **50** |
 
-Grok'un Resim çizimlerini alamadığım için 80 üzerinden toplama girmedi. Resim hariç, beş model 60 üzerinden:
+Resim hariç, beş model 60 üzerinden:
 
 | Model | Kod | Ürün | Proje | Toplam (60) |
 |---|---|---|---|---|
@@ -85,12 +86,12 @@ Grok'un Resim çizimlerini alamadığım için 80 üzerinden toplama girmedi. Re
 
 ## Hangi prompt daha iyi sonuç verdi?
 
-Dört konuyu da tamamlayan 4 modelin puan ortalaması:
+Beş modelin puan ortalaması:
 
 | Konu | P0 | P1 | P2 | P3 |
 |---|---|---|---|---|
-| Kod | 4,75 | 4,75 | 4,25 | 4,75 |
-| Resim | 3,50 | 4,50 | 3,50 | 4,25 |
-| Ürün | 4,00 | 3,75 | 3,75 | 4,00 |
-| Proje | 3,75 | 4,75 | 3,75 | 4,25 |
-| **Hepsi** | **4,00** | **4,44** | **3,81** | **4,31** |
+| Kod | 4,40 | 4,60 | 4,20 | 4,40 |
+| Resim | 3,40 | 4,40 | 3,20 | 4,00 |
+| Ürün | 3,80 | 3,60 | 3,40 | 4,00 |
+| Proje | 3,80 | 4,20 | 3,60 | 4,00 |
+| **Hepsi** | **3,85** | **4,20** | **3,60** | **4,10** |

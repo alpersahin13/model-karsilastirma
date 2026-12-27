@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <title>Güneş Sistemi</title>
+  <desc>Güneş Sistemi'nin detaylı, sanatçı ölçekli illüstrasyonu. Güneş solda kısmen kadraj dışında, gezegenler soldan sağa gerçek sırayla yörünge yayları üzerinde. Boyutlar ve uzaklıklar ölçekli değildir.</desc>
+  <defs>
+    <!-- Sun -->
+    <radialGradient id="sunGrad" cx="35%" cy="40%">
+      <stop offset="0%" stop-color="#fff9c4"/>
+      <stop offset="25%" stop-color="#ffeb3b"/>
+      <stop offset="55%" stop-color="#ff9800"/>
+      <stop offset="85%" stop-color="#f44336"/>
+      <stop offset="100%" stop-color="#b71c1c"/>
+    </radialGradient>
+    <filter id="sunGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="granule">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="4" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 0.8 0 0 0  0 0 0.3 0 0  0 0 0 0.4 0" in="noise" result="colored"/>
+      <feBlend in="SourceGraphic" in2="colored" mode="multiply"/>
+    </filter>
+    <!-- Earth -->
+    <radialGradient id="earthGrad" cx="30%" cy="35%">
+      <stop offset="0%" stop-color="#81d4fa"/>
+      <stop offset="40%" stop-color="#1976d2"/>
+      <stop offset="70%" stop-color="#2e7d32"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </radialGradient>
+    <!-- Mars -->
+    <radialGradient id="marsGrad" cx="35%" cy="35%">
+      <stop offset="0%" stop-color="#ffab91"/>
+      <stop offset="100%" stop-color="#d84315"/>
+    </radialGradient>
+    <!-- Jupiter -->
+    <radialGradient id="jupiterGrad" cx="30%" cy="30%">
+      <stop offset="0%" stop-color="#ffe0b2"/>
+      <stop offset="30%" stop-color="#ffcc80"/>
+      <stop offset="60%" stop-color="#ef6c00"/>
+      <stop offset="100%" stop-color="#bf360c"/>
+    </radialGradient>
+    <!-- Saturn -->
+    <radialGradient id="saturnGrad" cx="35%" cy="35%">
+      <stop offset="0%" stop-color="#fff8e1"/>
+      <stop offset="100%" stop-color="#fbc02d"/>
+    </radialGradient>
+    <!-- Uranus -->
+    <radialGradient id="uranusGrad" cx="40%" cy="40%">
+      <stop offset="0%" stop-color="#e1f5fe"/>
+      <stop offset="100%" stop-color="#4fc3f7"/>
+    </radialGradient>
+    <!-- Neptune -->
+    <radialGradient id="neptuneGrad" cx="35%" cy="35%">
+      <stop offset="0%" stop-color="#bbdefb"/>
+      <stop offset="100%" stop-color="#1565c0"/>
+    </radialGradient>
+    <!-- Pluto -->
+    <radialGradient id="plutoGrad" cx="40%" cy="40%">
+      <stop offset="0%" stop-color="#efebe9"/>
+      <stop offset="100%" stop-color="#bcaaa4"/>
+    </radialGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#050510"/>
+  <radialGradient id="nebula" cx="70%" cy="50%">
+    <stop offset="0%" stop-color="#1a237e" stop-opacity="0.25"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1920" height="1080" fill="url(#nebula)"/>
+
+  <!-- Stars (150+) -->
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="40" cy="60" r="1.2"/><circle cx="90" cy="120" r="0.8"/><circle cx="150" cy="40" r="1.5"/><circle cx="220" cy="180" r="0.7"/>
+    <circle cx="280" cy="70" r="1"/><circle cx="340" cy="220" r="1.3"/><circle cx="410" cy="30" r="0.9"/><circle cx="480" cy="150" r="1.1"/>
+    <circle cx="540" cy="90" r="0.6"/><circle cx="610" cy="250" r="1.4"/><circle cx="680" cy="50" r="0.8"/><circle cx="740" cy="190" r="1"/>
+    <circle cx="810" cy="80" r="1.2"/><circle cx="870" cy="280" r="0.7"/><circle cx="940" cy="40" r="1.5"/><circle cx="1000" cy="160" r="0.9"/>
+    <circle cx="1070" cy="100" r="1.1"/><circle cx="1140" cy="230" r="0.8"/><circle cx="1200" cy="60" r="1.3"/><circle cx="1280" cy="200" r="0.7"/>
+    <circle cx="1350" cy="30" r="1"/><circle cx="1420" cy="140" r="1.4"/><circle cx="1490" cy="90" r="0.6"/><circle cx="1560" cy="270" r="1.2"/>
+    <circle cx="1630" cy="50" r="0.9"/><circle cx="1700" cy="180" r="1.1"/><circle cx="1780" cy="70" r="1.5"/><circle cx="1850" cy="220" r="0.8"/>
+    <circle cx="70" cy="320" r="1"/><circle cx="130" cy="400" r="0.7"/><circle cx="200" cy="350" r="1.3"/><circle cx="260" cy="480" r="0.9"/>
+    <circle cx="330" cy="300" r="1.1"/><circle cx="390" cy="450" r="0.6"/><circle cx="460" cy="380" r="1.4"/><circle cx="520" cy="520" r="0.8"/>
+    <circle cx="590" cy="340" r="1"/><circle cx="650" cy="460" r="1.2"/><circle cx="720" cy="310" r="0.7"/><circle cx="780" cy="500" r="1.5"/>
+    <circle cx="850" cy="360" r="0.9"/><circle cx="910" cy="480" r="1.1"/><circle cx="980" cy="330" r="0.8"/><circle cx="1040" cy="540" r="1.3"/>
+    <circle cx="1110" cy="390" r="0.6"/><circle cx="1170" cy="470" r="1"/><circle cx="1240" cy="350" r="1.4"/><circle cx="1300" cy="510" r="0.7"/>
+    <circle cx="1370" cy="370" r="1.1"/><circle cx="1430" cy="490" r="0.9"/><circle cx="1500" cy="340" r="1.2"/><circle cx="1570" cy="530" r="0.8"/>
+    <circle cx="1640" cy="400" r="1.5"/><circle cx="1710" cy="460" r="0.7"/><circle cx="1780" cy="380" r="1"/><circle cx="1850" cy="520" r="1.3"/>
+    <circle cx="50" cy="600" r="0.9"/><circle cx="110" cy="680" r="1.1"/><circle cx="180" cy="620" r="0.6"/><circle cx="240" cy="750" r="1.4"/>
+    <circle cx="310" cy="640" r="0.8"/><circle cx="370" cy="720" r="1.2"/><circle cx="440" cy="590" r="1"/><circle cx="500" cy="780" r="0.7"/>
+    <circle cx="570" cy="660" r="1.5"/><circle cx="630" cy="730" r="0.9"/><circle cx="700" cy="610" r="1.1"/><circle cx="760" cy="800" r="0.8"/>
+    <circle cx="830" cy="670" r="1.3"/><circle cx="890" cy="740" r="0.6"/><circle cx="960" cy="630" r="1"/><circle cx="1020" cy="820" r="1.4"/>
+    <circle cx="1090" cy="690" r="0.7"/><circle cx="1150" cy="760" r="1.2"/><circle cx="1220" cy="650" r="0.9"/><circle cx="1280" cy="840" r="1.1"/>
+    <circle cx="1350" cy="700" r="1.5"/><circle cx="1410" cy="770" r="0.8"/><circle cx="1480" cy="640" r="1"/><circle cx="1540" cy="850" r="0.7"/>
+    <circle cx="1610" cy="720" r="1.3"/><circle cx="1670" cy="790" r="0.6"/><circle cx="1740" cy="660" r="1.4"/><circle cx="1800" cy="860" r="0.9"/>
+    <circle cx="60" cy="880" r="1.1"/><circle cx="140" cy="950" r="0.8"/><circle cx="210" cy="900" r="1.2"/><circle cx="280" cy="1020" r="0.7"/>
+    <circle cx="350" cy="920" r="1.5"/><circle cx="420" cy="990" r="0.9"/><circle cx="490" cy="870" r="1"/><circle cx="560" cy="1040" r="0.6"/>
+    <circle cx="630" cy="940" r="1.3"/><circle cx="700" cy="1010" r="0.8"/><circle cx="770" cy="890" r="1.1"/><circle cx="840" cy="1050" r="0.7"/>
+    <circle cx="910" cy="960" r="1.4"/><circle cx="980" cy="1030" r="0.9"/><circle cx="1050" cy="910" r="1"/><circle cx="1120" cy="1000" r="0.8"/>
+    <circle cx="1190" cy="970" r="1.2"/><circle cx="1260" cy="1040" r="0.6"/><circle cx="1330" cy="930" r="1.5"/><circle cx="1400" cy="1010" r="0.9"/>
+    <circle cx="1470" cy="950" r="1.1"/><circle cx="1540" cy="1020" r="0.7"/><circle cx="1610" cy="980" r="1.3"/><circle cx="1680" cy="1050" r="0.8"/>
+    <circle cx="1750" cy="940" r="1"/><circle cx="1820" cy="1010" r="1.4"/><circle cx="1890" cy="960" r="0.9"/>
+  </g>
+
+  <!-- Orbital arcs (centered on Sun at -120,540) -->
+  <g fill="none" stroke="#ffffff" stroke-width="0.8" opacity="0.25">
+    <path d="M 250 520 A 370 370 0 0 1 250 560"/>
+    <path d="M 325 490 A 445 445 0 0 1 325 590"/>
+    <path d="M 415 470 A 535 535 0 0 1 415 610"/>
+    <path d="M 505 450 A 625 625 0 0 1 505 630"/>
+    <path d="M 770 380 A 890 890 0 0 1 770 700"/>
+    <path d="M 1090 340 A 1210 1210 0 0 1 1090 740"/>
+    <path d="M 1400 320 A 1520 1520 0 0 1 1400 760"/>
+    <path d="M 1580 300 A 1700 1700 0 0 1 1580 780"/>
+    <path d="M 1760 290 A 1880 1880 0 0 1 1760 790"/>
+  </g>
+
+  <!-- Asteroid belt -->
+  <g id="asteroid-belt" fill="#8d6e63" opacity="0.75">
+    <circle cx="575" cy="510" r="1.8"/><circle cx="590" cy="530" r="1.2"/><circle cx="605" cy="495" r="2"/><circle cx="620" cy="550" r="1.4"/>
+    <circle cx="635" cy="520" r="1.6"/><circle cx="580" cy="560" r="1.1"/><circle cx="600" cy="480" r="1.9"/><circle cx="615" cy="540" r="1.3"/>
+    <circle cx="630" cy="500" r="1.7"/><circle cx="595" cy="570" r="1"/><circle cx="625" cy="465" r="2.1"/><circle cx="585" cy="545" r="1.5"/>
+  </g>
+  <text x="600" y="590" text-anchor="middle" fill="#bcaaa4" font-family="Arial, Helvetica, sans-serif" font-size="14">Asteroit Kuşağı</text>
+
+  <!-- Sun (partially off-frame) -->
+  <g id="sun">
+    <circle cx="-120" cy="540" r="300" fill="url(#sunGrad)" filter="url(#sunGlow)"/>
+    <circle cx="-120" cy="540" r="280" fill="url(#sunGrad)" filter="url(#granule)" opacity="0.9"/>
+    <!-- Sunspots -->
+    <ellipse cx="-80" cy="500" rx="18" ry="12" fill="#5d4037" opacity="0.7"/>
+    <ellipse cx="-40" cy="580" rx="14" ry="10" fill="#4e342e" opacity="0.6"/>
+    <!-- Prominences -->
+    <path d="M 160 480 Q 200 450 180 520" fill="none" stroke="#ffeb3b" stroke-width="6" opacity="0.8"/>
+    <path d="M 140 600 Q 190 640 150 660" fill="none" stroke="#ff9800" stroke-width="5" opacity="0.7"/>
+  </g>
+
+  <!-- Mercury -->
+  <g id="mercury">
+    <circle cx="250" cy="530" r="10" fill="#9e9e9e"/>
+    <circle cx="247" cy="527" r="2" fill="#757575"/>
+    <circle cx="253" cy="534" r="1.5" fill="#616161"/>
+    <text x="250" y="555" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold">Merkür</text>
+    <text x="250" y="572" text-anchor="middle" fill="#b0bec5" font-family="Arial, Helvetica, sans-serif" font-size="14">0,39 AB</text>
+  </g>
+
+  <!-- Venus -->
+  <g id="venus">
+    <circle cx="325" cy="515" r="18" fill="#fff59d"/>
+    <ellipse cx="320" cy="510" rx="8" ry="5" fill="#ffecb3" opacity="0.6"/>
+    <ellipse cx="330" cy="520" rx="6" ry="4" fill="#ffe082" opacity="0.5"/>
+    <text x="325" y="548" text-anchor="middle" fill="#fff9c4" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold">Venüs</text>
+    <text x="325" y="565" text-anchor="middle" fill="#b0bec5" font-family="Arial, Helvetica, sans-serif" font-size="14">0,72 AB</text>
+  </g>
+
+  <!-- Earth + Moon -->
+  <g id="earth">
+    <circle cx="415" cy="535" r="20" fill="url(#earthGrad)"/>
+    <!-- Continents approximation -->
+    <ellipse cx="408" cy="530" rx="8" ry="6" fill="#4caf50" opacity="0.8"/>
+    <ellipse cx="422" cy="540" rx="6" ry="5" fill="#388e3c" opacity="0.7"/>
+    <circle cx="412" cy="525" r="3" fill="#ffffff" opacity="0.6"/>
+    <circle cx="438" cy="525" r="4" fill="#e0e0e0"/> <!-- Moon -->
+    <text x="415" y="570" text-anchor="middle" fill="#81d4fa" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold">Dünya</text>
+    <text x="415" y="587" text-anchor="middle" fill="#b0bec5" font-family="Arial, Helvetica, sans-serif" font-size="14">1 AB</text>
+  </g>
+
+  <!-- Mars -->
+  <g id="mars">
+    <circle cx="505" cy="520" r="14" fill="url(#marsGrad)"/>
+    <ellipse cx="500" cy="515" rx="5" ry="3" fill="#bf360c"/>
+    <circle cx="508" cy="512" r="2" fill="#ffffff"/> <!-- Polar cap -->
+    <text x="505" y="550" text-anchor="middle" fill="#ffab91" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold">Mars</text>
+    <text x="505" y="567" text-anchor="middle" fill="#b0bec5" font-family="Arial, Helvetica, sans-serif" font-size="14">1,52 AB</text>
+  </g>
+
+  <!-- Jupiter -->
+  <g id="jupiter">
+    <circle cx="770" cy="540" r="80" fill="url(#jupiterGrad)"/>
+    <!-- Bands -->
+    <ellipse cx="770" cy="520" rx="78" ry="12" fill="#ef6c00" opacity="0.7"/>
+    <ellipse cx="770" cy="545" rx="78" ry="10" fill="#ffe0b2" opacity="0.5"/>
+    <ellipse cx="770" cy="565" rx="75" ry="8" fill="#bf360c" opacity="0.6"/>
+    <!-- Great Red Spot -->
+    <ellipse cx="800" cy="555" rx="14" ry="8" fill="#d32f2f" opacity="0.85"/>
+    <!-- Galilean moons -->
+    <circle cx="680" cy="520" r="4" fill="#bdbdbd"/>
+    <circle cx="690" cy="560" r="3.5" fill="#9e9e9e"/>
+    <circle cx="860" cy="510" r="4.5" fill="#eeeeee"/>
+    <circle cx="850" cy="570" r="3" fill="#b0bec5"/>
+    <text x="770" y="640" text-anchor="middle" fill="#ffcc80" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold">Jüpiter</text>
+    <text x="770" y="658" text-anchor="middle" fill="#b0bec5" font-family="Arial, Helvetica, sans-serif" font-size="14">5,2 AB</text>
+  </g>
+
+  <!-- Saturn -->
+  <g id="saturn">
+    <!-- Back half of rings -->
+    <ellipse cx="1090" cy="500" rx="150" ry="28" fill="none" stroke="#d7ccc8" stroke-width="12" opacity="0.55" transform="rotate(-18 1090 500)"/>
+    <!-- Planet -->
+    <circle cx="1090" cy="500" r="66" fill="url(#saturnGrad)"/>
+    <ellipse cx="1090" cy="485" rx="64" ry="10" fill="#fff8e1" opacity="0.4"/>
+    <ellipse cx="1090" cy="515" rx="62" ry="8" fill="#fbc02d" opacity="0.5"/>
+    <!-- Front half of rings + Cassini -->
+    <ellipse cx="1090" cy="500" rx="150" ry="28" fill="none" stroke="#efebe9" stroke-width="10" opacity="0.85" transform="rotate(-18 1090 500)"/>
+    <ellipse cx="1090" cy="500" rx="130" ry="22" fill="none" stroke="#bcaaa4" stroke-width="3" opacity="0.9" transform="rotate(-18 1090 500)"/>
+    <!-- Shadow on rings -->
+    <ellipse cx="1090" cy="512" rx="40" ry="8" fill="#000" opacity="0.35" transform="rotate(-18 1090 500)"/>
+    <text x="1090" y="620" text-anchor="middle" fill="#fff8e1" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold">Satürn</text>
+    <text x="1090" y="638" text-anchor="middle" fill="#b0bec5" font-family="Arial, Helvetica, sans-serif" font-size="14">9,5 AB</text>
+  </g>
+
+  <!-- Uranus -->
+  <g id="uranus">
+    <circle cx="1400" cy="480" r="36" fill="url(#uranusGrad)"/>
+    <!-- Thin rings nearly vertical -->
+    <ellipse cx="1400" cy="480" rx="8" ry="48" fill="none" stroke="#b3e5fc" stroke-width="2" opacity="0.7"/>
+    <text x="1400" y="535" text-anchor="middle" fill="#81d4fa" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold">Uranüs</text>
+    <text x="1400" y="552" text-anchor="middle" fill="#b0bec5" font-family="Arial, Helvetica, sans-serif" font-size="14">19,2 AB</text>
+  </g>
+
+  <!-- Neptune -->
+  <g id="neptune">
+    <circle cx="1580" cy="460" r="34" fill="url(#neptuneGrad)"/>
+    <ellipse cx="1590" cy="450" rx="10" ry="6" fill="#0d47a1" opacity="0.7"/> <!-- Dark spot -->
+    <ellipse cx="1570" cy="470" rx="16" ry="3" fill="#ffffff" opacity="0.5"/> <!-- Clouds -->
+    <text x="1580" y="515" text-anchor="middle" fill="#90caf9" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold">Neptün</text>
+    <text x="1580" y="532" text-anchor="middle" fill="#b0bec5" font-family="Arial, Helvetica, sans-serif" font-size="14">30,1 AB</text>
+  </g>
+
+  <!-- Kuiper belt -->
+  <g id="kuiper" fill="#a1887f" opacity="0.5">
+    <circle cx="1690" cy="520" r="1.5"/><circle cx="1720" cy="490" r="1.2"/><circle cx="1750" cy="540" r="1.8"/>
+    <circle cx="1780" cy="500" r="1"/><circle cx="1810" cy="530" r="1.4"/><circle cx="1840" cy="470" r="1.1"/>
+    <circle cx="1870" cy="510" r="1.6"/><circle cx="1700" cy="560" r="1.3"/><circle cx="1760" cy="480" r="1.7"/>
+    <circle cx="1820" cy="550" r="1.2"/><circle cx="1850" cy="490" r="1.5"/><circle cx="1880" cy="530" r="1"/>
+  </g>
+  <text x="1780" y="590" text-anchor="middle" fill="#bcaaa4" font-family="Arial, Helvetica, sans-serif" font-size="14">Kuiper Kuşağı</text>
+
+  <!-- Pluto -->
+  <g id="pluto">
+    <circle cx="1760" cy="430" r="6" fill="url(#plutoGrad)"/>
+    <ellipse cx="1762" cy="428" rx="2.5" ry="2" fill="#ffffff" opacity="0.8"/> <!-- Heart-like -->
+    <text x="1760" y="455" text-anchor="middle" fill="#d7ccc8" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold">Plüton</text>
+    <text x="1760" y="470" text-anchor="middle" fill="#90a4ae" font-family="Arial, Helvetica, sans-serif" font-size="12">cüce gezegen</text>
+    <text x="1760" y="486" text-anchor="middle" fill="#b0bec5" font-family="Arial, Helvetica, sans-serif" font-size="14">39,5 AB</text>
+  </g>
+
+  <!-- Comet -->
+  <g id="comet">
+    <circle cx="420" cy="200" r="5" fill="#e0e0e0"/>
+    <path d="M 425 200 Q 500 180 620 160" fill="none" stroke="#b0bec5" stroke-width="4" opacity="0.6"/>
+    <path d="M 425 200 Q 510 190 650 175" fill="none" stroke="#90a4ae" stroke-width="2" opacity="0.4"/>
+  </g>
+
+  <!-- Title -->
+  <text x="960" y="50" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" letter-spacing="2">GÜNEŞ SİSTEMİ</text>
+
+  <!-- Note -->
+  <text x="40" y="1050" fill="#90a4ae" font-family="Arial, Helvetica, sans-serif" font-size="14">Boyutlar ve uzaklıklar ölçekli değildir.</text>
+</svg>

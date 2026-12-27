@@ -20,7 +20,7 @@
 
 ## **Kendi sonucumla karşılaştırma**
 
-Kendi puanlarımda beş modelin de tamamladığı üç konuyu kullandım.
+Kendi puanlarımda Resim hariç üç konuyu kullandım.
 
 | Model | Benim puanım | Artificial Analysis zeka endeksi | Endekste baktığım sürüm |
 |---|---|---|---|
